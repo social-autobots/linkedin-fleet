@@ -1,0 +1,908 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="script-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'"><meta name="generator" content="REA-VIDEO"><title>Breakdown: source.mp4 · REA-VIDEO</title><style>
+:root{--bg:#f4f2ec;--fg:#191b20;--muted:#6b6d75;--card:#fffefb;--line:#e3dfd5;--soft:#f1eee6;--accent:#e8452c;--accent-soft:#fdeae5;--ink:#14161b;--wm:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='300'%3E%3Cg transform='rotate(-24 260 150)' fill='%2314161b12' text-anchor='middle' font-family='Helvetica,Arial,sans-serif'%3E%3Ctext x='260' y='146' font-size='25' font-weight='800' letter-spacing='5'%3EREA-VIDEO%3C/text%3E%3Ctext x='260' y='170' font-size='11' letter-spacing='.6'%3Egithub.com/JuneYaooo/rea-video%3C/text%3E%3C/g%3E%3C/svg%3E");--wm-hero:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='300'%3E%3Cg transform='rotate(-24 260 150)' fill='%23ffffff14' text-anchor='middle' font-family='Helvetica,Arial,sans-serif'%3E%3Ctext x='260' y='146' font-size='25' font-weight='800' letter-spacing='5'%3EREA-VIDEO%3C/text%3E%3Ctext x='260' y='170' font-size='11' letter-spacing='.6'%3Egithub.com/JuneYaooo/rea-video%3C/text%3E%3C/g%3E%3C/svg%3E")}
+@media (prefers-color-scheme:dark){:root{--bg:#101216;--fg:#ecebe7;--muted:#9a9ca5;--card:#191c22;--line:#2b2f37;--soft:#22262d;--accent:#ff6b4f;--accent-soft:#3a211c;--ink:#07080a;--wm:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='300'%3E%3Cg transform='rotate(-24 260 150)' fill='%23ffffff10' text-anchor='middle' font-family='Helvetica,Arial,sans-serif'%3E%3Ctext x='260' y='146' font-size='25' font-weight='800' letter-spacing='5'%3EREA-VIDEO%3C/text%3E%3Ctext x='260' y='170' font-size='11' letter-spacing='.6'%3Egithub.com/JuneYaooo/rea-video%3C/text%3E%3C/g%3E%3C/svg%3E");--wm-hero:none}}
+*{box-sizing:border-box} html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.72 -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei","Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+.wm{position:fixed;inset:0;z-index:30;pointer-events:none;background-image:var(--wm);background-size:520px 300px}
+.brand{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px;height:54px;padding:0 24px;background:var(--ink);color:#f5f3ee}
+.brand .logo{color:#fff;font-weight:800;letter-spacing:.14em;font-size:14px} .brand .logo i{display:inline-block;width:9px;height:9px;margin-right:9px;border-radius:50%;background:#ff5a3c}
+.brand span{color:#a4a6ae;font-size:12px} .brand .path{margin-left:auto;color:#d9d7d1;font-size:12px}
+.layout{display:grid;grid-template-columns:216px minmax(0,1fr);gap:32px;max-width:1320px;margin:auto;padding:24px}
+.toc{position:sticky;top:78px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;font-size:13px}
+.toc div{margin:16px 0 5px;color:var(--muted);font-size:11px;font-weight:700;letter-spacing:.06em} .toc a{display:block;padding:5px 10px;border-left:2px solid var(--line);color:var(--fg);line-height:1.4}
+.toc a:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+main{min-width:0}
+.hero{padding:34px 36px 30px;border-radius:16px;background:var(--wm-hero) 0 0/520px 300px,var(--ink);color:#f5f3ee}
+.hero h1{margin:0;color:#ff7a5f;font-size:13px;font-weight:700;letter-spacing:.1em} .hero .src{margin-top:3px;color:#8f919a;font-size:12px;word-break:break-all}
+.says{margin:20px 0 22px} .say span{display:block;color:#9b9da6;font-size:12px} .say p{margin:2px 0 14px;font-size:17px;line-height:1.55}
+.say:first-child p{font-size:27px;line-height:1.38;font-weight:700;letter-spacing:-.01em;color:#fff}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin:0 0 16px;border-radius:10px;overflow:hidden;background:#30333b}
+.stats div{padding:12px 16px;background:#1e2127} .stats b{display:block;color:#fff;font-size:22px;line-height:1.25} .stats span{color:#9b9da6;font-size:12px}
+.hero ul{list-style:none;padding:0;color:#c9c8c3;font-size:13px} .hero code{background:#2a2d34;color:#ffd5ca}
+.hero img.sb{margin:16px 0 0;width:100%;border-radius:10px}
+.part{display:flex;align-items:baseline;gap:14px;margin:42px 0 6px;padding-bottom:10px;border-bottom:2px solid var(--fg)}
+.part span{color:var(--accent);font-size:13px;font-weight:800;white-space:nowrap} .part h1{margin:0;font-size:25px;line-height:1.3;letter-spacing:-.01em}
+h2{position:relative;margin:0 0 14px;padding-left:13px;font-size:20px;line-height:1.35} h2:before{content:"";position:absolute;left:0;top:.2em;bottom:.2em;width:4px;border-radius:2px;background:var(--accent)}
+h3{margin:22px 0 7px;font-size:16px} h4{margin:14px 0 3px;color:var(--muted);font-size:13px}
+.card{margin:16px 0;padding:24px 26px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.mix{display:flex;height:30px;margin:14px 0;border-radius:7px;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.bar{padding:0 10px;color:#fff;font-size:12px;font-weight:600;line-height:30px;white-space:nowrap;overflow:hidden}
+img{max-width:100%;border-radius:8px} img.sb{display:block;margin:10px 0}
+.tw{margin:10px 0;overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+table{width:100%;border-collapse:collapse;font-size:13px;line-height:1.6}
+th,td{padding:8px 11px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;min-width:3.2em}
+th{background:var(--soft);color:var(--muted);font-size:12px;font-weight:700;white-space:nowrap} tbody tr:last-child td{border-bottom:0} tbody tr:hover{background:var(--soft)}
+td img{max-height:96px} td audio{width:150px;height:30px}
+ul,ol{margin:6px 0;padding-left:21px} li{margin:4px 0} li::marker{color:var(--accent)} p{margin:8px 0}
+pre.prompt{margin:10px 0;padding:13px 15px;border-left:3px solid var(--accent);border-radius:8px;background:var(--soft);font:13px/1.65 ui-monospace,SFMono-Regular,Menlo,"PingFang SC",monospace;white-space:pre-wrap;word-break:break-word}
+code{padding:1px 5px;border-radius:4px;background:var(--soft);font-size:.88em}
+details{margin:10px 0;padding:9px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card)} details[open]{background:transparent}
+summary{cursor:pointer;color:var(--accent);font-weight:600}
+.stems div{margin:6px 0} audio{vertical-align:middle;max-width:100%}
+.credit{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;margin:28px 0 8px;padding:16px 2px;border-top:1px solid var(--line);color:var(--muted);font-size:12px} .credit b{color:var(--fg);letter-spacing:.12em}
+@media screen and (max-width:920px){.layout{display:block;padding:12px}.toc{display:none}.brand{padding:0 16px}.brand span{display:none}.hero{padding:24px 20px}.say:first-child p{font-size:22px}.stats{grid-template-columns:repeat(2,1fr)}.card{padding:18px 16px}.part h1{font-size:21px}}
+@page{size:A4;margin:15mm 13mm 17mm;@bottom-left{content:"REA-VIDEO  ·  github.com/JuneYaooo/rea-video";color:#85878f;font-size:8pt}@bottom-right{content:counter(page) " / " counter(pages);color:#85878f;font-size:8pt}}
+@media print{:root{--bg:#fff;--fg:#191b20;--muted:#5d5f67;--card:#fff;--line:#dcd8ce;--soft:#f4f1ea;--accent:#d63d25;--ink:#14161b;--wm:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='300'%3E%3Cg transform='rotate(-24 260 150)' fill='%2314161b12' text-anchor='middle' font-family='Helvetica,Arial,sans-serif'%3E%3Ctext x='260' y='146' font-size='25' font-weight='800' letter-spacing='5'%3EREA-VIDEO%3C/text%3E%3Ctext x='260' y='170' font-size='11' letter-spacing='.6'%3Egithub.com/JuneYaooo/rea-video%3C/text%3E%3C/g%3E%3C/svg%3E");--wm-hero:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='300'%3E%3Cg transform='rotate(-24 260 150)' fill='%23ffffff14' text-anchor='middle' font-family='Helvetica,Arial,sans-serif'%3E%3Ctext x='260' y='146' font-size='25' font-weight='800' letter-spacing='5'%3EREA-VIDEO%3C/text%3E%3Ctext x='260' y='170' font-size='11' letter-spacing='.6'%3Egithub.com/JuneYaooo/rea-video%3C/text%3E%3C/g%3E%3C/svg%3E")}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact} html{scroll-behavior:auto} body{font-size:11.5px;line-height:1.62}
+.brand,.toc,audio,.stems{display:none}.layout{display:block;max-width:none;padding:0}
+.hero{break-inside:avoid;padding:24px 26px}.say:first-child p{font-size:21px}.card{margin:9px 0;padding:0;border:0;border-radius:0}
+.part{break-after:avoid;margin-top:20px} .part h1{font-size:20px} h2{font-size:15px}h3{font-size:13px} h2,h3,h4{break-after:avoid}
+img.sb{max-height:160mm;width:auto;margin:8px auto} tr,img,pre{break-inside:avoid}.tw{overflow:visible} table{font-size:10px} th,td{padding:5px 7px}
+details{padding:0;border:0} summary{color:var(--fg)} a{color:inherit}}
+</style></head><body><div class='wm' aria-hidden='true'></div><div class='brand'><a class='logo' href='https://github.com/JuneYaooo/rea-video'><i></i>REA-VIDEO</a><span>Video breakdown report</span><a class='path' href='https://github.com/JuneYaooo/rea-video'>github.com/JuneYaooo/rea-video</a></div><div class='layout'><nav class='toc' aria-label='contents'><div>Part one</div><a href='#s1'>What makes it work</a><a href='#s2'>Production pipeline at a glance</a><a href='#s3'>Content and structure</a><a href='#s4'>Shot list</a><a href='#s5'>Cast, scenes and props</a><a href='#s6'>Camera and lighting</a><a href='#s7'>Packaging layer</a><a href='#s8'>Sound</a><a href='#s9'>Open questions</a><div>Part two</div><a href='#s10'>Remake it yourself: do it in this order</a><a href='#s11'>Appendix</a></nav><main>
+<header class='hero'><h1>How this video was made</h1><div class='src'>source.mp4</div>
+<div class='says'><div class='say'><span>In one line</span><p>A creator shows his exact workflow for editing a video with Claude Code: find a good reel, paste the link, give Claude a 4-step prompt, verify the output against the transcript, hill-climb the quality</p></div><div class='say'><span>How it was made</span><p>Mixed production: live action 60% + code / template render 40%</p></div></div>
+<div class='stats'><div><b>0:54</b><span>Length</span></div><div><b>9:16</b><span>Vertical</span></div><div><b>15</b><span>Shots</span></div><div><b>3.6s</b><span>Avg shot</span></div></div>
+<ul>
+<li>Confidence 64%, based on: tool measurements + Muse reviewed 15 shots</li>
+<li>⚠️ 6 points are uncertain, see “Open questions”</li>
+</ul>
+<div class='mix'><div class='bar' style='flex:0.5972;background:rgb(46,160,67)' title='live action'>live action 60%</div><div class='bar' style='flex:0.4028;background:rgb(245,158,11)' title='code / template render'>code / template render 40%</div></div>
+<img class='sb' src="storyboard.jpg" alt="storyboard" loading="lazy">
+</header>
+<div class='part'><span>Part one</span><h1>Breakdown: how this video is built</h1></div>
+<section class='card' id='s1'><h2>What makes it work</h2>
+<ul>
+<li><b>The hook</b>: First 3 seconds: a black card counts the hours you waste editing (7h up to 14h), then a huge &#x27;Oh&#x27; with the line &#x27;no creator will tell you the secret to editing with Claude&#x27;.</li>
+<li>Karaoke captions: the spoken word is huge white bold with the next word grey beneath, so the eye reads ahead, in every shot.</li>
+<li>Everything lives in a blue selection box with white handles and a cursor, so the whole reel feels like editing inside a canvas.</li>
+<li>The 4-step prompt is shown as a real text file with a blue highlight sweeping down it in sync with the voiceover (21s to 28s).</li>
+<li>Proof beat: an &#x27;Edit quality&#x27; card counts 58 to 100 with a rising blue bar chart (40s to 43s).</li>
+</ul>
+</section>
+<section class='card' id='s2'><h2>Production pipeline at a glance</h2>
+<div class='tw'><table><thead><tr><th>Stage</th><th>What this video uses</th><th>Remake approach</th></tr></thead><tbody><tr><td><b>Base picture</b></td><td>live action 8 shots (60%), code / template render 7 shots (40%); includes real material in 13 shots (89%)</td><td>filmed in 1 scene; screen recording / motion graphics in code</td></tr><tr><td><b>Packaging</b></td><td>17 subtitle lines (middle/top, up to 2 rows): white text, keywords highlighted in grey, line height 1.7%; entrance: hard in×7, slide in×2, scale pop×1, type-on×1, fade in×1; keywords change colour as they are spoken; styled text ×2 (blue fill, multi-colour / gradient): &quot;instagram.com/&quot;, &quot;ree&quot;; text label ×67 (1 of them follow an object): &quot;Oh&quot;, &quot;3h&quot;, &quot;7h&quot;, &quot;Oh&quot;, &quot;creator&quot;, &quot;no&quot; …; Possible SFX hits (unconfirmed signal candidates) on: text label in ×31, subtitle in ×3, styled text in ×1; Placed by spoken line ×3 (with new wording they follow the line, not the old second): text label &quot;transcript&quot; → 0.0s into &quot;transcript check&quot;, on &quot;transcript&quot;, styled text &quot;instagram.com/&quot; → 4.5s into &quot;Claude Code&quot;, styled text &quot;ree&quot; → 5.5s into &quot;Claude Code&quot;</td><td>export <code>packaging/subtitles.srt</code> for timeline alignment</td></tr><tr><td><b>Sound</b></td><td>voice（human recording）, 57 sound effects</td><td>voice: record it yourself; effects: add from a library at the listed times</td></tr></tbody></table></div>
+</section>
+<section class='card' id='s3'><h2>Content and structure</h2>
+<ul>
+<li>The narrative line below comes from reading each shot; the lines were not transcribed separately, subtitle text is under “Packaging layer”</li>
+</ul>
+<p><b>Narrative line</b></p>
+<p>Keep this line in a remake: same order, same job at each step, with the point refilled from your own cases, numbers and material, so it is more than a change of subject.</p>
+<div class='tw'><table><thead><tr><th>Time</th><th>Shots</th><th>Job</th><th>What it says</th></tr></thead><tbody><tr><td>0.0–3.6s</td><td>#1</td><td>grab attention</td><td>The hook promises a secret no creator will tell you, with the hours-wasted counter as the pain.</td></tr><tr><td>3.6–6.7s</td><td>#2</td><td>—</td><td>Proof that the method starts from reels that are already good.</td></tr><tr><td>6.7–9.3s</td><td>#3</td><td>—</td><td>Step 1 of the workflow: find a video whose style you like.</td></tr><tr><td>9.3–13.6s</td><td>#4</td><td>—</td><td>Step 2: open Claude Code with the best model.</td></tr><tr><td>13.6–21.3s</td><td>#5</td><td>add information</td><td>The one-line action: drop the reel link into Claude chat.</td></tr><tr><td>21.3–27.9s</td><td>#6</td><td>—</td><td>Step 3: the exact 4-step prompt, shown as a real file so the viewer can copy it.</td></tr><tr><td>27.9–31.1s</td><td>#7</td><td>—</td><td>Verification step: the transcript check proves the edit matches the script.</td></tr><tr><td>31.1–39.7s</td><td>#8–#10</td><td>add information</td><td>The prompt continues: sample the style, view and critique the output. → Why the prompt works: it samples a high density of frames from the big moments. → The last prompt step: hill climb the visual and audio aspects.</td></tr><tr><td>39.7–43.3s</td><td>#11</td><td>—</td><td>The payoff proof: edit quality climbs to 100 because you verify it yourself.</td></tr><tr><td>43.3–44.7s</td><td>#12</td><td>deliver the conclusion</td><td>The dare: just try this once.</td></tr><tr><td>44.7–47.6s</td><td>#13</td><td>add information</td><td>The loop: supply the inputs and the prompt, let it run.</td></tr><tr><td>47.6–52.7s</td><td>#14</td><td>—</td><td>The CTA: comment VIDEO to get the prompt in writing.</td></tr><tr><td>52.7–54.4s</td><td>#15</td><td>—</td><td>End card repeats the CTA so the loop closes on the hook.</td></tr></tbody></table></div>
+</section>
+<section class='card' id='s4'><h2>Shot list</h2>
+<div class='tw'><table><thead><tr><th>#</th><th>Frame</th><th>Time</th><th>What it says</th><th>Picture</th><th>Camera</th><th>Made with</th></tr></thead><tbody><tr><td>1</td><td><img src="shots/shot_001_first.jpg" alt="#1" loading="lazy"></td><td>0:00.0 · 3.6s</td><td>grab attention: The hook promises a secret no creator will t…</td><td>Hook: title card &#x27;The secret to editing with Claude&#x27; above a…</td><td>static (subject moves)</td><td>live action</td></tr><tr><td>2</td><td><img src="shots/shot_002_first.jpg" alt="#2" loading="lazy"></td><td>0:03.6 · 3.1s</td><td>Proof that the method starts from reels that are already goo…</td><td>Two phone mockups side by side showing reels labelled &#x27;Alrea…</td><td>smooth move</td><td>code / template render</td></tr><tr><td>3</td><td><img src="shots/shot_003_first.jpg" alt="#3" loading="lazy"></td><td>0:06.7 · 2.6s</td><td>Step 1 of the workflow: find a video whose style you like.</td><td>Face in the blue selection box under a &#x27;saved reels&#x27; window;…</td><td>smooth move</td><td>live action</td></tr><tr><td>4</td><td><img src="shots/shot_004_first.jpg" alt="#4" loading="lazy"></td><td>0:09.3 · 4.3s</td><td>Step 2: open Claude Code with the best model.</td><td>Step 2: a dark Claude Code terminal fills the frame; caption…</td><td>static</td><td>code / template render</td></tr><tr><td>5</td><td><img src="shots/shot_005_first.jpg" alt="#5" loading="lazy"></td><td>0:13.6 · 7.8s</td><td>add information: The one-line action: drop the reel link int…</td><td>Face in the selection box under a chat window; &#x27;literally ju…</td><td>smooth move</td><td>live action</td></tr><tr><td>6</td><td><img src="shots/shot_006_first.jpg" alt="#6" loading="lazy"></td><td>0:21.3 · 6.6s</td><td>Step 3: the exact 4-step prompt, shown as a real file so the…</td><td>Step 3: the prompt.txt document full screen; the 4 numbered …</td><td>static</td><td>code / template render</td></tr><tr><td>7</td><td><img src="shots/shot_007_first.jpg" alt="#7" loading="lazy"></td><td>0:27.9 · 3.2s</td><td>Verification step: the transcript check proves the edit matc…</td><td>Face in the selection box under a &#x27;transcript check&#x27; window …</td><td>static</td><td>live action</td></tr><tr><td>8</td><td><img src="shots/shot_008_first.jpg" alt="#8" loading="lazy"></td><td>0:31.1 · 1.8s</td><td>add information: The prompt continues: sample the style, vie…</td><td>The prompt.txt document again; &#x27;please sample, view and crit…</td><td>smooth move</td><td>code / template render</td></tr><tr><td>9</td><td><img src="shots/shot_009_first.jpg" alt="#9" loading="lazy"></td><td>0:32.8 · 3.8s</td><td>add information: Why the prompt works: it samples a high den…</td><td>Face in the selection box under a grid of phone frames; &#x27;a h…</td><td>handheld shake</td><td>live action</td></tr><tr><td>10</td><td><img src="shots/shot_010_first.jpg" alt="#10" loading="lazy"></td><td>0:36.6 · 3.1s</td><td>add information: The last prompt step: hill climb the visual…</td><td>The prompt.txt document again; &#x27;please hill climb the visual…</td><td>static</td><td>code / template render</td></tr><tr><td>11</td><td><img src="shots/shot_011_first.jpg" alt="#11" loading="lazy"></td><td>0:39.7 · 3.5s</td><td>The payoff proof: edit quality climbs to 100 because you ver…</td><td>Face in the selection box under a black &#x27;Edit quality&#x27; card;…</td><td>static</td><td>live action</td></tr><tr><td>12</td><td><img src="shots/shot_012_first.jpg" alt="#12" loading="lazy"></td><td>0:43.3 · 1.4s</td><td>deliver the conclusion: The dare: just try this once.</td><td>Blue transcript lines fill the frame; &#x27;please just try this …</td><td>smooth move</td><td>code / template render</td></tr><tr><td>13</td><td><img src="shots/shot_013_first.jpg" alt="#13" loading="lazy"></td><td>0:44.7 · 2.9s</td><td>add information: The loop: supply the inputs and the prompt,…</td><td>Face in the selection box with a hand raised, under a row of…</td><td>static (subject moves)</td><td>live action</td></tr><tr><td>14</td><td><img src="shots/shot_014_first.jpg" alt="#14" loading="lazy"></td><td>0:47.6 · 5.1s</td><td>The CTA: comment VIDEO to get the prompt in writing.</td><td>Full-screen face close-up, handheld; &#x27;send this video to Cla…</td><td>handheld shake</td><td>live action</td></tr><tr><td>15</td><td><img src="shots/shot_015_first.jpg" alt="#15" loading="lazy"></td><td>0:52.7 · 1.7s</td><td>End card repeats the CTA so the loop closes on the hook.</td><td>End card: &#x27;comment VIDEO and I&#x27;ll send you the prompt&#x27; with …</td><td>static</td><td>code / template render</td></tr></tbody></table></div>
+</section>
+<section class='card' id='s5'><h2>Cast, scenes and props</h2>
+<ul>
+<li><b>Visual style</b>: Light graph-paper grid canvas; heavy black sans-serif type; white-on-blue highlight bars; black rounded stat cards; blue selection boxes with white handles and a cursor; macOS-style windows.</li>
+</ul>
+<div class='tw'><table><thead><tr><th>Id</th><th>Name</th><th>Kind</th><th>Look</th><th>Role</th><th>Voice</th><th>Shots</th></tr></thead><tbody><tr><td>A</td><td>James Goldbach</td><td>other</td><td>young man, dark styled hair, dark shirt, selfie close-up</td><td>host and narrator</td><td>fast energetic male voiceover</td><td>#1, #3, #5, #7, #9, #11, #13, #14</td></tr></tbody></table></div>
+<ul>
+<li>Character consistency: James Goldbach appear across multiple shots; lock an anchor image first and feed it as reference in later shots</li>
+</ul>
+<p><b>Scenes</b></p>
+<div class='tw'><table><thead><tr><th>Scene</th><th>Where</th><th>When</th><th>Set / light</th><th>Shots</th></tr></thead><tbody><tr><td>S1</td><td>light graph-paper grid canvas, face in blue selection box</td><td>throughout</td><td>clean, bright, editor-canvas feel</td><td>#1, #3, #5, #7, #9, #11, #13, #14</td></tr><tr><td>S2</td><td>screen content full frame: terminal, prompt.txt, phone mockups, transcript</td><td>steps and proof</td><td>real UI, dark terminal, white documents</td><td>#2, #4, #6, #8, #10, #12</td></tr><tr><td>S3</td><td>comment VIDEO end card</td><td>last 1.7s</td><td>static graphic card</td><td>#15</td></tr></tbody></table></div>
+<p><b>Props / products / logos</b></p>
+<ul>
+<li>blue selection box with white handles + cursor (shots #1, #3, #5, #7, #9, #11, #13, #14): frames the face in every talking-head shot</li>
+<li>black rounded stat cards (shots #1, #11): hours counter (7h-14h) and Edit quality 58-100 with bar chart</li>
+<li>macOS-style windows (shots #3–#8, #10): transcript check with waveform, prompt.txt, chat window, saved reels</li>
+<li>white-on-blue highlight bars (shots #1–#14): key phrases highlighted as they are spoken</li>
+</ul>
+</section>
+<section class='card' id='s6'><h2>Camera and lighting</h2>
+<ul>
+<li>Framing: shot size close-up 84%, extreme close-up 16%; subject is a face (shot size from face height)</li>
+<li>Camera: fixed camera (tripod / mount / on the desk) 41%, moving camera (gimbal / handheld pan) 32%, handheld 27%; typical move push-in</li>
+<li>Lighting: Backlit with a warm key light frame left, three-quarter front; mixed warm lamp and cool screen or window light; soft, about 1.9:1 ratio. (image reading; pixel measurements in the fold below)</li>
+<li>Grade: natural (close to the original colours); low saturation, normal contrast, normal blacks, overall neutral</li>
+<li>Format: talking head (face as subject 100%, objects / hands as subject 0%, handheld 59%); image readers: Talking head, 9:16 vertical, face in 100% of shots, close-up 84%, extreme close-up 16%; inserts (screenshots and cards) take 40% of the runtime.</li>
+</ul>
+<details class="ref"><summary>Per-item measurements and image readings (11)</summary>
+<div class='tw'><table><thead><tr><th>Aspect</th><th>Item</th><th>Verdict</th><th>Sources</th></tr></thead><tbody><tr><td>Framing</td><td>shot size</td><td>close-up</td><td>measured</td></tr><tr><td>Camera</td><td>camera support</td><td>mixed: fixed camera (tripod / mount / on the desk) 41%, moving camera (gimbal / handheld pan) 32%, handheld 27%</td><td>measured</td></tr><tr><td>Camera</td><td>set-ups / locations</td><td>One selfie phone camera for the face, plus screen recordings and UI screenshots for the steps</td><td>agent review</td></tr><tr><td>Camera</td><td>likely gear</td><td>Phone front camera indoors, screen capture for the terminal and documents</td><td>agent review</td></tr><tr><td>Lighting</td><td>soft / hard</td><td>soft light (wide lit-to-shadow ramp)</td><td>measured</td></tr><tr><td>Lighting</td><td>colour temperature</td><td>warm (about 3000–4000K)</td><td>measured</td></tr><tr><td>Lighting</td><td>overall lighting</td><td>Backlit with a warm key light frame left, three-quarter front; mixed warm lamp and cool screen or window light; soft, about 1.9:1 ratio.</td><td>agent review</td></tr><tr><td>Grade</td><td>colour grade</td><td>natural (close to the original colours)</td><td>measured</td></tr><tr><td>Grade</td><td>overall grade</td><td>Natural, close to original colours, low saturation, normal contrast and blacks, overall neutral.</td><td>agent review</td></tr><tr><td>Editing</td><td>editing style</td><td>15 shots, 14 hard cuts, about 15.5 cuts per minute; a new visual beat every 2 to 4 seconds; hard cuts between face and screen; graphics scale and slide in; captions pop word by word in sync with speech.</td><td>agent review</td></tr><tr><td>Format</td><td>video format</td><td>Talking head, 9:16 vertical, face in 100% of shots, close-up 84%, extreme close-up 16%; inserts (screenshots and cards) take 40% of the runtime.</td><td>measured: talking head; agent review</td></tr></tbody></table></div>
+<ul>
+<li>Note: lighting ratio, soft / hard, colour temperature and shot size are measured on the subject&#x27;s pixels (the face when there is one, otherwise the in-focus region, which is an estimate); platform transcodes crush the shadows, so hardness and fill read conservative; camera angle, light source, catchlight and rim light follow the image readers. Where measurement and readers disagree, both are listed.</li>
+</ul>
+</details>
+</section>
+<section class='card' id='s7'><h2>Packaging layer (subtitles / styled text / stickers / sound-effect hits)</h2>
+<ul>
+<li>17 subtitle lines (middle/top, up to 2 rows): white text, keywords highlighted in grey, line height 1.7%; entrance: hard in×7, slide in×2, scale pop×1, type-on×1, fade in×1; keywords change colour as they are spoken</li>
+<li>styled text ×2 (blue fill, multi-colour / gradient): &quot;instagram.com/&quot;, &quot;ree&quot;</li>
+<li>text label ×67 (1 of them follow an object): &quot;Oh&quot;, &quot;3h&quot;, &quot;7h&quot;, &quot;Oh&quot;, &quot;creator&quot;, &quot;no&quot; …</li>
+<li>Possible SFX hits (unconfirmed signal candidates) on: text label in ×31, subtitle in ×3, styled text in ×1</li>
+<li>Placed by spoken line ×3 (with new wording they follow the line, not the old second): text label &quot;transcript&quot; → 0.0s into &quot;transcript check&quot;, on &quot;transcript&quot;, styled text &quot;instagram.com/&quot; → 4.5s into &quot;Claude Code&quot;, styled text &quot;ree&quot; → 5.5s into &quot;Claude Code&quot;</li>
+</ul>
+<details class="ref"><summary>text timeline (86 rows)</summary>
+<div class='tw'><table><thead><tr><th>Time</th><th>Kind</th><th>Text</th><th>Style</th><th>In / out</th><th>SFX</th></tr></thead><tbody><tr><td>0.00–3.50s</td><td>subtitle</td><td>editing with Claude</td><td>white text, blue box, line height 3.5% (about 45px)</td><td>—</td><td>whoosh</td></tr><tr><td>0.00–0.40s</td><td>text label</td><td>Oh</td><td>white text, line height 8.1% (about 103px)</td><td>shrink out</td><td>—</td></tr><tr><td>0.50–1.00s</td><td>text label</td><td>3h</td><td>white text, line height 8.1% (about 104px)</td><td>hard in / hard out</td><td>whoosh</td></tr><tr><td>1.00–2.40s</td><td>text label</td><td>7h</td><td>white text, line height 7.7% (about 98px)</td><td>fade in / hard out</td><td>ding</td></tr><tr><td>2.50–3.10s</td><td>text label</td><td>Oh</td><td>white text, line height 8.2% (about 105px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>2.50–2.60s</td><td>text label</td><td>creator</td><td>white text, blue box, line height 3.8% (about 49px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>2.50–2.60s</td><td>text label</td><td>no</td><td>white text, keywords highlighted in blue, line height 3.8% (about 48px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>2.60–3.20s</td><td>text label</td><td>tell</td><td>black text, line height 5.1% (about 65px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>3.50–6.10s</td><td>subtitle</td><td>reels / top this week</td><td>grey text, white outline, line height 1.7% (about 22px)</td><td>hard out</td><td>—</td></tr><tr><td>6.50–9.30s</td><td>subtitle</td><td>saved reels</td><td>white text, keywords highlighted in grey, line height 1.3% (about 17px)</td><td>—</td><td>—</td></tr><tr><td>7.90–8.90s</td><td>text label</td><td>whose editing</td><td>black text, line height 5.3% (about 68px)</td><td>—</td><td>—</td></tr><tr><td>8.20–8.60s</td><td>text label</td><td>style</td><td>white text, blue outline, line height 4.8% (about 62px)</td><td>pop / hard out</td><td>ding</td></tr><tr><td>8.50–9.30s</td><td>subtitle</td><td>this style</td><td>grey text, blue box, keywords highlighted in blue, line height 2.2% (about 28px)</td><td>slide in / hard out</td><td>—</td></tr><tr><td>8.90–9.30s</td><td>text label</td><td>you like</td><td>black text, line height 5.4% (about 69px)</td><td>hard out</td><td>pop</td></tr><tr><td>9.40–13.10s</td><td>subtitle</td><td>video-edit-zsh</td><td>grey text, line height 1.6% (about 20px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>9.90–15.10s</td><td>subtitle · follows an object</td><td>claude</td><td>white text, line height 2.3% (about 30px)</td><td>pop / shrink out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>11.00–13.50s</td><td>subtitle</td><td>Sonnet 5.5</td><td>white text, line height 2.4% (about 31px)</td><td>slide in / shrink out</td><td>—</td></tr><tr><td>13.50–21.30s</td><td>subtitle</td><td>Claude Code</td><td>white text, keywords highlighted in grey, line height 1.5% (about 19px)</td><td>hard out</td><td>—</td></tr><tr><td>13.50–21.10s</td><td>subtitle</td><td>Opus 5.5high</td><td>grey text, keywords highlighted in grey, line height 1.7% (about 22px)</td><td>shrink out</td><td>—</td></tr><tr><td>13.80–14.30s</td><td>text label</td><td>three</td><td>white text, blue outline, line height 4.4% (about 56px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>13.80–14.30s</td><td>text label</td><td>IS</td><td>black text, line height 3.4% (about 43px)</td><td>hard in / slide out</td><td>—</td></tr><tr><td>14.30–15.00s</td><td>text label</td><td>literally just</td><td>black text, line height 4.9% (about 63px)</td><td>hard in</td><td>—</td></tr><tr><td>15.00–15.30s</td><td>text label</td><td>drop</td><td>black text, line height 5.7% (about 73px)</td><td>hard in / shrink out</td><td>whoosh</td></tr><tr><td>15.30–15.80s</td><td>text label</td><td>drop the</td><td>black text, line height 4.8% (about 61px)</td><td>slide in / slide out</td><td>—</td></tr><tr><td>15.40–15.60s</td><td>text label</td><td>link</td><td>white text, blue outline, line height 4.8% (about 62px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>15.50–17.60s</td><td>subtitle · follows an object</td><td>instagram.com/reel/the-one-you-Like</td><td>blue text, cyan outline, bold, line height 1.7% (about 22px)</td><td>type-on / hard out (bounces / changes colour midway)</td><td>—</td></tr><tr><td>15.90–16.10s</td><td>text label</td><td>of that video</td><td>black text, line height 4.2% (about 54px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>16.50–17.00s</td><td>text label</td><td>that you like.</td><td>black text, line height 4.7% (about 60px)</td><td>hard in</td><td>—</td></tr><tr><td>17.00–17.20s</td><td>text label</td><td>into your</td><td>black text, line height 5.5% (about 70px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>17.20–17.60s</td><td>text label</td><td>chat</td><td>black text, line height 4.5% (about 58px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>18.00–20.60s</td><td>styled text</td><td>instagram.com/</td><td>blue text, keywords highlighted in blue, line height 1.5% (about 19px)</td><td>hard in / shrink out</td><td>ding</td></tr><tr><td>18.00–18.60s</td><td>text label</td><td>reel</td><td>cyan text, blue outline, blue box, keywords highlighted in blue, line height 1.0% (about 13px)</td><td>hard out</td><td>—</td></tr><tr><td>18.50–18.70s</td><td>text label</td><td>the</td><td>blue text, keywords highlighted in cyan, line height 0.8% (about 10px)</td><td>—</td><td>—</td></tr><tr><td>19.00–20.30s</td><td>text label</td><td>com</td><td>blue text, blue box, line height 0.8% (about 10px)</td><td>shrink out</td><td>pop</td></tr><tr><td>19.00–20.30s</td><td>styled text</td><td>ree</td><td>blue text, keywords highlighted in cyan, line height 0.8% (about 10px)</td><td>shrink out</td><td>—</td></tr><tr><td>19.50–19.80s</td><td>text label</td><td>and make sure.</td><td>black text, line height 4.1% (about 52px)</td><td>hard in</td><td>ding</td></tr><tr><td>19.80–20.20s</td><td>text label</td><td>to add this</td><td>black text, line height 4.1% (about 52px)</td><td>fade out</td><td>—</td></tr><tr><td>20.40–21.30s</td><td>text label</td><td>prompt</td><td>black text, line height 4.9% (about 63px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>20.50–21.30s</td><td>text label</td><td>exactly</td><td>white text, blue outline, line height 4.6% (about 59px)</td><td>hard out</td><td>—</td></tr><tr><td>21.40–27.90s</td><td>subtitle</td><td>prompt.txt</td><td>grey text, white outline, line height 1.8% (about 23px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>27.90–30.80s</td><td>subtitle</td><td>every word checked against the script</td><td>grey text, keywords highlighted in grey, line height 1.6% (about 20px)</td><td>hard in / fade out</td><td>—</td></tr><tr><td>27.90–28.10s</td><td>text label</td><td>transcript</td><td>white text, blue outline, line height 4.6% (about 59px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>28.00–30.60s</td><td>subtitle</td><td>transcript check</td><td>white text, keywords highlighted in grey, line height 1.2% (about 16px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>28.70–29.40s</td><td>text label</td><td>the video is.</td><td>black text, line height 4.2% (about 54px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>29.40–30.00s</td><td>text label</td><td>audibly</td><td>white text, blue outline, line height 5.6% (about 72px)</td><td>hard in</td><td>—</td></tr><tr><td>30.00–30.10s</td><td>text label</td><td>conceptually</td><td>white text, blue box, line height 4.3% (about 55px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>30.10–30.70s</td><td>text label</td><td>perfect</td><td>white text, blue outline, line height 5.0% (about 64px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>32.90–36.50s</td><td>subtitle</td><td>frames</td><td>white text, line height 1.3% (about 17px)</td><td>hard in / shrink out</td><td>—</td></tr><tr><td>33.00–33.20s</td><td>text label</td><td>a high</td><td>black text, line height 5.6% (about 72px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>33.50–34.40s</td><td>text label</td><td>of</td><td>black text, line height 5.0% (about 64px)</td><td>hard out</td><td>ding</td></tr><tr><td>33.70–35.40s</td><td>text label · follows an object</td><td>key</td><td>white text, blue outline, line height 5.6% (about 72px)</td><td>—</td><td>—</td></tr><tr><td>33.80–34.20s</td><td>text label</td><td>from</td><td>black text, line height 4.8% (about 61px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>34.40–35.40s</td><td>text label</td><td>any</td><td>black text, line height 4.3% (about 55px)</td><td>hard out</td><td>ding</td></tr><tr><td>35.00–35.40s</td><td>text label</td><td>moments</td><td>white text, line height 4.1% (about 53px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>35.40–36.50s</td><td>subtitle</td><td>every key moment, frame by frame</td><td>grey text, keywords highlighted in grey, line height 1.7% (about 22px)</td><td>fade in / slide out</td><td>—</td></tr><tr><td>35.50–35.80s</td><td>text label</td><td>where there&#x27;s</td><td>black text, line height 4.1% (about 52px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>35.80–36.40s</td><td>text label</td><td>editing in the</td><td>black text, line height 5.5% (about 71px)</td><td>hard in</td><td>pop</td></tr><tr><td>36.00–36.60s</td><td>text label</td><td>Please</td><td>blue text, keywords highlighted in white, line height 2.4% (about 31px)</td><td>fade in / hard out</td><td>ding</td></tr><tr><td>39.80–40.40s</td><td>subtitle</td><td>ite</td><td>white text, line height 1.4% (about 18px)</td><td>hard in / shrink out</td><td>—</td></tr><tr><td>39.80–40.20s</td><td>text label</td><td>67</td><td>white text, line height 7.6% (about 97px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>40.50–41.00s</td><td>text label</td><td>76</td><td>white text, line height 8.3% (about 106px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>40.50–41.40s</td><td>text label</td><td>iterations</td><td>white text, blue outline, line height 4.5% (about 58px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>40.50–41.10s</td><td>text label</td><td>until</td><td>black text, line height 4.9% (about 63px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>41.00–41.40s</td><td>text label</td><td>84</td><td>white text, line height 7.8% (about 100px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>41.40–41.60s</td><td>text label</td><td>you verify</td><td>black text, line height 5.5% (about 70px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>41.50–43.30s</td><td>text label</td><td>100</td><td>white text, line height 7.9% (about 102px)</td><td>hard out (bounces / changes colour midway)</td><td>ding</td></tr><tr><td>42.00–42.10s</td><td>text label</td><td>the</td><td>black text, line height 4.8% (about 62px)</td><td>hard out</td><td>ding</td></tr><tr><td>42.30–42.90s</td><td>text label</td><td>the entire video</td><td>black text, line height 4.2% (about 54px)</td><td>hard in</td><td>pop</td></tr><tr><td>42.90–43.20s</td><td>text label</td><td>is perfect</td><td>white text, blue outline, keywords highlighted in black, line height 5.2% (about 66px)</td><td>slide out</td><td>—</td></tr><tr><td>43.30–44.70s</td><td>subtitle</td><td>prompt.txt</td><td>grey text, white outline, line height 1.8% (about 24px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>45.40–46.40s</td><td>text label</td><td>hiddns</td><td>black text, line height 5.0% (about 64px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>45.90–46.40s</td><td>text label</td><td>supply the inputs</td><td>black text, line height 5.0% (about 64px)</td><td>pop / hard out</td><td>ding</td></tr><tr><td>46.40–46.60s</td><td>text label</td><td>and the prompt</td><td>black text, line height 4.9% (about 63px)</td><td>hard out</td><td>pop</td></tr><tr><td>47.00–47.40s</td><td>text label</td><td>and let</td><td>black text, line height 4.6% (about 59px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>47.50–47.60s</td><td>text label</td><td>if you&#x27;re</td><td>white text, black outline, line height 6.0% (about 77px)</td><td>hard in / hard out</td><td>pop</td></tr><tr><td>48.00–48.30s</td><td>text label</td><td>lazy</td><td>white text, blue outline, line height 5.3% (about 68px)</td><td>hard in / fade out</td><td>ding</td></tr><tr><td>48.00–48.10s</td><td>text label</td><td>to</td><td>blue text, line height 4.1% (about 52px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>48.50–48.60s</td><td>text label</td><td>send</td><td>white text, black outline, line height 4.6% (about 59px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>48.90–49.30s</td><td>text label</td><td>send thisvideo</td><td>white text, black outline, line height 4.1% (about 52px)</td><td>hard in</td><td>ding</td></tr><tr><td>49.30–50.90s</td><td>text label</td><td>prompt</td><td>white text, black outline, line height 5.2% (about 67px)</td><td>slide in</td><td>ding</td></tr><tr><td>49.40–49.90s</td><td>text label</td><td>to Claude and</td><td>white text, black outline, gradient, line height 4.2% (about 54px)</td><td>hard out</td><td>—</td></tr><tr><td>50.50–50.60s</td><td>text label</td><td>writing</td><td>white text, blue outline, line height 5.6% (about 72px)</td><td>hard in / hard out</td><td>ding</td></tr><tr><td>50.50–50.90s</td><td>text label</td><td>in</td><td>white text, bold, line height 3.7% (about 47px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>51.00–51.20s</td><td>text label</td><td>just comment</td><td>white text, line height 4.3% (about 55px)</td><td>hard in / slide out</td><td>ding</td></tr><tr><td>51.50–51.60s</td><td>text label</td><td>below</td><td>white text, black outline, orange box, line height 4.8% (about 62px)</td><td>hard in / hard out</td><td>—</td></tr><tr><td>52.00–52.20s</td><td>text label</td><td>send</td><td>white text, grey outline, line height 4.2% (about 54px)</td><td>hard in / hard out</td><td>—</td></tr></tbody></table></div>
+</details>
+<div class='tw'><table><thead><tr><th>Time</th><th>Layer</th><th>Spoken line</th></tr></thead><tbody><tr><td>18.00s</td><td>styled text &quot;instagram.com/&quot;</td><td>4.5s into &quot;Claude Code&quot;</td></tr><tr><td>19.00s</td><td>styled text &quot;ree&quot;</td><td>5.5s into &quot;Claude Code&quot;</td></tr><tr><td>27.90s</td><td>text label &quot;transcript&quot;</td><td>0.0s into &quot;transcript check&quot;, on &quot;transcript&quot;</td></tr></tbody></table></div>
+<ul>
+<li>Remake: import <code>packaging/subtitles.srt</code> into your editor and replace the words; styled version in <code>packaging/overlays.ass</code></li>
+</ul>
+</section>
+<section class='card' id='s8'><h2>Sound</h2>
+<p><b>Voice</b></p>
+<ul>
+<li>Source: human recording</li>
+<li>Remake: record it yourself: phone or lavalier mic close to the mouth, in a quiet room; rewrite the lines from the script table</li>
+</ul>
+<p><b>Sound effects</b> (57)</p>
+<details class="ref"><summary>all 57 sound effects</summary>
+<div class='tw'><table><thead><tr><th>Time</th><th>Listen</th><th>Type</th><th>Description</th><th>On screen</th></tr></thead><tbody><tr><td>0.01s</td><td><audio controls preload="none" src="sfx/sfx_01.wav" title="listen"></audio></td><td>whoosh</td><td>—</td><td>subtitle &quot;editing with Cla&quot; appears</td></tr><tr><td>0.52s</td><td><audio controls preload="none" src="sfx/sfx_02.wav" title="listen"></audio></td><td>whoosh</td><td>text label &quot;3h&quot; appears</td><td>text label &quot;3h&quot; appears</td></tr><tr><td>0.97s</td><td><audio controls preload="none" src="sfx/sfx_03.wav" title="listen"></audio></td><td>ding</td><td>text label &quot;7h&quot; appears</td><td>text label &quot;7h&quot; appears</td></tr><tr><td>2.50s</td><td><audio controls preload="none" src="sfx/sfx_04.wav" title="listen"></audio></td><td>ding</td><td>text label &quot;Oh&quot; appears</td><td>text label &quot;Oh&quot; appears</td></tr><tr><td>4.54s</td><td><audio controls preload="none" src="sfx/sfx_05.wav" title="listen"></audio></td><td>ding</td><td>text label &quot;you get Claude&quot; appears</td><td>—</td></tr><tr><td>5.03s</td><td><audio controls preload="none" src="sfx/sfx_06.wav" title="listen"></audio></td><td>pop</td><td>text label &quot;to copy&quot; appears</td><td>—</td></tr><tr><td>5.43s</td><td><audio controls preload="none" src="sfx/sfx_07.wav" title="listen"></audio></td><td>hit</td><td>text label &quot;video&quot; appears</td><td>—</td></tr><tr><td>8.32s</td><td><audio controls preload="none" src="sfx/sfx_08.wav" title="listen"></audio></td><td>ding</td><td>—</td><td>text label &quot;style&quot; appears</td></tr><tr><td>8.97s</td><td><audio controls preload="none" src="sfx/sfx_09.wav" title="listen"></audio></td><td>pop</td><td>text label &quot;you like&quot; appears</td><td>text label &quot;you like&quot; appears</td></tr><tr><td>9.50s</td><td><audio controls preload="none" src="sfx/sfx_10.wav" title="listen"></audio></td><td>pop</td><td>text label &quot;two&quot; appears</td><td>subtitle &quot;video-edit-zsh&quot; appears</td></tr><tr><td>10.26s</td><td><audio controls preload="none" src="sfx/sfx_11.wav" title="listen"></audio></td><td>ding</td><td>text label &quot;Code&quot; appears</td><td>—</td></tr><tr><td>11.52s</td><td><audio controls preload="none" src="sfx/sfx_12.wav" title="listen"></audio></td><td>whoosh</td><td>styled text &quot;effort&quot; appears</td><td>—</td></tr><tr><td>12.37s</td><td><audio controls preload="none" src="sfx/sfx_13.wav" title="listen"></audio></td><td>ding</td><td>text label &quot;high&quot; appears</td><td>—</td></tr><tr><td>13.02s</td><td><audio controls preload="none" src="sfx/sfx_14.wav" title="listen"></audio></td><td>pop</td><td>—</td><td>—</td></tr><tr><td>15.00s</td><td><audio controls preload="none" src="sfx/sfx_15.wav" title="listen"></audio></td><td>whoosh</td><td>text label &quot;drop&quot; appears</td><td>text label &quot;drop&quot; appears</td></tr><tr><td>15.92s</td><td><audio controls preload="none" src="sfx/sfx_16.wav" title="listen"></audio></td><td>pop</td><td>text label &quot;of that video&quot; appears</td><td>text label &quot;of that video&quot; appears</td></tr><tr><td>17.98s</td><td><audio controls preload="none" src="sfx/sfx_17.wav" title="listen"></audio></td><td>ding</td><td>styled text &quot;instagram.com/&quot; appears</td><td>styled text &quot;instagram.com/&quot; appears</td></tr><tr><td>19.04s</td><td><audio controls preload="none" src="sfx/sfx_18.wav" title="listen"></audio></td><td>pop</td><td>text label &quot;com&quot; appears</td><td>text label &quot;com&quot; appears</td></tr><tr><td>19.43s</td><td><audio controls preload="none" src="sfx/sfx_19.wav" title="listen"></audio></td><td>ding</td><td>text label &quot;and make sure.&quot; appears</td><td>text label &quot;and make sure.&quot; appears</td></tr><tr><td>20.45s</td><td><audio controls preload="none" src="sfx/sfx_20.wav" title="listen"></audio></td><td>pop</td><td>text label &quot;exactly&quot; appears</td><td>text label &quot;prompt&quot; appears</td></tr><tr><td>21.29s</td><td><audio controls preload="none" src="sfx/sfx_21.wav" title="listen"></audio></td><td>pop</td><td>text label &quot;please edit&quot; appears</td><td>subtitle &quot;prompt.txt&quot; appears</td></tr><tr><td>23.01s</td><td><audio controls preload="none" src="sfx/sfx_22.wav" title="listen"></audio></td><td>pop</td><td>text label &quot;exact style&quot; appears</td><td>—</td></tr><tr><td>23.63s</td><td><audio controls preload="none" src="sfx/sfx_23.wav" title="listen"></audio></td><td>pop</td><td>text label &quot;as the&quot; appears</td><td>—</td></tr><tr><td>24.29s</td><td><audio controls preload="none" src="sfx/sfx_24.wav" title="listen"></audio></td><td>ding</td><td>text label &quot;video provided&quot; appears</td><td>—</td></tr><tr><td>24.71s</td><td><audio controls preload="none" src="sfx/sfx_25.wav" title="listen"></audio></td><td>pop</td><td>text label &quot;the&quot; appears</td><td>—</td></tr><tr><td>25.61s</td><td><audio controls preload="none" src="sfx/sfx_26.wav" title="listen"></audio></td><td>ding</td><td>text label &quot;to validate&quot; appears</td><td>—</td></tr><tr><td>25.95s</td><td><audio controls preload="none" src="sfx/sfx_27.wav" title="listen"></audio></td><td>ding</td><td>—</td><td>—</td></tr><tr><td>26.39s</td><td><audio controls preload="none" src="sfx/sfx_28.wav" title="listen"></audio></td><td>ding</td><td>text label &quot;your outputs are&quot; appears</td><td>—</td></tr><tr><td>26.81s</td><td><audio controls preload="none" src="sfx/sfx_29.wav" title="listen"></audio></td><td>pop</td><td>text label &quot;please&quot; appears</td><td>—</td></tr><tr><td>28.68s</td><td><audio controls preload="none" src="sfx/sfx_30.wav" title="listen"></audio></td><td>ding</td><td>text label &quot;the video is.&quot; appears</td><td>text label &quot;the video is.&quot; appears</td></tr><tr><td>29.95s</td><td><audio controls preload="none" src="sfx/sfx_31.wav" title="listen"></audio></td><td>ding</td><td>text label &quot;conceptually&quot; appears</td><td>text label &quot;conceptually&quot; appears</td></tr><tr><td>33.51s</td><td><audio controls preload="none" src="sfx/sfx_32.wav" title="listen"></audio></td><td>ding</td><td>text label &quot;of&quot; appears</td><td>text label &quot;of&quot; appears</td></tr><tr><td>33.80s</td><td><audio controls preload="none" src="sfx/sfx_33.wav" title="listen"></audio></td><td>ding</td><td>text label &quot;from&quot; appears</td><td>text label &quot;from&quot; appears</td></tr><tr><td>34.35s</td><td><audio controls preload="none" src="sfx/sfx_34.wav" title="listen"></audio></td><td>ding</td><td>—</td><td>text label &quot;any&quot; appears</td></tr><tr><td>34.67s</td><td><audio controls preload="none" src="sfx/sfx_35.wav" title="listen"></audio></td><td>whoosh</td><td>—</td><td>—</td></tr><tr><td>34.99s</td><td><audio controls preload="none" src="sfx/sfx_36.wav" title="listen"></audio></td><td>pop</td><td>text label &quot;moments&quot; appears</td><td>text label &quot;moments&quot; appears</td></tr><tr><td>35.72s</td><td><audio controls preload="none" src="sfx/sfx_37.wav" title="listen"></audio></td><td>pop</td><td>text label &quot;editing in the&quot; appears</td><td>text label &quot;editing in the&quot; appears</td></tr><tr><td>35.91s</td><td><audio controls preload="none" src="sfx/sfx_38.wav" title="listen"></audio></td><td>ding</td><td>text label &quot;Please&quot; appears</td><td>text label &quot;Please&quot; appears</td></tr><tr><td>37.29s</td><td><audio controls preload="none" src="sfx/sfx_39.wav" title="listen"></audio></td><td>pop</td><td>text label &quot;the visual&quot; appears</td><td>—</td></tr><tr><td>38.14s</td><td><audio controls preload="none" src="sfx/sfx_40.wav" title="listen"></audio></td><td>pop</td><td>text label &quot;audio aspects&quot; appears</td><td>—</td></tr><tr><td>38.51s</td><td><audio controls preload="none" src="sfx/sfx_41.wav" title="listen"></audio></td><td>pop</td><td>text label &quot;aspects of this&quot; appears</td><td>—</td></tr><tr><td>39.01s</td><td><audio controls preload="none" src="sfx/sfx_42.wav" title="listen"></audio></td><td>pop</td><td>text label &quot;please make sure&quot; appears</td><td>—</td></tr><tr><td>40.41s</td><td><audio controls preload="none" src="sfx/sfx_43.wav" title="listen"></audio></td><td>ding</td><td>text label &quot;76&quot; appears</td><td>text label &quot;76&quot; appears</td></tr><tr><td>40.99s</td><td><audio controls preload="none" src="sfx/sfx_44.wav" title="listen"></audio></td><td>pop</td><td>text label &quot;84&quot; appears</td><td>text label &quot;84&quot; appears</td></tr><tr><td>41.56s</td><td><audio controls preload="none" src="sfx/sfx_45.wav" title="listen"></audio></td><td>ding</td><td>text label &quot;100&quot; appears</td><td>text label &quot;100&quot; appears</td></tr><tr><td>42.04s</td><td><audio controls preload="none" src="sfx/sfx_46.wav" title="listen"></audio></td><td>ding</td><td>text label &quot;the&quot; appears</td><td>text label &quot;the&quot; appears</td></tr><tr><td>42.33s</td><td><audio controls preload="none" src="sfx/sfx_47.wav" title="listen"></audio></td><td>pop</td><td>text label &quot;the entire video&quot; appears</td><td>text label &quot;the entire video&quot; appears</td></tr><tr><td>43.65s</td><td><audio controls preload="none" src="sfx/sfx_48.wav" title="listen"></audio></td><td>pop</td><td>text label &quot;this&quot; appears</td><td>—</td></tr><tr><td>43.90s</td><td><audio controls preload="none" src="sfx/sfx_49.wav" title="listen"></audio></td><td>ding</td><td>text label &quot;und critique a h&quot; appears</td><td>—</td></tr><tr><td>45.86s</td><td><audio controls preload="none" src="sfx/sfx_50.wav" title="listen"></audio></td><td>ding</td><td>text label &quot;supply the input&quot; appears</td><td>text label &quot;supply the input&quot; appears</td></tr><tr><td>46.35s</td><td><audio controls preload="none" src="sfx/sfx_51.wav" title="listen"></audio></td><td>pop</td><td>text label &quot;and the prompt&quot; appears</td><td>text label &quot;and the prompt&quot; appears</td></tr><tr><td>47.58s</td><td><audio controls preload="none" src="sfx/sfx_52.wav" title="listen"></audio></td><td>pop</td><td>text label &quot;if you&#x27;re&quot; appears</td><td>text label &quot;if you&#x27;re&quot; appears</td></tr><tr><td>47.96s</td><td><audio controls preload="none" src="sfx/sfx_53.wav" title="listen"></audio></td><td>ding</td><td>text label &quot;lazy&quot; appears</td><td>text label &quot;lazy&quot; appears</td></tr><tr><td>48.95s</td><td><audio controls preload="none" src="sfx/sfx_54.wav" title="listen"></audio></td><td>ding</td><td>text label &quot;send thisvideo&quot; appears</td><td>text label &quot;send thisvideo&quot; appears</td></tr><tr><td>49.34s</td><td><audio controls preload="none" src="sfx/sfx_55.wav" title="listen"></audio></td><td>ding</td><td>text label &quot;to Claude and&quot; appears</td><td>text label &quot;prompt&quot; appears</td></tr><tr><td>50.54s</td><td><audio controls preload="none" src="sfx/sfx_56.wav" title="listen"></audio></td><td>ding</td><td>text label &quot;writing&quot; appears</td><td>text label &quot;writing&quot; appears</td></tr><tr><td>51.08s</td><td><audio controls preload="none" src="sfx/sfx_57.wav" title="listen"></audio></td><td>ding</td><td>text label &quot;just comment&quot; appears</td><td>text label &quot;just comment&quot; appears</td></tr></tbody></table></div>
+</details>
+<ul>
+<li>Remake: take a similar effect from your editor&#x27;s library and place it at that time</li>
+</ul>
+<details class="ref"><summary>Sound measurements and evidence</summary>
+<img class='sb' src="audio.png" alt="audio" loading="lazy">
+<ul>
+<li>Loudness -17.3 dBFS, peak -3.1 dBFS</li>
+<li>sound runs across cuts, laid in post as one bed (background changes 7.8dB at cuts vs 5.2dB within shots)</li>
+<li>Voice on 82% of the duration, pitch about 151.0Hz</li>
+<li>Voice source: human recording (human recording 73%, TTS voice-over 20%, native dialogue from the AI video model 7%)</li>
+<ul>
+<li>60% of the picture is live footage: the voice is most likely location sound or a human voice-over</li>
+</ul>
+<li>Effects source: location sound (location sound 65%, added in post from an SFX library / editor 24%, generated with the picture by the video model (native audio) 12%)</li>
+<ul>
+<li>The picture is mostly live footage: the ambience is most likely location sound</li>
+</ul>
+</ul>
+</details>
+</section>
+<section class='card' id='s9'><h2>Open questions</h2>
+<ul>
+<li>Shot #2 (3.6–6.7s): code / template render at only 55% confidence, runner-up 3D render</li>
+<li>Shot #3 (6.7–9.3s): live action at only 49% confidence, runner-up AI-generated video</li>
+<li>Shot #5 (13.6–21.3s): live action at only 49% confidence, runner-up AI-generated video</li>
+<li>Shot #11 (39.7–43.3s): live action at only 44% confidence, runner-up code / template render</li>
+<li>Shot #13 (44.7–47.6s): live action at only 48% confidence, runner-up AI avatar (talking head)</li>
+<li>No AI listened to the soundtrack (the review covered the picture only): real voice versus TTS is inferred from the waveform; the effects were picked off the mix where the sound jumps, so plosives and drum hits can be counted too. Play the stems and each effect under “Sound” to check</li>
+</ul>
+</section>
+<div class='part'><span>Part two</span><h1>Remake plan</h1></div>
+<section class='card' id='s10'><h2>Remake it yourself: do it in this order</h2>
+<p>Copy the method and the rhythm, not the pictures: keep what each part does and fill it with your own content and material.</p>
+<p>This is a talking head. Do the steps in this order; the detail for each is in the matching subsection below. 40% of the time is a motion-graphics explainer; its steps are included.</p>
+<ol>
+<li><b>Write the content</b>: write yours in the same 13 steps as the original (narrative line under “Content and structure”)</li>
+<li><b>Collect material</b>: the real material in the picture (live footage, UI screenshot, screen recording) needs the original files, listed under “What to prepare”; one reference image per recurring character to lock appearance across shots: James Goldbach</li>
+<li><b>Shoot</b>: phone held vertical, mostly close-up; light: backlit / background brighter than subject — the background (window, sky, bright wall) is brighter than the subject, which relies on bounce or exposure compensation, sit with your back to the window, with a bounce board / fill light at the camera to lift the face; grade: natural (close to the original colours) (setups under “Shoot”)</li>
+<li><b>Motion graphics</b>: have the agent make an editable first version and change the text and pictures on top of it rather than starting from scratch; the first version is only a start, where it differs from the original is under “Code build”</li>
+<li><b>Voice</b>: the original is human recording; record it yourself or use TTS; delivery per “Acting and emotion”</li>
+<li><b>Edit</b>: follow the order and lengths in the shot list; the original has 15 shots at 3.6s each</li>
+<li><b>Subtitles and styled text</b>: import <code>packaging/subtitles.srt</code> and replace the words; timing and style under “Packaging layer”</li>
+<li><b>Sound effects</b>: 57; place similar ones from a library at the times under “Sound”</li>
+<li><b>Put it together and compare</b>: hand the shots you made to the agent; it places them on the original timeline, keeps the original where yours are missing, and renders a side-by-side comparison with the original</li>
+</ol>
+<h3>What to prepare</h3>
+<ul>
+<li>Real files shown in the picture (screenshots, photos, recordings; get the originals):</li>
+<ul>
+<li><b>UI screenshot</b> (part of the frame): shots #2, #12, 4.5s in all</li>
+<li><b>UI screenshot</b> (part of the frame x0% y0% w100% h74%): shots #6, #8, #10, 11.4s in all</li>
+<li><b>screen recording</b> (part of the frame x0% y0% w100% h74%): shots #12, 1.4s in all</li>
+</ul>
+</ul>
+<h3>Shoot</h3>
+<p>Shoot every shot of one scene before moving to the next; within a scene, shoot the wider sizes first and the close-ups last so the lighting is set only once. Leave about 1s of handle at both ends of every take.</p>
+<p><b>S1</b>: shots #1, #3, #5, #7, #9, #11, #13, #14 (32.47s on screen); light graph-paper grid canvas, face in blue selection box, clean, bright, editor-canvas feel</p>
+<ul>
+<li>Lighting: backlit / background brighter than subject, key light frame left, three-quarter front, warm (about 3000–4000K)</li>
+<li>Setup close-up · fixed camera (tripod / mount / on the desk) · static: shots #1, #7, #11, #13, 13.2s on screen, shoot about 21.2s</li>
+<li>Setup close-up · moving camera (gimbal / handheld pan) · static: shots #3, #5, 10.4s on screen, shoot about 14.4s</li>
+<li>Setup close-up · handheld · static: shots #9, 3.8s on screen, shoot about 5.8s</li>
+<li>Setup extreme close-up · handheld · push-in: shots #14, 5.07s on screen, shoot about 7.1s</li>
+</ul>
+<h3>Code build</h3>
+<p>Have a strong coding model (such as Claude Opus 5.5 or later, or the Gemini 4 series) rebuild it in code as one project, optionally on an HTML video framework such as HyperFrames or Remotion: cuts, transitions and each shot&#x27;s key frames from &quot;Rhythm and key frames&quot;, layout, colours and elements from the scenes below. Text and UI are 100% controllable, changing copy is a data change.</p>
+<ul>
+<li>Part 1: shots #2 (3.6–6.7s)</li>
+<li>Part 2: shots #4 (9.3–13.6s)</li>
+<li>Part 3: shots #6 (21.3–27.9s)</li>
+<li>Part 4: shots #8 (31.1–32.8s)</li>
+<li>Part 5: shots #10 (36.6–39.7s)</li>
+<li>Part 6: shots #12 (43.3–44.7s)</li>
+<li>Part 7: shots #15 (52.7–54.4s)</li>
+</ul>
+<p>Remake assets (all in the report folder; hand them over together with the data below to whoever writes the code, or to an LLM):</p>
+<ul>
+<li><code>shots/shot_XXX_first.jpg</code> / <code>_last.jpg</code>: first / last frame of each shot at full size, for layout, type size and margins</li>
+<li><code>shots/shot_XXX_strip.jpg</code>: key frames about every 0.5 s, to follow the animation</li>
+<li><code>shots/shot_XXX_elements.jpg</code> and <code>_el_NN.jpg</code> / <code>_st_NN.jpg</code> / <code>_ly_NN.jpg</code>: full-size crop of every element once settled, numbered as in the motion timeline; redraw shapes from them, cut out icons, logos and illustrations that cannot be redrawn</li>
+<li><code>packaging/overlays.ass</code>, <code>packaging/timeline.json</code>: timing, position and colour of the text</li>
+</ul>
+<p>How to build the pictures (by the measured picture type):</p>
+<ul>
+<li>vector shapes: SVG shapes + interpolate() / spring() keyframes, positions and timing measured from the frame</li>
+<li>kinetic type: Word-by-word spring() entrances (offset + scale + opacity), highlight boxes on key words; match font, size and leading from the frame</li>
+<li>line art / dots: SVG paths drawn on with stroke-dashoffset, or Canvas flow lines from a noise field / dots placed on a target shape; match stroke width, colour and density from the frame</li>
+</ul>
+<div class='tw'><table><thead><tr><th>Shot</th><th>Time</th><th>Build</th><th>Picture</th><th>Camera</th><th>Colours</th><th>On-screen text</th></tr></thead><tbody><tr><td>#2</td><td>3.6–6.7s</td><td>vector shapes</td><td>Two phone mockups side by side showing reels labelled &#x27;Already good&#x27; with 2.1M views, an arrow pointing to &#x27;Your video&#x27;; caption words highlight below as spoken.</td><td>static frame, elements move inside it</td><td>ground #e3e6e1 · #f8fbfa #caccc3 #101415 #1d91f7 · drawn #121314 #1b8df4 #a4aaa9</td><td>step / reels / top this week / saved reels</td></tr><tr><td>#4</td><td>9.3–13.6s</td><td>kinetic type</td><td>Step 2: a dark Claude Code terminal fills the frame; caption &#x27;open up a Claude Code session, use Opus 5.5, the better model&#x27;.</td><td>static</td><td>ground #e4e6df · #020608 #121617 #d0d3ce #2b2e31 · drawn #050607 #161717</td><td>(or anything newer) / video-edit-zsh / $ claude / claude / Claude Code / Message Claude..</td></tr><tr><td>#6</td><td>21.3–27.9s</td><td>line art / dots</td><td>Step 3: the prompt.txt document full screen; the 4 numbered instructions with a blue highlight sweeping down them in sync with the voiceover; huge caption words echo each line below.</td><td>static</td><td>ground #e2e5e0 · #fafcfc #ced1cc #2395f6 #86c5f3 · drawn #aaaca7 #148af5 #252823 #64adea</td><td>prompt.txt / Please edit / the raw video footage in the. / Please edit the raw video. / footage in the / Please edit the raw video footage.</td></tr><tr><td>#8</td><td>31.1–32.8s</td><td>line art / dots</td><td>The prompt.txt document again; &#x27;please sample, view and critique&#x27; with the blue highlight moving down the list.</td><td>static frame, elements move inside it</td><td>ground #e2e5e0 · #fafcfc #ccd0cd #9ca09d #787c7a · drawn #a9adab #242622 #2490f2 #676966</td><td>video is perfect. / prompt.txt / Please edit the raw video footage in the. / Please edit the raw video footage in the / exact style as the video provided in the</td></tr><tr><td>#10</td><td>36.6–39.7s</td><td>line art / dots</td><td>The prompt.txt document again; &#x27;please hill climb the visual and audio aspects of this video&#x27;.</td><td>static</td><td>ground #e2e5e0 · #fafcfc #cdd1ce #818583 #a6aba8 · drawn #a8abaa #252725 #2591f3 #636563</td><td>prompt.txt / Please edit the raw video footage in the / Please edit the raw video footage in the. / exact style as the video provided in the</td></tr><tr><td>#12</td><td>43.3–44.7s</td><td>kinetic type</td><td>Blue transcript lines fill the frame; &#x27;please just try this once&#x27; with &#x27;once&#x27; white on blue.</td><td>push in 1%/s</td><td>ground #e2e5e0 · #f7fdfb #178ff6 #82c4f2 #53aaf3 · drawn #148af6 #4899e2 #171918</td><td>prompt.txt / Please edit the raw video footage in the / Claude Code / exact style as the video provided in the</td></tr><tr><td>#15</td><td>52.7–54.4s</td><td>kinetic type</td><td>End card: &#x27;comment VIDEO and I&#x27;ll send you the prompt&#x27; with a down arrow, on the light grid background.</td><td>static</td><td>ground #dfe2db · #008cf7 #a2cce9 #fafcfc #aeb1ac · drawn #1089f7 #141410</td><td>comment / VIDEO / and I&#x27;ll send you the prompt</td></tr></tbody></table></div>
+<p><b>Picture scenes</b> (a new scene whenever what is drawn moves or changes shape as a whole inside a shot. <code>frames/</code> holds first / middle / last full-size frames per scene, <code>scene_XX_layer.png</code> the drawn layer of the middle frame (background and text removed, alpha by how strongly it stands out), <code>frames/points/scene_XX.json</code> samples of that layer, one <code>x y r g b a</code> per row with x, y in 0–1. Place particles, trace lines or redraw shapes from these instead of guessing from a description. <code>track</code> in <code>frames/scenes.json</code> follows the layer&#x27;s centre and spread over time)</p>
+<div class='tw'><table><thead><tr><th>Scene</th><th>Shot</th><th>Time</th><th>Ground</th><th>Background glow</th><th>Drawn colours</th><th>Pieces</th><th>Area (x0 y0 x1 y1)</th><th>Motion</th></tr></thead><tbody><tr><td>scene_01</td><td>#2</td><td>3.6–5.1s</td><td>#e2e6dd</td><td>#545d5e, centre (0.28, 0.32), radius 0.14</td><td>#111514 #aeafa2</td><td>173</td><td>0.06 0.23 0.95 0.76</td><td>near still</td></tr><tr><td>scene_02</td><td>#2</td><td>5.1–6.7s</td><td>#e2e5dc</td><td>#4e5758, centre (0.49, 0.32), radius 0.20</td><td>#111513 #2291eb #a6afab</td><td>158</td><td>0.10 0.23 0.84 0.76</td><td>morphs in from the last scene</td></tr><tr><td>scene_03</td><td>#4</td><td>9.3–13.6s</td><td>#e2e6dc</td><td>#050908, centre (0.50, 0.39), radius 0.52</td><td>#060a08 #2f9aea</td><td>53</td><td>0.03 0.15 0.95 0.77</td><td>near still</td></tr><tr><td>scene_04</td><td>#6</td><td>21.3–23.6s</td><td>#e2e6dc</td><td>#c9cfc6, centre (0.50, 0.49), radius 0.47</td><td>#a4a99f #b8bdb6</td><td>292</td><td>0.02 0.13 0.98 0.78</td><td>near still</td></tr><tr><td>scene_05</td><td>#6</td><td>23.6–27.9s</td><td>#e1e6db</td><td>#c7ccc4, centre (0.54, 0.52), radius 0.45</td><td>#a8aca4 #20251e #2794ec</td><td>370</td><td>0.04 0.17 0.97 0.77</td><td>morphs in from the last scene</td></tr><tr><td>scene_06</td><td>#8</td><td>31.1–32.8s</td><td>#e2e6dc</td><td>#cfd4cb, centre (0.53, 0.55), radius 0.41</td><td>#abb1a9 #2a2f29 #2893eb</td><td>292</td><td>0.02 0.13 0.98 0.73</td><td>zoom in 1%/s</td></tr><tr><td>scene_07</td><td>#10</td><td>36.6–39.7s</td><td>#e2e6dc</td><td>#cad0c7, centre (0.56, 0.65), radius 0.26</td><td>#1f251d #a5aba3 #2793eb</td><td>310</td><td>0.02 0.14 0.97 0.77</td><td>near still</td></tr><tr><td>scene_08</td><td>#15</td><td>52.7–54.4s</td><td>#e3e5da</td><td>#88afc7, centre (0.49, 0.46), radius 0.33</td><td>#1992f0 #161912</td><td>215</td><td>0.15 0.32 0.84 0.73</td><td>near still</td></tr></tbody></table></div>
+<p>Per-shot motion timeline (measured: positions in % of frame width / height, colours sampled once the element settles; read together with the key-frame strip)</p>
+<details class="ref"><summary>Motion #2 3.6–6.7s · 5 events</summary>
+<img class='sb' src="shots/shot_002_strip.jpg" alt="#2 3.6–6.7s" loading="lazy">
+<ul>
+<li>Ground #e3e6e1; other main colours #f8fbfa #caccc3 #101415 #1d91f7; drawn layer #121314 #1b8df4 #a4aaa9</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_002_elements.jpg" alt="#2 3.6–6.7s" loading="lazy">
+<ul>
+<li>S1. never moves: shape / text block · x 7%–93%, y 19%–65% · #fcfdfb · text “Already good. / Already good / Your video.” · <a href="shots/shot_002_st_01.jpg">crop</a></li>
+<li>S2. never moves: vertical line · x 7%–9%, y 20%–54% · #fcfdfb · <a href="shots/shot_002_st_02.jpg">crop</a></li>
+<li>S3. never moves: shape / text block · x 18%–40%, y 29%–36% · #111113 · <a href="shots/shot_002_st_03.jpg">crop</a></li>
+<li>S4. never moves: shape / text block · x 18%–27%, y 42%–49% · #c9c7b9 · <a href="shots/shot_002_st_04.jpg">crop</a></li>
+<li>S5. never moves: shape / text block · x 29%–40%, y 42%–49% · #cbc6b9 · text “step” · <a href="shots/shot_002_st_05.jpg">crop</a></li>
+<li>S6. never moves: shape / text block · x 27%–31%, y 45%–48% · #a5a093 · <a href="shots/shot_002_st_06.jpg">crop</a></li>
+<li>S7. never moves: shape / text block · x 22%–36%, y 50%–51% · #a5a093 · <a href="shots/shot_002_st_07.jpg">crop</a></li>
+<li><a href="shots/shot_002_ly_01.jpg">crop L1</a> <a href="shots/shot_002_ly_02.jpg">crop L2</a> · Continuous layer: 8% of the frame moves through the whole shot (x 2%–98%, y 15%–78%), e.g. drifting gradients, particle flow, breathing glow</li>
+<li>3.63–3.70s · middle (x 2%–98%, y 14%–65%) · changes, instant · #f0f0eb · text “reels / top this week / Already good. / Already good” · <a href="shots/shot_002_el_01.jpg">crop</a></li>
+<li>4.50–4.70s · middle left (x 7%–49%, y 18%–56%) · changes, moves upward, ease-out · #b5cbea · text “reels / top this week / Already good. / Already good” · <a href="shots/shot_002_el_02.jpg">crop</a></li>
+<li>5.17–6.57s · middle (x 9%–87%, y 21%–62%) · changes, moves leftward, ease-out · #a6c3b9 · text “Already good. / Already good / Your video.” · <a href="shots/shot_002_el_03.jpg">crop</a></li>
+<li>6.17–6.23s · bottom (x 18%–56%, y 71%–79%) · changes, instant · #3e92f9 · text “the secret is / you get Claude / to copy” · <a href="shots/shot_002_el_04.jpg">crop</a></li>
+<li>6.43–6.50s · bottom (x 53%–80%, y 71%–79%) · appears, instant · #388df8 · <a href="shots/shot_002_el_05.jpg">crop</a></li>
+</ul>
+</details>
+<details class="ref"><summary>Motion #4 9.3–13.6s · 5 events</summary>
+<img class='sb' src="shots/shot_004_strip.jpg" alt="#4 9.3–13.6s" loading="lazy">
+<ul>
+<li>Ground #e4e6df; other main colours #020608 #121617 #d0d3ce #2b2e31; drawn layer #050607 #161717</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_004_elements.jpg" alt="#4 9.3–13.6s" loading="lazy">
+<ul>
+<li>S1. never moves: horizontal line · x 13%–40%, y 16%–17% · #141416 · text “Message Claude..” · <a href="shots/shot_004_st_01.jpg">crop</a></li>
+<li>S2. never moves: horizontal line · x 60%–93%, y 16%–17% · #141416 · <a href="shots/shot_004_st_02.jpg">crop</a></li>
+<li>S3. never moves: shape / text block · x 7%–93%, y 20%–61% · #050507 · text “$ claude / claude / Claude Code v2.1” · <a href="shots/shot_004_st_03.jpg">crop</a></li>
+<li>S4. never moves: shape / text block · x 16%–20%, y 25%–26% · #060608 · <a href="shots/shot_004_st_04.jpg">crop</a></li>
+<li>S5. never moves: shape / text block · x 36%–69%, y 25%–32% · #050507 · <a href="shots/shot_004_st_05.jpg">crop</a></li>
+<li>S6. never moves: shape / text block · x 20%–33%, y 26%–30% · #060608 · text “Claude Code v2.1 / ~/video-edit / CLaude Code v2.1” · <a href="shots/shot_004_st_06.jpg">crop</a></li>
+<li>S7. never moves: shape / text block · x 9%–13%, y 29%–30% · #050507 · <a href="shots/shot_004_st_07.jpg">crop</a></li>
+<li>S8. never moves: shape / text block · x 9%–18%, y 31%–32% · #060608 · <a href="shots/shot_004_st_08.jpg">crop</a></li>
+<li><a href="shots/shot_004_ly_01.jpg">crop L1</a> <a href="shots/shot_004_ly_02.jpg">crop L2</a> · Continuous layer: 9% of the frame moves through the whole shot (x 2%–98%, y 15%–79%), e.g. drifting gradients, particle flow, breathing glow</li>
+<li>9.37–9.90s · middle (x 2%–98%, y 14%–63%) · changes, unfolds downward (draw-on / grow / wipe), instant · #080808 · text “video-edit-zsh / $ claude / claude” · <a href="shots/shot_004_el_01.jpg">crop</a></li>
+<li>10.30–11.23s · bottom left (x 7%–29%, y 72%–79%) · appears, ease-in-out · #3a3a36 · text “Claude / to” · <a href="shots/shot_004_el_02.jpg">crop</a></li>
+<li>11.17–11.43s · middle (x 2%–71%, y 16%–60%) · changes, moves upward, ease-in · #233b3f · text “video-edit-zsh / $ claude / claude” · <a href="shots/shot_004_el_03.jpg">crop</a></li>
+<li>12.63–13.50s · middle (x 0%–98%, y 20%–60%) · changes, moves downward, ease-in-out · #26333b · text “$ claude / claude / Claude Code v2.1” · <a href="shots/shot_004_el_04.jpg">crop</a></li>
+<li>13.30–13.37s · bottom right (x 67%–78%, y 72%–78%) · appears, instant · #3e3e3b · text “5.5” · <a href="shots/shot_004_el_05.jpg">crop</a></li>
+</ul>
+</details>
+<details class="ref"><summary>Motion #6 21.3–27.9s · 2 events</summary>
+<img class='sb' src="shots/shot_006_strip.jpg" alt="#6 21.3–27.9s" loading="lazy">
+<ul>
+<li>Ground #e2e5e0; other main colours #fafcfc #ced1cc #2395f6 #86c5f3; drawn layer #aaaca7 #148af5 #252823 #64adea</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_006_elements.jpg" alt="#6 21.3–27.9s" loading="lazy">
+<ul>
+<li>S1. never moves: shape / text block · x 4%–93%, y 16%–71% · #fcfdfb · text “Please edit / the raw video footage in the. / exact style as the video provided in the” · <a href="shots/shot_006_st_01.jpg">crop</a></li>
+<li>S2. never moves: shape / text block · x 22%–93%, y 16%–26% · #fcfdfb · text “Please edit / the raw video footage in the. / exact style as the video provided in the” · <a href="shots/shot_006_st_02.jpg">crop</a></li>
+<li>S3. never moves: shape / text block · x 20%–24%, y 46%–47% · #fcfdfb · <a href="shots/shot_006_st_03.jpg">crop</a></li>
+<li><a href="shots/shot_006_ly_01.jpg">crop L1</a> <a href="shots/shot_006_ly_02.jpg">crop L2</a> · Continuous layer: 17% of the frame moves through the whole shot (x 2%–91%, y 12%–78%), e.g. drifting gradients, particle flow, breathing glow</li>
+<li>25.27–27.80s · middle (x 7%–93%, y 18%–73%) · changes, moves upward, ease-in-out · #d0d8ef · text “Please edit / the raw video footage in the. / exact style as the video provided in the” · <a href="shots/shot_006_el_01.jpg">crop</a></li>
+<li>27.27–27.33s · bottom (x 31%–67%, y 71%–74%) · disappears, instant · #0e89f9 · text “please edit / raw video / raw video footage” · <a href="shots/shot_006_el_02.jpg">crop</a></li>
+</ul>
+</details>
+<details class="ref"><summary>Motion #8 31.1–32.8s · 6 events</summary>
+<img class='sb' src="shots/shot_008_strip.jpg" alt="#8 31.1–32.8s" loading="lazy">
+<ul>
+<li>Ground #e2e5e0; other main colours #fafcfc #ccd0cd #9ca09d #787c7a; drawn layer #a9adab #242622 #2490f2 #676966</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_008_elements.jpg" alt="#8 31.1–32.8s" loading="lazy">
+<ul>
+<li>S1. never moves: shape / text block · x 4%–93%, y 16%–70% · #fcfdfb · text “Please edit the raw video footage in the. / exact style as the video provided in the / link.” · <a href="shots/shot_008_st_01.jpg">crop</a></li>
+<li>S2. never moves: shape / text block · x 18%–93%, y 16%–29% · #fcfdfb · text “Please edit the raw video footage in the. / exact style as the video provided in the / link.” · <a href="shots/shot_008_st_02.jpg">crop</a></li>
+<li><a href="shots/shot_008_ly_01.jpg">crop L1</a> <a href="shots/shot_008_ly_02.jpg">crop L2</a> · Continuous layer: 29% of the frame moves through the whole shot (x 2%–98%, y 12%–78%), e.g. drifting gradients, particle flow, breathing glow</li>
+<li>31.13–31.20s · top (x 13%–87%, y 22%–24%) · disappears, instant · #9d9e9c · text “exact style as the video provided in the / link.” · <a href="shots/shot_008_el_01.jpg">crop</a></li>
+<li>32.20–32.67s · top (x 13%–93%, y 16%–30%) · changes, moves rightward, ease-in-out · #a7a8a7 · text “Please edit the raw video footage in the. / exact style as the video provided in the / link.” · <a href="shots/shot_008_el_02.jpg">crop</a></li>
+<li>32.40–32.73s · middle (x 16%–87%, y 32%–34%) · appears, ease-in-out · #abacaa · text “please make sure that the transcript of / the video is audibly and conceptually. / the video is audibly and conceptually” · <a href="shots/shot_008_el_03.jpg">crop</a></li>
+<li>32.47–32.67s · middle left (x 13%–44%, y 66%–67%) · appears, slides rightward, ease-in-out · #c2c3c1 · text “video is perfect.” · <a href="shots/shot_008_el_04.jpg">crop</a></li>
+<li>32.60–32.80s · middle (x 13%–71%, y 46%–47%) · appears, slides leftward, ease-in-out · #d1d2ce · text “density of frames from any key. / moments where there&#x27;s editing in the / density of frames from any key” · <a href="shots/shot_008_el_05.jpg">crop</a></li>
+<li>32.60–32.80s · middle (x 13%–62%, y 60%–61%) · appears, slides leftward, linear · #c3c4c1 · text “aspects of this video through multiple / iterations until you verify that the entire” · <a href="shots/shot_008_el_06.jpg">crop</a></li>
+</ul>
+</details>
+<details class="ref"><summary>Motion #10 36.6–39.7s · 4 events</summary>
+<img class='sb' src="shots/shot_010_strip.jpg" alt="#10 36.6–39.7s" loading="lazy">
+<ul>
+<li>Ground #e2e5e0; other main colours #fafcfc #cdd1ce #818583 #a6aba8; drawn layer #a8abaa #252725 #2591f3 #636563</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_010_elements.jpg" alt="#10 36.6–39.7s" loading="lazy">
+<ul>
+<li>S1. never moves: shape / text block · x 4%–93%, y 16%–71% · #fcfdfb · text “Please edit the raw video footage in the / exact style as the video provided in the / link.” · <a href="shots/shot_010_st_01.jpg">crop</a></li>
+<li>S2. never moves: shape / text block · x 18%–93%, y 16%–29% · #fcfdfb · text “Please edit the raw video footage in the / exact style as the video provided in the / link.” · <a href="shots/shot_010_st_02.jpg">crop</a></li>
+<li><a href="shots/shot_010_ly_01.jpg">crop L1</a> <a href="shots/shot_010_ly_02.jpg">crop L2</a> · Continuous layer: 23% of the frame moves through the whole shot (x 2%–98%, y 12%–78%), e.g. drifting gradients, particle flow, breathing glow</li>
+<li>37.10–37.30s · bottom (x 44%–87%, y 72%–75%) · disappears, moves leftward, ease-in-out · #69a8f8 · text “hill / climb / audio aspects” · <a href="shots/shot_010_el_01.jpg">crop</a></li>
+<li>38.97–39.70s · middle (x 13%–93%, y 16%–64%) · changes, moves rightward, ease-in-out · #9fadcf · text “Please edit the raw video footage in the / exact style as the video provided in the / link.” · <a href="shots/shot_010_el_02.jpg">crop</a></li>
+<li>39.03–39.70s · middle (x 13%–71%, y 46%–47%) · appears, slides leftward, ease-in-out · #939492 · text “density of frames from any key. / moments where there&#x27;s editing in the / density of frames from any key” · <a href="shots/shot_010_el_03.jpg">crop</a></li>
+<li>39.10–39.70s · middle (x 13%–87%, y 60%–68%) · changes, moves rightward, linear · #d1d8e9 · text “aspects of this video through multiple / iterations until you verify that the entire / video is perfect..” · <a href="shots/shot_010_el_04.jpg">crop</a></li>
+</ul>
+</details>
+<details class="ref"><summary>Motion #12 43.3–44.7s · 3 events</summary>
+<img class='sb' src="shots/shot_012_strip.jpg" alt="#12 43.3–44.7s" loading="lazy">
+<ul>
+<li>Ground #e2e5e0; other main colours #f7fdfb #178ff6 #82c4f2 #53aaf3; drawn layer #148af6 #4899e2 #171918</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_012_elements.jpg" alt="#12 43.3–44.7s" loading="lazy">
+<ul>
+<li><a href="shots/shot_012_ly_01.jpg">crop L1</a> <a href="shots/shot_012_ly_02.jpg">crop L2</a> · Continuous layer: 40% of the frame moves through the whole shot (x 0%–98%, y 12%–79%), e.g. drifting gradients, particle flow, breathing glow</li>
+<li>43.73–44.60s · middle (x 22%–93%, y 16%–65%) · changes, moves downward, ease-in · #449efb · text “Please edit the raw video footage in the / exact style as the video provided in the / To validate that your outputs are perfect,” · <a href="shots/shot_012_el_01.jpg">crop</a></li>
+<li>44.07–44.60s · middle right (x 56%–87%, y 36%–37%) · appears, linear · #389cf8 · <a href="shots/shot_012_el_02.jpg">crop</a></li>
+<li>44.20–44.60s · middle (x 27%–87%, y 50%–51%) · appears, slides leftward, linear · #278deb · text “moments where there&#x27;s editing in the” · <a href="shots/shot_012_el_03.jpg">crop</a></li>
+</ul>
+</details>
+<details class="ref"><summary>Motion #15 52.7–54.4s · 2 events</summary>
+<img class='sb' src="shots/shot_015_strip.jpg" alt="#15 52.7–54.4s" loading="lazy">
+<ul>
+<li>Ground #dfe2db; other main colours #008cf7 #a2cce9 #fafcfc #aeb1ac; drawn layer #1089f7 #141410</li>
+</ul>
+<p>Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in <code>shots/</code>:</p>
+<img class='sb' src="shots/shot_015_elements.jpg" alt="#15 52.7–54.4s" loading="lazy">
+<ol>
+<li>52.77–52.83s · middle (x 20%–78%, y 29%–40%) · appears, instant · #3a6662 · text “comment” · <a href="shots/shot_015_el_01.jpg">crop</a></li>
+<li>52.77–53.10s · middle (x 9%–89%, y 39%–61%) · changes, moves downward, linear · #dadfdc · text “VIDEO / and I&#x27;ll send you the prompt” · <a href="shots/shot_015_el_02.jpg">crop</a></li>
+</ol>
+</details>
+<h3>Acting and emotion</h3>
+<p>In a prompt, describe the visible expression and movement rather than words like “happy” or “sad”, and keep it smaller rather than bigger (strong emotion words tend to give mask faces and forced smiles); get the expression right in the first frame; for shots with lines, make the voice with its delivery first and let the picture act to it. For generated shots the Face and Movement below are already in the generation-unit prompts.</p>
+<div class='tw'><table><thead><tr><th>Shot</th><th>Who</th><th>Emotion (strength)</th><th>Face</th><th>Movement / change</th><th>Delivery</th><th>How to get it</th></tr></thead><tbody><tr><td>#1</td><td>James Goldbach</td><td>energetic and confid (strong) ★key</td><td>direct to camera, fast speech, expressive eyebrows and smile</td><td>head and shoulders, selfie framing</td><td>fast energetic male voiceover, single speaker</td><td>actor plays it</td></tr><tr><td>#3</td><td>James Goldbach</td><td>energetic and confid (strong) ★key</td><td>direct to camera, fast speech, expressive eyebrows and smile</td><td>head and shoulders, selfie framing</td><td>fast energetic male voiceover, single speaker</td><td>actor plays it</td></tr><tr><td>#5</td><td>James Goldbach</td><td>energetic and confid (strong) ★key</td><td>direct to camera, fast speech, expressive eyebrows and smile</td><td>head and shoulders, selfie framing</td><td>fast energetic male voiceover, single speaker</td><td>actor plays it</td></tr><tr><td>#7</td><td>James Goldbach</td><td>energetic and confid (strong) ★key</td><td>direct to camera, fast speech, expressive eyebrows and smile</td><td>head and shoulders, selfie framing</td><td>fast energetic male voiceover, single speaker</td><td>actor plays it</td></tr><tr><td>#9</td><td>James Goldbach</td><td>energetic and confid (strong) ★key</td><td>direct to camera, fast speech, expressive eyebrows and smile</td><td>head and shoulders, selfie framing</td><td>fast energetic male voiceover, single speaker</td><td>actor plays it</td></tr><tr><td>#11</td><td>James Goldbach</td><td>energetic and confid (strong) ★key</td><td>direct to camera, fast speech, expressive eyebrows and smile</td><td>head and shoulders, selfie framing</td><td>fast energetic male voiceover, single speaker</td><td>actor plays it</td></tr><tr><td>#13</td><td>James Goldbach</td><td>energetic and confid (strong) ★key</td><td>direct to camera, fast speech, expressive eyebrows and smile</td><td>head and shoulders, selfie framing</td><td>fast energetic male voiceover, single speaker</td><td>actor plays it</td></tr><tr><td>#14</td><td>James Goldbach</td><td>energetic and confid (strong) ★key</td><td>direct to camera, fast speech, expressive eyebrows and smile</td><td>head and shoulders, selfie framing</td><td>fast energetic male voiceover, single speaker</td><td>actor plays it</td></tr></tbody></table></div>
+<ul>
+<li><b>actor plays it</b>: Filmed: hand the face, movement and delivery to the actor as direction, and rehearse the pauses and tone against the original once</li>
+</ul>
+<h3>Edit</h3>
+<ul>
+<li>Cut in the order and lengths of the shot list</li>
+<li>Approach: 15 shots, 14 hard cuts, about 15.5 cuts per minute; a new visual beat every 2 to 4 seconds; hard cuts between face and screen; graphics scale and slide in; captions pop word by word in sync with speech.</li>
+<li>Rhythm: 15.5 cuts per minute, 4.06s average live-action shot; 3 camera set-up(s) / location(s); 0 jump cut(s) and 0 punch-in(s) within the same set-up; inserts (screenshots / screen recordings / cards / stock) take 40%; transitions cut×14</li>
+</ul>
+</section>
+<section class='card' id='s11'><h2>Appendix</h2>
+<h3>Shot by shot</h3>
+<p>Each shot has two parts: what is visible on screen, and how the tools infer it was made (with the basis); remake prompts last. Folded by default.</p>
+<details class="ref"><summary>#1 00:00.000–00:03.567 · live action + code / editor overlays (text labels, subtitles, title); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_001.jpg" alt="shot_001" loading="lazy">
+<p><b>Visible on screen</b> (check against the frames)</p>
+<ul>
+<li>Picture: Hook: title card &#x27;The secret to editing with Claude&#x27; above a black card counting editing hours 7h to 14h, then a huge &#x27;Oh&#x27;; James&#x27;s face below in a blue selection box with white handles and a cursor, on a light graph-paper grid.</li>
+<li>Acting: energetic and confid (strong) · direct to camera, fast speech, expressive eyebrows and smile; delivery: fast energetic male voiceover, single speaker</li>
+<li>Camera / lighting: close-up; fixed camera (tripod / mount / on the desk); backlit / background brighter than subject; key light frame left, three-quarter front; lighting ratio about 1.9:1 (0.9 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (text/bottom): the secret</li>
+<li>Text track (subtitle/middle): Hours you spend editing / Oh / 3h / 7h</li>
+<li>Text track (subtitle/middle): there&#x27;s a. / to creating / to creating videos / with Claude</li>
+<li>Text track (subtitle/middle): 11h / 14h / Oh</li>
+<li>[Muse review] Real selfie footage: natural skin texture and hair strands, no morphing or texture flicker</li>
+<li>[Muse review] Curtain folds and room background are photographic, with sensor noise</li>
+<li>[Muse review] Native 30fps, no 24-to-30 duplicate frames, no AIGC marker</li>
+<li>[Muse review] Face moves naturally with speech; eyes, mouth and head motion are physically consistent</li>
+</ul>
+<p><b>How it was made, as inferred by the tools</b> (inferred, not seen)</p>
+<ul>
+<li>Inference: live action 65%, AI avatar (talking head) 10%, AI-generated video 10% (fused_agent)</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Basis (tool measurements, not necessarily visible to the eye):</li>
+<ul>
+<li>A face covers 9% of the frame and appears in 100% of sampled frames: a close-up of a person, flat colour blocks mostly come from walls / clothing, rendered-texture cues down-weighted</li>
+<li>Photographic texture: noise σ=0.10, 113 colours, 26% flat blocks</li>
+<li>The whole file is native 30fps and photographic shots carry no 24fps-source duplicate frames (100% of the duration): common in straight-from-phone footage, but generators can output 30fps and frame interpolation leaves no duplicates, so this is weak evidence</li>
+<li>100% of sampled frames show a frontal face on a fixed camera, voice on the audio track</li>
+</ul>
+</ul>
+<ul>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); it can also be remade with AI instead; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>First-frame image prompt: James Goldbach selfie close-up on a light graph-paper grid background, face inside a blue selection box with white resize handles and a cursor arrow; black rounded card above showing a big white number</li>
+<li>Image-to-video motion prompt: Card pops in with a scale pop; number ticks up; face stays fixed in the selection box</li>
+<li>Full video prompt: Face talks fast to camera; the number card counts up 7h to 14h, then the card flips to a huge white &#x27;Oh&#x27;</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#2 00:03.567–00:06.667 · code / template render; brings in real material (UI screenshot)</summary>
+<img class='sb' src="shots/shot_002.jpg" alt="shot_002" loading="lazy">
+<p><b>Visible on screen</b> (check against the frames)</p>
+<ul>
+<li>Picture: Two phone mockups side by side showing reels labelled &#x27;Already good&#x27; with 2.1M views, an arrow pointing to &#x27;Your video&#x27;; caption words highlight below as spoken.</li>
+<li>Text track (text in the picture/bottom): the secret is / you get Claude / to copy / video</li>
+<li>Text track (text in the picture/middle): Already good. / Already good / Your video. / Your video</li>
+<li>Text track (text in the picture/middle): step</li>
+<li>Text track (text in the picture/top): reels / top this week / saved reels</li>
+<li>[Muse review] Two real Instagram Reels phone mockups with readable UI: &#x27;Already good&#x27;, 2.1M views</li>
+<li>[Muse review] Text and icons are crisp real UI, not generated; layout matches Instagram&#x27;s reels interface</li>
+<li>[Muse review] Window scales up smoothly over the grid background</li>
+</ul>
+<p><b>How it was made, as inferred by the tools</b> (inferred, not seen)</p>
+<ul>
+<li>Inference: code / template render 55%, 3D render 38%, screen recording / screenshot 2% (fused_agent)</li>
+<li>Material: mixed (includes real material): UI screenshot</li>
+<li>Basis (tool measurements, not necessarily visible to the eye):</li>
+<ul>
+<li>Rendered texture: 43% flat colour blocks, 95% of pixels use only 13 colours, 67% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period None frames, correlation 0.00) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+</ul>
+</ul>
+<ul>
+<li>Remake: Code render: have a strong coding model (such as Claude Opus 5.5 or later, or the Gemini 4 series) rebuild it in code from the rhythm, key frames and layout, optionally on an HTML video framework such as HyperFrames or Remotion; 100% controllable, no video model needed; real material the user must supply: UI screenshot (part of the frame)</li>
+<ul>
+<li>First-frame image prompt: Two iPhone mockups side by side on a light graph-paper grid, each showing an Instagram reel with view count, left one blue-outlined and labelled &#x27;Already good&#x27;</li>
+<li>Image-to-video motion prompt: Slow push-in on the mockups; caption words highlight in blue as spoken</li>
+<li>Full video prompt: Mockups scale up slightly; a blue arrow draws from the good reel to &#x27;Your video&#x27;</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#3 00:06.667–00:09.300 · live action + code / editor overlays (subtitles, title); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_003.jpg" alt="shot_003" loading="lazy">
+<p><b>Visible on screen</b> (check against the frames)</p>
+<ul>
+<li>Picture: Face in the blue selection box under a &#x27;saved reels&#x27; window; step 1: find a video whose editing style you like. James raises a finger as he makes the point.</li>
+<li>Acting: energetic and confid (strong) · direct to camera, fast speech, expressive eyebrows and smile; delivery: fast energetic male voiceover, single speaker</li>
+<li>Camera / lighting: close-up; moving camera (gimbal / handheld pan); backlit / background brighter than subject; key light frame left, three-quarter front; lighting ratio about 1.9:1 (0.9 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (subtitle/middle): find / find a video / whose editing / style</li>
+<li>Text track (subtitle/middle): this style. / this style</li>
+<li>Text track (title/top): saved reels</li>
+<li>[Muse review] Real selfie footage: natural skin, hair and hand gesture, photographic room background</li>
+<li>[Muse review] Native 30fps, no duplicate frames, no AIGC marker</li>
+</ul>
+<p><b>How it was made, as inferred by the tools</b> (inferred, not seen)</p>
+<ul>
+<li>Inference: live action 48%, AI-generated video 17%, AI avatar (talking head) 13% (fused_agent)</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Basis (tool measurements, not necessarily visible to the eye):</li>
+<ul>
+<li>A face covers 10% of the frame and appears in 100% of sampled frames: a close-up of a person, flat colour blocks mostly come from walls / clothing, rendered-texture cues down-weighted</li>
+<li>Photographic texture: noise σ=0.08, 99 colours, 26% flat blocks</li>
+<li>Per-frame sharpness oscillates periodically (period 6 frames, correlation 0.05) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+</ul>
+</ul>
+<ul>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); it can also be remade with AI instead; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>First-frame image prompt: James selfie close-up in a blue selection box, a small saved-reels window above him on the graph-paper grid</li>
+<li>Image-to-video motion prompt: Face punch-in slightly; caption highlights in blue</li>
+<li>Full video prompt: James talks and raises a finger; the window stays; caption words pop in below</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#4 00:09.300–00:13.567 · code / template render</summary>
+<img class='sb' src="shots/shot_004.jpg" alt="shot_004" loading="lazy">
+<p><b>Visible on screen</b> (check against the frames)</p>
+<ul>
+<li>Picture: Step 2: a dark Claude Code terminal fills the frame; caption &#x27;open up a Claude Code session, use Opus 5.5, the better model&#x27;.</li>
+<li>Text on objects in the scene (not subtitles): effort</li>
+<li>Text track (text in the picture/bottom): step / two / open up a / Claude</li>
+<li>Text track (text in the picture/middle): Claude Code v2.1 / ~/video-edit / CLaude Code v2.1</li>
+<li>Text track (text in the picture/middle): /model / Sonnet 5.5 / Sonnet 5.5. / /modeL</li>
+<li>Text track (text in the picture/middle): Opus 5.5 / effort low / medium / high</li>
+<li>[Muse review] Real dark terminal UI: Claude Code session, readable monospace text, &#x27;Opus 5.5 High&#x27;</li>
+<li>[Muse review] Window chrome and text rendering are real screen pixels, not a generated image</li>
+</ul>
+<p><b>How it was made, as inferred by the tools</b> (inferred, not seen)</p>
+<ul>
+<li>Inference: code / template render 60%, 3D render 33%, screen recording / screenshot 1% (fused_agent)</li>
+<li>Material: rendered by the creator</li>
+<li>Basis (tool measurements, not necessarily visible to the eye):</li>
+<ul>
+<li>Rendered texture: 48% flat colour blocks, 95% of pixels use only 8 colours, 56% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period 6 frames, correlation 0.03) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+</ul>
+</ul>
+<ul>
+<li>Remake: Code render: have a strong coding model (such as Claude Opus 5.5 or later, or the Gemini 4 series) rebuild it in code from the rhythm, key frames and layout, optionally on an HTML video framework such as HyperFrames or Remotion; 100% controllable, no video model needed</li>
+<ul>
+<li>First-frame image prompt: Dark terminal window filling the frame on the graph-paper grid, monospace text, Claude Code prompt visible</li>
+<li>Image-to-video motion prompt: Static hold on the terminal; caption words pop in sequence</li>
+<li>Full video prompt: Terminal content sits still while the caption words highlight below</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#5 00:13.567–00:21.333 · live action + code / editor overlays (subtitles, title, styled text); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_005.jpg" alt="shot_005" loading="lazy">
+<p><b>Visible on screen</b> (check against the frames)</p>
+<ul>
+<li>Picture: Face in the selection box under a chat window; &#x27;literally just drop the link of that video into your Claude chat&#x27;.</li>
+<li>Acting: energetic and confid (strong) · direct to camera, fast speech, expressive eyebrows and smile; delivery: fast energetic male voiceover, single speaker</li>
+<li>Camera / lighting: close-up; moving camera (gimbal / handheld pan); backlit / background brighter than subject; key light frame left, three-quarter front; lighting ratio about 2.0:1 (1.0 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (subtitle/middle): Opus 5.5high / 0pus 5.5high</li>
+<li>Text track (subtitle/middle): step / three / IS / literally just</li>
+<li>Text track (subtitle/middle): raw-footage.mov 1.2 GB / prompt.txt pasted exactly / B / prompt.txt</li>
+<li>Text track (title/top): Claude Code / Message Claude.. / CLaude Code / Message Claude...</li>
+<li>[Muse review] Real selfie footage: natural skin and hair, photographic background, hand and mouth motion consistent with speech</li>
+<li>[Muse review] Native 30fps, no duplicate frames</li>
+</ul>
+<p><b>How it was made, as inferred by the tools</b> (inferred, not seen)</p>
+<ul>
+<li>Inference: live action 48%, AI-generated video 17%, AI avatar (talking head) 13% (fused_agent)</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Basis (tool measurements, not necessarily visible to the eye):</li>
+<ul>
+<li>A face covers 9% of the frame and appears in 100% of sampled frames: a close-up of a person, flat colour blocks mostly come from walls / clothing, rendered-texture cues down-weighted</li>
+<li>Photographic texture: noise σ=0.08, 89 colours, 27% flat blocks</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.01) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+</ul>
+</ul>
+<ul>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); it can also be remade with AI instead; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>First-frame image prompt: James selfie close-up in a blue selection box, a chat window above him on the graph-paper grid</li>
+<li>Image-to-video motion prompt: Face steady; caption words pop in sync with speech</li>
+<li>Full video prompt: James talks; the chat window shows the dropped link; caption words highlight below</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#6 00:21.333–00:27.900 · code / template render; brings in real material (UI screenshot)</summary>
+<img class='sb' src="shots/shot_006.jpg" alt="shot_006" loading="lazy">
+<p><b>Visible on screen</b> (check against the frames)</p>
+<ul>
+<li>Picture: Step 3: the prompt.txt document full screen; the 4 numbered instructions with a blue highlight sweeping down them in sync with the voiceover; huge caption words echo each line below.</li>
+<li>Text on objects in the scene (not subtitles): video is perfect.</li>
+<li>Text track (text in the picture/bottom): please edit / raw video / raw video footage / in the</li>
+<li>Text track (text in the picture/middle): link. / To validate that your outputs are perfec / To validate that your outputs are / perfect,</li>
+<li>Text track (text in the picture/middle): please make sure that the transcript of / the video is audibly and conceptually. / the video is audibly and conceptually / please</li>
+<li>Text track (text in the picture/middle): perfect. / Please sample, view and critique a high</li>
+<li>[Muse review] Real text-editor window &#x27;prompt.txt&#x27; with 4 numbered instructions, readable monospace text</li>
+<li>[Muse review] A blue highlight sweeps down the list line by line, a real screen interaction</li>
+</ul>
+<p><b>How it was made, as inferred by the tools</b> (inferred, not seen)</p>
+<ul>
+<li>Inference: code / template render 72%, 3D render 13%, AI-generated video 8% (fused_agent)</li>
+<li>Material: mixed (includes real material): UI screenshot</li>
+<ul>
+<li>UI screenshot: a light UI panel holding 17 text items (16 of them small type)</li>
+</ul>
+<li>Basis (tool measurements, not necessarily visible to the eye):</li>
+<ul>
+<li>On a light ground the dark part is almost all thin lines / dots (only 27% shade gently): line art, generative strokes or dot graphics, not a shaded photo or 3D surface</li>
+<li>Rendered texture: 37% flat colour blocks, 95% of pixels use only 12 colours, 33% axis-aligned edges</li>
+</ul>
+</ul>
+<ul>
+<li>Remake: Code render: have a strong coding model (such as Claude Opus 5.5 or later, or the Gemini 4 series) rebuild it in code from the rhythm, key frames and layout, optionally on an HTML video framework such as HyperFrames or Remotion; 100% controllable, no video model needed; real material the user must supply: UI screenshot (part of the frame x0% y0% w100% h74%)</li>
+<ul>
+<li>First-frame image prompt: Full-screen text editor window with a numbered prompt list on the graph-paper grid, huge bold caption words below</li>
+<li>Image-to-video motion prompt: Highlight sweep synced to speech; caption words scale-pop in below</li>
+<li>Full video prompt: A blue highlight sweeps down the numbered list line by line as the voiceover reads each step</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#7 00:27.900–00:31.067 · live action + code / editor overlays (text labels, subtitles, title); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_007.jpg" alt="shot_007" loading="lazy">
+<p><b>Visible on screen</b> (check against the frames)</p>
+<ul>
+<li>Picture: Face in the selection box under a &#x27;transcript check&#x27; window with a blue audio waveform; &#x27;audibly perfect, conceptually perfect, every word checked against the script&#x27;.</li>
+<li>Acting: energetic and confid (strong) · direct to camera, fast speech, expressive eyebrows and smile; delivery: fast energetic male voiceover, single speaker</li>
+<li>Camera / lighting: close-up; fixed camera (tripod / mount / on the desk); backlit / background brighter than subject; key light frame left, three-quarter front; lighting ratio about 2.0:1 (1.0 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text on objects in the scene (not subtitles): the, transcript, the video is.</li>
+<li>Text track (text/bottom): please</li>
+<li>Text track (subtitle/middle): Audibly perfect. / Audibly perfect / link. / To validate that your outputs are perfec</li>
+<li>Text track (subtitle/middle): Conceptually perfect / every word checked against the script / perfect.</li>
+<li>Text track (subtitle/middle): the / transcript / the video is. / audibly</li>
+<li>[Muse review] Real selfie footage: natural skin, hair and mouth motion, photographic background</li>
+<li>[Muse review] Native 30fps, no duplicate frames, no AIGC marker</li>
+</ul>
+<p><b>How it was made, as inferred by the tools</b> (inferred, not seen)</p>
+<ul>
+<li>Inference: live action 65%, AI avatar (talking head) 10%, AI-generated video 10% (fused_agent)</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Basis (tool measurements, not necessarily visible to the eye):</li>
+<ul>
+<li>A face covers 8% of the frame and appears in 100% of sampled frames: a close-up of a person, flat colour blocks mostly come from walls / clothing, rendered-texture cues down-weighted</li>
+<li>Photographic texture: noise σ=0.09, 106 colours, 26% flat blocks</li>
+<li>The whole file is native 30fps and photographic shots carry no 24fps-source duplicate frames (100% of the duration): common in straight-from-phone footage, but generators can output 30fps and frame interpolation leaves no duplicates, so this is weak evidence</li>
+<li>100% of sampled frames show a frontal face on a fixed camera, voice on the audio track</li>
+</ul>
+</ul>
+<ul>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); it can also be remade with AI instead; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>First-frame image prompt: James selfie close-up in a blue selection box, a white window above with a blue audio waveform and two lines of text</li>
+<li>Image-to-video motion prompt: Face steady; &#x27;audibly&#x27; pops huge in white on blue</li>
+<li>Full video prompt: Waveform sits still; James talks; caption words highlight below</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#8 00:31.067–00:32.833 · code / template render; brings in real material (UI screenshot)</summary>
+<img class='sb' src="shots/shot_008.jpg" alt="shot_008" loading="lazy">
+<p><b>Visible on screen</b> (check against the frames)</p>
+<ul>
+<li>Picture: The prompt.txt document again; &#x27;please sample, view and critique&#x27; with the blue highlight moving down the list.</li>
+<li>Text on objects in the scene (not subtitles): video., 5</li>
+<li>Text track (text in the picture/bottom): please sample / view and / view and critique</li>
+<li>Text track (text in the picture/middle): link. / To validate that your outputs are perfec</li>
+<li>Text track (text in the picture/middle): please make sure that the transcript of / the video is audibly and conceptually. / the video is audibly and conceptually</li>
+<li>Text track (text in the picture/middle): perfect. / Please sample, / view and critique a high. / Please sample, view and</li>
+<li>[Muse review] Real text-editor window, prompt.txt, readable monospace text with blue highlights</li>
+<li>[Muse review] Same document as shot 006, scrolled further</li>
+</ul>
+<p><b>How it was made, as inferred by the tools</b> (inferred, not seen)</p>
+<ul>
+<li>Inference: code / template render 82%, 3D render 8%, AI-generated video 4% (fused_agent)</li>
+<li>Material: mixed (includes real material): UI screenshot</li>
+<ul>
+<li>UI screenshot: a light UI panel holding 18 text items (18 of them small type)</li>
+</ul>
+<li>Basis (tool measurements, not necessarily visible to the eye):</li>
+<ul>
+<li>On a light ground the dark part is almost all thin lines / dots (only 22% shade gently): line art, generative strokes or dot graphics, not a shaded photo or 3D surface</li>
+<li>Rendered texture: 37% flat colour blocks, 95% of pixels use only 14 colours, 31% axis-aligned edges</li>
+<li>The whole file is native 30fps and photographic shots carry no 24fps-source duplicate frames (100% of the duration): common in straight-from-phone footage, but generators can output 30fps and frame interpolation leaves no duplicates, so this is weak evidence</li>
+<li>Nearly colourless frame (saturation 0.03) with only 14 colours: a flat UI / document picture, not a shaded 3D render</li>
+</ul>
+</ul>
+<ul>
+<li>Remake: Code render: have a strong coding model (such as Claude Opus 5.5 or later, or the Gemini 4 series) rebuild it in code from the rhythm, key frames and layout, optionally on an HTML video framework such as HyperFrames or Remotion; 100% controllable, no video model needed; real material the user must supply: UI screenshot (part of the frame x0% y0% w100% h74%)</li>
+<ul>
+<li>First-frame image prompt: Full-screen text editor window with the numbered prompt list, huge bold caption words below</li>
+<li>Image-to-video motion prompt: Highlight sweep synced to speech</li>
+<li>Full video prompt: Blue highlight moves down the list as the voiceover reads</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#9 00:32.833–00:36.633 · live action + code / editor overlays (text labels, subtitles, title); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_009.jpg" alt="shot_009" loading="lazy">
+<p><b>Visible on screen</b> (check against the frames)</p>
+<ul>
+<li>Picture: Face in the selection box under a grid of phone frames; &#x27;a high density of frames from any big moments where there&#x27;s editing in the video&#x27;.</li>
+<li>Acting: energetic and confid (strong) · direct to camera, fast speech, expressive eyebrows and smile; delivery: fast energetic male voiceover, single speaker</li>
+<li>Camera / lighting: close-up; handheld; backlit / background brighter than subject; key light frame left, three-quarter front; lighting ratio about 1.9:1 (0.9 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text on objects in the scene (not subtitles): video.</li>
+<li>Text track (text/bottom): please</li>
+<li>Text track (subtitle/middle): a high / of / frames / from</li>
+<li>Text track (subtitle/middle): every key moment, frame by frame / perfect.</li>
+<li>Text track (subtitle/middle): link. / To validate that your outputs are perfec</li>
+<li>[Muse review] Real selfie footage: natural skin and hair, photographic background</li>
+<li>[Muse review] Phone grid above is a real screenshot of video frames</li>
+</ul>
+<p><b>How it was made, as inferred by the tools</b> (inferred, not seen)</p>
+<ul>
+<li>Inference: live action 66%, screen recording / screenshot 7%, AI-generated video 7% (fused_agent)</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Basis (tool measurements, not necessarily visible to the eye):</li>
+<ul>
+<li>A face covers 9% of the frame and appears in 100% of sampled frames: a close-up of a person, flat colour blocks mostly come from walls / clothing, rendered-texture cues down-weighted</li>
+<li>Photographic texture: noise σ=0.09, 92 colours, 23% flat blocks</li>
+<li>Per-frame sharpness oscillates periodically (period None frames, correlation 0.00) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+</ul>
+</ul>
+<ul>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); it can also be remade with AI instead; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>First-frame image prompt: James selfie close-up in a blue selection box, a grid of phone frames above him on the graph-paper grid</li>
+<li>Image-to-video motion prompt: Face steady; caption words pop in sync with speech</li>
+<li>Full video prompt: James talks; the frame grid stays; caption words highlight below</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#10 00:36.633–00:39.733 · code / template render; brings in real material (UI screenshot)</summary>
+<img class='sb' src="shots/shot_010.jpg" alt="shot_010" loading="lazy">
+<p><b>Visible on screen</b> (check against the frames)</p>
+<ul>
+<li>Picture: The prompt.txt document again; &#x27;please hill climb the visual and audio aspects of this video&#x27;.</li>
+<li>Text on objects in the scene (not subtitles): video.</li>
+<li>Text track (text in the picture/bottom): please / hill / climb / the visual</li>
+<li>Text track (text in the picture/middle): link. / To validate that your outputs are perfec / 58</li>
+<li>Text track (text in the picture/middle): please make sure that the transcript of / the video is audibly and conceptually / the video is audibly and conceptually.</li>
+<li>Text track (text in the picture/middle): perfect. / Please sample, view and critique a high / Please sample, view and critique a high.</li>
+<li>[Muse review] Real text-editor window, prompt.txt, readable monospace text with blue highlights</li>
+<li>[Muse review] Same document as shots 006 and 008</li>
+</ul>
+<p><b>How it was made, as inferred by the tools</b> (inferred, not seen)</p>
+<ul>
+<li>Inference: code / template render 77%, 3D render 11%, AI-generated video 4% (fused_agent)</li>
+<li>Material: mixed (includes real material): UI screenshot</li>
+<ul>
+<li>UI screenshot: a light UI panel holding 17 text items (17 of them small type)</li>
+</ul>
+<li>Basis (tool measurements, not necessarily visible to the eye):</li>
+<ul>
+<li>On a light ground the dark part is almost all thin lines / dots (only 22% shade gently): line art, generative strokes or dot graphics, not a shaded photo or 3D surface</li>
+<li>Rendered texture: 36% flat colour blocks, 95% of pixels use only 16 colours, 31% axis-aligned edges</li>
+<li>The whole file is native 30fps and photographic shots carry no 24fps-source duplicate frames (100% of the duration): common in straight-from-phone footage, but generators can output 30fps and frame interpolation leaves no duplicates, so this is weak evidence</li>
+</ul>
+</ul>
+<ul>
+<li>Remake: Code render: have a strong coding model (such as Claude Opus 5.5 or later, or the Gemini 4 series) rebuild it in code from the rhythm, key frames and layout, optionally on an HTML video framework such as HyperFrames or Remotion; 100% controllable, no video model needed; real material the user must supply: UI screenshot (part of the frame x0% y0% w100% h74%)</li>
+<ul>
+<li>First-frame image prompt: Full-screen text editor window with the numbered prompt list, huge bold caption words below</li>
+<li>Image-to-video motion prompt: Highlight sweep synced to speech</li>
+<li>Full video prompt: Blue highlight moves down the list as the voiceover reads</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#11 00:39.733–00:43.267 · live action + code / editor overlays (subtitles, text labels, title); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_011.jpg" alt="shot_011" loading="lazy">
+<p><b>Visible on screen</b> (check against the frames)</p>
+<ul>
+<li>Picture: Face in the selection box under a black &#x27;Edit quality&#x27; card; the number climbs 58 to 100 and a blue 5-bar chart rises; &#x27;through multiple iterations until you verify the entire video is perfect&#x27;.</li>
+<li>Acting: energetic and confid (strong) · direct to camera, fast speech, expressive eyebrows and smile; delivery: fast energetic male voiceover, single speaker</li>
+<li>Camera / lighting: close-up; fixed camera (tripod / mount / on the desk); backlit / background brighter than subject; key light frame left, three-quarter front; lighting ratio about 1.9:1 (0.9 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (subtitle/middle): through multiple / iterations / until / you verify</li>
+<li>Text track (text/middle): 100</li>
+<li>Text track (title/top): Edit quality / ite</li>
+<li>Text track (title/top): 67 / 76 / 84 / 100</li>
+<li>[Muse review] Real selfie footage: natural skin and hair, photographic background</li>
+<li>[Muse review] The black &#x27;Edit quality&#x27; card with the rising number and bar chart is a code-rendered overlay on top of the live footage</li>
+</ul>
+<p><b>How it was made, as inferred by the tools</b> (inferred, not seen)</p>
+<ul>
+<li>Inference: live action 43%, code / template render 15%, 3D render 13% (fused_agent)</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Basis (tool measurements, not necessarily visible to the eye):</li>
+<ul>
+<li>A face covers 8% of the frame and appears in 100% of sampled frames: a close-up of a person, flat colour blocks mostly come from walls / clothing, rendered-texture cues down-weighted</li>
+<li>Photographic texture: noise σ=0.08, 92 colours, 30% flat blocks</li>
+<li>Per-frame sharpness oscillates periodically (period None frames, correlation 0.00) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>100% of sampled frames show a frontal face on a fixed camera, voice on the audio track</li>
+</ul>
+</ul>
+<ul>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); it can also be remade with AI instead; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>First-frame image prompt: James selfie close-up in a blue selection box, a black rounded card above with a big white number and a blue bar chart</li>
+<li>Image-to-video motion prompt: Number ticks up fast, bars grow left to right, then hold at 100</li>
+<li>Full video prompt: The number counts up 58 to 100 and the bars rise as the voiceover says &#x27;through multiple iterations&#x27;</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#12 00:43.267–00:44.700 · code / template render; brings in real material (screen recording, UI screenshot)</summary>
+<img class='sb' src="shots/shot_012.jpg" alt="shot_012" loading="lazy">
+<p><b>Visible on screen</b> (check against the frames)</p>
+<ul>
+<li>Picture: Blue transcript lines fill the frame; &#x27;please just try this once&#x27; with &#x27;once&#x27; white on blue.</li>
+<li>Text track (text in the picture/bottom): please just / this</li>
+<li>Text track (text in the picture/middle): link. / To validate that your outputs are perfec</li>
+<li>Text track (text in the picture/middle): please make sure that the transcript of / the video is audibly and conceptually</li>
+<li>Text track (text in the picture/middle): perfect. / Please sample, view and critique a high / Copied / Please samp</li>
+<li>[Muse review] Flat blue highlighted transcript lines on white: template-rendered text, no geometry, lighting or depth, so not 3D</li>
+<li>[Muse review] Lines are a real transcript text UI, but the shot as composed is flat rendered text on a card</li>
+</ul>
+<p><b>How it was made, as inferred by the tools</b> (inferred, not seen)</p>
+<ul>
+<li>Inference: code / template render 72%, 3D render 10%, screen recording / screenshot 6% (fused_agent)</li>
+<li>Material: mixed (includes real material): screen recording, UI screenshot</li>
+<ul>
+<li>screen recording: a light UI panel holding 18 text items (17 of them small type)</li>
+</ul>
+<li>Basis (tool measurements, not necessarily visible to the eye):</li>
+<ul>
+<li>Rendered texture: 29% flat colour blocks, 95% of pixels use only 42 colours, 45% axis-aligned edges</li>
+<li>Per-frame sharpness oscillates periodically (period 4 frames, correlation 0.09) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+</ul>
+</ul>
+<ul>
+<li>Remake: Code render: have a strong coding model (such as Claude Opus 5.5 or later, or the Gemini 4 series) rebuild it in code from the rhythm, key frames and layout, optionally on an HTML video framework such as HyperFrames or Remotion; 100% controllable, no video model needed; real material the user must supply: screen recording (part of the frame x0% y0% w100% h74%), UI screenshot (part of the frame)</li>
+<ul>
+<li>First-frame image prompt: Full-screen white card with blue highlighted transcript lines, huge bold caption words below</li>
+<li>Image-to-video motion prompt: Static hold; caption pop</li>
+<li>Full video prompt: Highlight sits on the current line; caption words pop in below</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#13 00:44.700–00:47.633 · live action + code / editor overlays (text labels, subtitles, static graphics); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_013.jpg" alt="shot_013" loading="lazy">
+<p><b>Visible on screen</b> (check against the frames)</p>
+<ul>
+<li>Picture: Face in the selection box with a hand raised, under a row of blue icons; &#x27;literally just supply the inputs and the prompt and let it loop&#x27;.</li>
+<li>Acting: energetic and confid (strong) · direct to camera, fast speech, expressive eyebrows and smile; delivery: fast energetic male voiceover, single speaker</li>
+<li>Camera / lighting: close-up; fixed camera (tripod / mount / on the desk); backlit / background brighter than subject; key light frame left, three-quarter front; lighting ratio about 1.9:1 (0.9 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text track (text/bottom): if you&#x27;re</li>
+<li>Text track (subtitle/middle): literally just / hiddns / supply the inputs / and the prompt</li>
+<li>Text track (subtitle/middle): Link / Raw video / Prompte / Prompt</li>
+<li>Text track (text/middle): D</li>
+<li>[Muse review] Real selfie footage: natural skin, hair and hand gesture, photographic background</li>
+<li>[Muse review] Native 30fps, no duplicate frames</li>
+</ul>
+<p><b>How it was made, as inferred by the tools</b> (inferred, not seen)</p>
+<ul>
+<li>Inference: live action 46%, AI avatar (talking head) 16%, AI-generated video 16% (fused_agent)</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Basis (tool measurements, not necessarily visible to the eye):</li>
+<ul>
+<li>A face covers 8% of the frame and appears in 100% of sampled frames: a close-up of a person, flat colour blocks mostly come from walls / clothing, rendered-texture cues down-weighted</li>
+<li>Photographic texture: noise σ=0.08, 105 colours, 26% flat blocks</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.01) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+<li>100% of sampled frames show a frontal face on a fixed camera, voice on the audio track</li>
+</ul>
+</ul>
+<ul>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); it can also be remade with AI instead; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>First-frame image prompt: James selfie close-up in a blue selection box, a row of blue icons above him on the graph-paper grid</li>
+<li>Image-to-video motion prompt: Face steady; caption words pop in sync with speech</li>
+<li>Full video prompt: James talks and gestures with one hand; caption words highlight below</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#14 00:47.633–00:52.700 · live action + code / editor overlays (text labels); brings in real material (live footage)</summary>
+<img class='sb' src="shots/shot_014.jpg" alt="shot_014" loading="lazy">
+<p><b>Visible on screen</b> (check against the frames)</p>
+<ul>
+<li>Picture: Full-screen face close-up, handheld; &#x27;send this video to Claude, prompt in writing, just comment VIDEO, follow so it will reach you&#x27;.</li>
+<li>Acting: energetic and confid (strong) · direct to camera, fast speech, expressive eyebrows and smile; delivery: fast energetic male voiceover, single speaker</li>
+<li>Camera / lighting: extreme close-up; handheld; three-quarter key + fill (standard set-up); key light frame left, three-quarter front; lighting ratio about 1.7:1 (0.8 stops); soft light (wide lit-to-shadow ramp)</li>
+<li>Text on objects in the scene (not subtitles): lazy, to, send, comment</li>
+<li>Text track (subtitle/bottom): lazy / to / send / send thisvideo</li>
+<li>Text track (text/middle): comment</li>
+<li>Text track (text/middle): VIDEO</li>
+<li>Text track (text/middle): and I&#x27;ll send you the prompt</li>
+<li>[Muse review] Real selfie footage: natural skin texture, hair detail, slight handheld shake, room background with curtain</li>
+<li>[Muse review] Extreme close-up, warm indoor light, no morphing, no texture flicker, no duplicate frames</li>
+</ul>
+<p><b>How it was made, as inferred by the tools</b> (inferred, not seen)</p>
+<ul>
+<li>Inference: live action 78%, AI-generated video 7%, 3D render 4% (fused_agent)</li>
+<li>Material: the user&#x27;s real material: live footage</li>
+<li>Basis (tool measurements, not necessarily visible to the eye):</li>
+<ul>
+<li>Photographic texture: noise σ=0.48, 159 colours, 13% flat blocks</li>
+<li>Per-frame sharpness oscillates periodically (period 2 frames, correlation 0.01) with no duplicate frames: frame interpolation / rate conversion, or just the rhythm of a re-encode (transcodes whose platform tags were stripped show it too); not enough on its own to call AI</li>
+</ul>
+</ul>
+<ul>
+<li>Remake: Source is live action: reshoot per the shooting plan (shot size / camera setup / lighting); it can also be remade with AI instead; real material the user must supply: live footage (whole frame)</li>
+<ul>
+<li>First-frame image prompt: Full-screen handheld selfie close-up of James, warm indoor light, curtain behind him</li>
+<li>Image-to-video motion prompt: Handheld drift; caption words scale-pop in</li>
+<li>Full video prompt: James talks fast and direct to camera, slight handheld movement; caption words pop in below</li>
+</ul>
+</ul>
+</details>
+<details class="ref"><summary>#15 00:52.700–00:54.367 · code / template render</summary>
+<img class='sb' src="shots/shot_015.jpg" alt="shot_015" loading="lazy">
+<p><b>Visible on screen</b> (check against the frames)</p>
+<ul>
+<li>Picture: End card: &#x27;comment VIDEO and I&#x27;ll send you the prompt&#x27; with a down arrow, on the light grid background.</li>
+<li>Text on objects in the scene (not subtitles): comment</li>
+<li>Text track (text in the picture/middle): comment</li>
+<li>Text track (text in the picture/middle): VIDEO</li>
+<li>Text track (text in the picture/middle): and I&#x27;ll send you the prompt</li>
+<li>[Muse review] Static graphic card: &#x27;comment VIDEO&#x27; in white on blue, small text and a down arrow</li>
+<li>[Muse review] No camera, no footage: a template-rendered end card</li>
+</ul>
+<p><b>How it was made, as inferred by the tools</b> (inferred, not seen)</p>
+<ul>
+<li>Inference: code / template render 87%, 3D render 3%, 2D animation 2% (fused_agent)</li>
+<li>Material: rendered by the creator</li>
+<li>Basis (tool measurements, not necessarily visible to the eye):</li>
+<ul>
+<li>80% of adjacent frames are exact duplicates, only local elements move (typical of template / motion-graphics animation, or a hold with local motion)</li>
+<li>Rendered texture: 76% flat colour blocks, 95% of pixels use only 9 colours, 40% axis-aligned edges</li>
+<li>99% of background pixels never change frame to frame while local elements move: 2D compositing / code-driven motion graphics</li>
+</ul>
+</ul>
+<ul>
+<li>Remake: Code render: have a strong coding model (such as Claude Opus 5.5 or later, or the Gemini 4 series) rebuild it in code from the rhythm, key frames and layout, optionally on an HTML video framework such as HyperFrames or Remotion; 100% controllable, no video model needed</li>
+<ul>
+<li>First-frame image prompt: Light graph-paper grid with a centered end card: &#x27;comment&#x27; in black script, &#x27;VIDEO&#x27; in white on a blue rounded bar, small text and a down arrow below</li>
+<li>Image-to-video motion prompt: Static hold</li>
+<li>Full video prompt: Card sits static; the video loops back to the hook</li>
+</ul>
+</ul>
+</details>
+<h3>Metadata clues</h3>
+<ul>
+<li>Encoder: <code>AVC Coding</code></li>
+</ul>
+<h3>Notes</h3>
+<ul>
+<li>Deterministic forensics is reliable on motion, whole-frame pan/zoom, rendered texture and 24→30 fps conversion; telling live action from AI from 3D needs image reading (a VLM or an AI assistant&#x27;s review), and a look at the frames yourself.</li>
+<li>Platform transcoding usually strips metadata; missing metadata proves nothing.</li>
+<li>The full data is in <code>breakdown.json</code>; the package for models starts at <code>VIDEO.md</code>.</li>
+</ul>
+</section>
+<footer class='credit'><span><b>REA-VIDEO</b> · Video breakdown report</span><a href='https://github.com/JuneYaooo/rea-video'>github.com/JuneYaooo/rea-video</a></footer></main></div></body></html>

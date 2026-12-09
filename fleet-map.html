@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Video fleet map, 8–9 Dec 2026</title>
+<style>
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#111;color:#eee;margin:0;padding:24px}
+  h1{font-size:22px;margin:0 0 4px} h2{font-size:16px;margin:28px 0 8px;color:#ffd166}
+  p.sub{color:#aaa;margin:0 0 16px;font-size:13px}
+  .flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:0}
+  .node{border:2px solid #555;border-radius:12px;padding:12px 14px;margin:6px;min-width:150px;max-width:230px;background:#1c1c1c}
+  .node b{font-size:15px} .node small{display:block;color:#bbb;margin-top:4px;line-height:1.45}
+  .arrow{align-self:center;font-size:22px;color:#ffd166;padding:0 2px}
+  .wren{border-color:#4cc9f0}.vera{border-color:#f72585}.alex{border-color:#80ed99}.bella{border-color:#b5179e}.carol{border-color:#ff9e00}.tyler{border-color:#4361ee}.steve{border-color:#e0e0e0}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+  .card{border:1px solid #444;border-radius:10px;padding:10px 12px;background:#1a1a1a}
+  .card b{font-size:14px}.card small{display:block;color:#bbb;margin-top:3px;line-height:1.45}
+  .tag{display:inline-block;font-size:11px;padding:2px 7px;border-radius:20px;margin-bottom:6px}
+  .hook{background:#4cc9f0;color:#04202e}.struct{background:#80ed99;color:#0a2e12}.idea{background:#ffd166;color:#3a2a00}.write{background:#b5179e;color:#fff}.check{background:#f72585;color:#fff}.launch{background:#ff9e00;color:#2a1a00}.sell{background:#e63946;color:#fff}.post{background:#4361ee;color:#fff}.blocked{background:#666;color:#fff}.pending{background:#888;color:#111}
+  table{border-collapse:collapse;width:100%;font-size:13px} td,th{border:1px solid #444;padding:6px 8px;text-align:left} th{color:#ffd166}
+  .gate{border:2px dashed #e63946;border-radius:10px;padding:12px;margin-top:8px}
+</style>
+</head>
+<body>
+<h1>🎬 Video fleet, how it works</h1>
+<p class="sub">Built 8 Dec 2026, updated 9 Dec 2026 07:30 IST. 79 skill files in <code>skills/</code>. The daytime 22 are in the grid below, the overnight batches are in the next section. One shared engine, 3 core roles, named modes inside. Vedant is the architect, nothing publishes without his yes.</p>
+
+<h2>The loop, every video goes round this way</h2>
+<div class="flow">
+  <div class="node vera"><b>Vera, Checker</b><small>Finds what works: breaks creators down, benchmarks views vs competitors. Owns skills 04, 13, 15, 17, 18.</small></div>
+  <div class="arrow">→</div>
+  <div class="node wren"><b>Wren, Writer</b><small>Writes it: hook, script, title, caption, the one idea. Owns skills 01, 02, 03, 06, 08, 09, 10, 25.</small></div>
+  <div class="arrow">→</div>
+  <div class="node alex"><b>Alex, Editor, short-form</b><small>TikTok / Reels / Shorts, 9:16, fast cuts, captions on, hook in 3 sec.</small></div>
+  <div class="node bella"><b>Bella, Editor, long-form</b><small>YouTube 16:9, chapters, retention pacing, thumbnails.</small></div>
+  <div class="node carol"><b>Carol, Editor, clipping</b><small>Long-form in, shorts out, new hook + caption per clip.</small></div>
+  <div class="arrow">→</div>
+  <div class="node tyler"><b>Tyler, LinkedIn</b><small>Adapts cut + copy for LinkedIn. Owns skill 05.</small></div>
+  <div class="node steve"><b>Steve, X</b><small>Adapts cut + copy for X. Owns skills 16, 20, 24.</small></div>
+  <div class="arrow">→</div>
+  <div class="node vera"><b>Vera, Checker (again)</b><small>Did it work? Views vs competitors → back to Wren. Loop.</small></div>
+</div>
+
+<h2>The 22 skills, grouped by how they work</h2>
+<div class="grid">
+  <div class="card"><span class="tag hook">HOOK</span><b>01 · Triple Hook</b><small>Aayush Swamy. Context → Pull/Mirror → Whiplash. Owner: Wren. Used by Alex, Carol, Bella (cold open).</small></div>
+  <div class="card"><span class="tag struct">STRUCTURE</span><b>02 · Kallaway script format</b><small>Hook → Lock-in → Body 1 → Rehook 1 → Body 2 → Rehook 2 → CTA + lead magnet. Owner: Wren.</small></div>
+  <div class="card"><span class="tag idea">IDEA</span><b>03 · Illusion of Novelty</b><small>Quinn Tests AI. New reveal → Contrast → Clock → Bullseye proof. Owner: Wren. Vera tests if it held attention.</small></div>
+  <div class="card"><span class="tag check">REVERSE-ENG</span><b>04 · 100-reel creator breakdown</b><small>Martin Wang. Hooks → topics → flops → pattern → template → our story. Owner: Vera.</small></div>
+  <div class="card"><span class="tag write">WRITING</span><b>05 · LinkedIn writing, 7 principles</b><small>Christian Di Bratto. Curiosity Gap → Authority Anchor → Slippery Slide → Four-Line Rule → Dwell Anchor → Payoff Contract → Read-Aloud Test. Owner: Tyler.</small></div>
+  <div class="card"><span class="tag write">WRITING</span><b>06 · Creator operating principles</b><small>Mochary Method transferables (Heard, fear/anger, 5 A's feedback). Owner: Wren.</small></div>
+  <div class="card"><span class="tag struct">STRUCTURE</span><b>08 · Short-form storytelling</b><small>Kallaway writing guide. Four S's of hooks, Lock-In Zone, ~20–25s attention hourglass. Owner: Wren. Supersedes 02 on specifics.</small></div>
+  <div class="card"><span class="tag idea">IDEA + STRUCTURE</span><b>09 · Content Dept system</b><small>Kallaway / content.game. Target Authority Statement, FBD filter, outlier research, Format Finder. Owner: Wren. Now includes Lego Brick Deconstruction, same 6 bricks as the gated Figma board.</small></div>
+  <div class="card"><span class="tag idea">IDEA + WRITING</span><b>10 · Truejoat / Substack as source</b><small>Reach ≠ followers, essay-first-then-video, canon series. Owner: Wren. Paid half of one article still gated ($10/mo).</small></div>
+  <div class="card"><span class="tag struct">STRUCTURE</span><b>11 · Creative Mode, Signature Series</b><small>Nate Gaffney. Niche → Series → Columns → Ideas, 5 Method, Trial Reels. Owner: Alex. Library page was email-gated; rebuilt from public breakdowns.</small></div>
+  <div class="card"><span class="tag post">POSTING</span><b>12 · Instagram team, 13 skills</b><small>Jake Schincariol. Reel hooks, outlier ranking, captions, planning, comments/DMs, audit, humanizer. Owner: Alex.</small></div>
+  <div class="card"><span class="tag check">REVERSE-ENG</span><b>13 · Eden teardown</b><small>How Eden works as a system, so we build it ourselves. Copy the system, not the product. Owner: Vera.</small></div>
+  <div class="card"><span class="tag launch">LAUNCH</span><b>14 · AI UGC factory</b><small>EXM7777 / Machina. Teardown winning ads → AI creator → direct-response script → auto-edit 9:16. Repo: AGPL-3.0, not MIT. Owner: Alex.</small></div>
+  <div class="card"><span class="tag check">CHECKING</span><b>15 · Free Social API</b><small>freeapi.so, Reddit / TikTok / YouTube data, 50 calls/hr. X / IG / LinkedIn NOT in free tier. Owner: Vera.</small></div>
+  <div class="card"><span class="tag write">WRITING</span><b>16 · X writing, Prashant 1</b><small>“Unicorn Hires”. Coin a label, open with tension, prove with named people + exact numbers. Owner: Steve.</small></div>
+  <div class="card"><span class="tag idea">IDEA</span><b>17 · How to go viral</b><small>Victor Guo / Greg Isenberg masterclass. Supply/demand, spot the outlier, formats expire. Owner: Vera. X video itself never viewable; built from the full YouTube masterclass.</small></div>
+  <div class="card"><span class="tag check">CHECKING</span><b>18 · Competitor customer list</b><small>Suprava Sabat. Map a competitor's customers from public data. Research-only, no bulk email without Vedant's say-so. Owner: Vera.</small></div>
+  <div class="card"><span class="tag write">WRITING</span><b>20 · X writing, Prashant 2</b><small>Instinct viral breakdown. 9-point thread skeleton. Owner: Steve.</small></div>
+  <div class="card"><span class="tag launch">LAUNCH</span><b>22 · Gojiberry founder frameworks</b><small>Romàn Czerny. Channel sequence, Test→Match→Stack by MRR stage. Owners: Steve + Tyler. ⚠️ Do NOT copy the volume (multi-account LinkedIn, 6,000 emails/day).</small></div>
+  <div class="card"><span class="tag sell">SELLING</span><b>23 · Stadium Pitch</b><small>Chet Holmes via Tyler York. Whole market in a stadium → shared problem → educate → teach solution criteria. Owners: Wren + Tyler.</small></div>
+  <div class="card"><span class="tag launch">LAUNCH</span><b>24 · X launch framework</b><small>reallochentos. Killer launch video → creators → network → comment → reply → quote-repost → seeded to organic. Owner: Steve.</small></div>
+  <div class="card"><span class="tag idea">IDEA + STYLE</span><b>25 · Thesis, service + AI</b><small>Jake Van Clief. Wrong category, right market size → one abstraction higher → deployment + marketplace. Contrarian whiteboard style. Owner: Wren.</small></div>
+</div>
+
+<h2>Since last night, now built (9 Dec 2026)</h2>
+<div class="grid">
+  <div class="card"><span class="tag launch">LAUNCH</span><b>19 · Matt Epstein, X Article</b><small>“How to use X to Raise Money.” Read in full 9 Dec via Vedant's logged-in X session. Launch first / raise second, 3 hooks, Attention Check, uncopyable story. Owner: Steve.</small></div>
+  <div class="card"><span class="tag launch">LAUNCH</span><b>21 · tr1ckastley, X launch guide</b><small>“Everything I know about Launching on X.” Read in full 9 Dec via Vedant's logged-in X session. Stop/Drop/Hop, hooks + caption, first 20–60 minutes, budget tiers. Owner: Steve.</small></div>
+  <div class="card"><span class="tag struct">SYSTEM</span><b>26–32 · Figma Lego Bricks</b><small>Read in the live browser 8 Dec. Lego Bricks system, 20 formats, 31 layouts, hooks, signature series, content-system template, keyword-comment CTA. Owners: Wren / Alex / Vera.</small></div>
+  <div class="card"><span class="tag struct">SYSTEM</span><b>33–51 · Skool Applied AI guides</b><small>21 free guides read as PDFs 8 Dec, no videos watched. Gemini + Claude video, motion principles, code-video skills, Hook Retain Reward, Remotion, carousels, outlier strategy, creator tracking, idea-to-edit, viral outliers, content principles, Brand Brain, ads, free editing skills, effects, repo map, saved-reels systems, watch/listen skills. Owners across the fleet.</small></div>
+  <div class="card"><span class="tag launch">LAUNCH + SYSTEM</span><b>52–66 · X + LinkedIn + pipeline</b><small>X system + writing, GTM agents, LinkedIn system + writing, pipeline system (57, superseded by engine v2, 66), sound chain, art styles, editor MCPs, repo catalogue, roster, dashboard, taste checklist (64), reverse-eng tools (65). Owners across the fleet.</small></div>
+  <div class="card"><span class="tag check">SYSTEM</span><b>67 · Topic hunt</b><small>Full record of the 9 Dec GitHub hunt for the editing rebuild. Research only, nothing installed, free only. Owners: Alex → Vera.</small></div>
+  <div class="card"><span class="tag check">CREATOR MODELS</span><b>68 · Creator models</b><small>Reusable models of real creators studied for @runbyved (Jack Gordon, Jake Van Clief, Angus Sewell, dibratto, bart.explains.ai, 15 feed models). Owners: Wren + Alex.</small></div>
+  <div class="card"><span class="tag check">STANDARDS</span><b>69 · Taste standards</b><small>The 20-check pass/fail bar every @runbyved edit must clear, with the v2 scorecard. Owner: Vera. Note: check 10 conflicts with skill 73, see decisions below.</small></div>
+  <div class="card"><span class="tag post">AUDIO + CAPTIONS</span><b>70 · Audio, sound, captions</b><small>Viral audio sources, sound engineering chain, caption training stack. Owner: Alex. Note: two files share number 70.</small></div>
+  <div class="card"><span class="tag check">TEST RECORD</span><b>70 · Agent test results</b><small>First self-test run 9 Dec 04:30–05:00 IST. Each agent ran a small real task against its own skill file, scored pass/fail with evidence. Owner: Vera.</small></div>
+  <div class="card"><span class="tag check">EVALUATION</span><b>71 · TRIBE v2 evaluation</b><small>Meta TRIBE v2 predicts human brain response to video. GPU-only, does not run on this VM, use free Colab T4. Owner: Vera. Note: two files share number 71.</small></div>
+  <div class="card"><span class="tag check">SYSTEM</span><b>71 · Editor MCPs tested</b><small>What each editor MCP actually does on this VM, tested 9 Dec. Owner: Alex.</small></div>
+  <div class="card"><span class="tag post">AUDIO</span><b>72 · Viral audio + sound engineering</b><small>Repos verified via GitHub API 9 Dec. Owner: Alex.</small></div>
+  <div class="card"><span class="tag struct">CRAFT</span><b>73 · Caption training</b><small>Caption system from frame-by-frame study of 4 reference reels vs our v2 captions. Owner: Alex. Note: retires static keyword highlighting from captions, conflicts with skill 69 check 10.</small></div>
+  <div class="card"><span class="tag check">TEST RECORD</span><b>74 · Installs tested</b><small>rea-video + Capite retry, 9 Dec 04:50–05:10 IST. Owner: Alex.</small></div>
+  <div class="card"><span class="tag struct">FILTER</span><b>75 · Figma filtered</b><small>Figma Lego Bricks filtered to only what @runbyved will actually make: KEEP / PARK / CUT. Owner: Wren.</small></div>
+  <div class="card"><span class="tag struct">SYSTEM</span><b>76 · Effort Era Map</b><small>Full scoring engine from the file Vedant sent 9 Dec. Adapted free-only, Sandcastles steps dropped. Owner: Vera.</small></div>
+  <div class="card"><span class="tag struct">RECEIPT</span><b>77 · Kallaway guide receipt</b><small>Receipt only. The PDF is the same source skill 08 already files in full, so 08 stays canonical. Owner: Wren.</small></div>
+  <div class="card"><span class="tag struct">TEMPLATE</span><b>78 · agentic.james template</b><small>54s reel template, 15 shots, 14 hard cuts, verified shot by shot. Owners: Vera → Alex.</small></div>
+</div>
+
+<h2>Still open</h2>
+<div class="grid">
+  <div class="card"><span class="tag blocked">DECISION</span><b>Skill 69 vs skill 73</b><small>Static keyword highlighting in captions: 69 check 10 wants it, 73 retires it from captions and keeps it on title cards, pops and lower thirds. Vedant decides.</small></div>
+  <div class="card"><span class="tag blocked">DECISION</span><b>Two files numbered 70, two numbered 71</b><small>70-agent-test-results + 70-audio-sound-captions; 71-editor-mcps-tested + 71-tribe-v2-evaluation. Needs a renumber call.</small></div>
+  <div class="card"><span class="tag blocked">DECISION</span><b>Certificate bypass</b><small>One worker used --no-check-certificate for downloads. A sibling note says not to bypass verification. Policy call from Vedant.</small></div>
+  <div class="card"><span class="tag pending">GAPS</span><b>Figma + Skool gaps, stated in the files</b><small>17 Figma TikTok links unwatched (India block), 3 Instagram age-gated, 2 deleted, 1 profile removed. Skool guides read as PDFs only, no videos watched, a few details partially visible. Nothing invented for those gaps.</small></div>
+</div>
+
+<h2>The engine underneath (repos = engine only, taste is ours)</h2>
+<p class="sub">One plain line each, what it does + why we use it. Full list in SKILL.md.</p>
+<table>
+<tr><th>Use first</th><th>What it does</th></tr>
+<tr><td>Lemo Opuscar</td><td>Draws a whole stylised short film in code, 99 film styles, no video model needed.</td></tr>
+<tr><td>Manim</td><td>Precise animated maths / diagrams in Python, for explainers.</td></tr>
+<tr><td>pixelfx</td><td>244 small code-drawn pixel effects, punchy transitions.</td></tr>
+<tr><td>librosa</td><td>Finds tempo + beats in audio, cuts land on the beat.</td></tr>
+<tr><td>Video ShotCraft</td><td>Cinematic product promos, 124 shot recipes + storyboard + CapCut draft.</td></tr>
+<tr><td>Blender MCP</td><td>Drives Blender 3D scenes from language, 3D moments.</td></tr>
+<tr><td>React Three Rapier</td><td>Real 3D physics (fall / bounce / collide) in React scenes.</td></tr>
+<tr><td>HyperFrames</td><td>Edits video by writing HTML/CSS/JS → MP4. Reverse Any Video is paid Pro ($25/mo).</td></tr>
+<tr><td>RobustVideoMatting</td><td>Removes background without a green screen.</td></tr>
+<tr><td>MMAudio</td><td>Generates sound effects synced to silent video, non-commercial licence only.</td></tr>
+<tr><td>rough-cut / free-b-roll / motion-graphics / storyboard</td><td>Tiny new skills (10–14 stars, Dec 2026), test one at a time before trusting.</td></tr>
+<tr><td>❌ hyperframe (no s), 404, does not exist</td><td>❌ gaze-correction, dead for editing, live-calls only, ancient stack.</td></tr>
+</table>
+
+<div class="gate"><b>⛔ Gates, ask Vedant first, every time:</b> publish to any platform · install any tool/model · pay for anything (incl. HyperFrames Pro $25/mo, Substack $10/mo) · use MMAudio in commercial work · bulk email off skill 18 · copy Gojiberry volume tactics. No fake accounts, no automated posting without approval.</div>
+
+<p class="sub">Sources: <code>workspace/custom-skills/video-editing-agent/SKILL.md</code> and <code>skills/01–06, 08–18, 19–25, 26–32, 33–51, 52–66, 67–78</code> + <code>skills/SOURCES-STATUS.md</code> (8–9 Dec 2026). Gated docs behind comment CTAs were not obtained; creators' growth/revenue claims are unverified, not quoted as facts. No footage, audio, or exact scripts copied.</p>
+</body>
+</html>

@@ -1,0 +1,1258 @@
+{
+ "by": "Muse",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-3.57",
+   "label_probs": {
+    "live_action": 0.95,
+    "avatar": 0.03,
+    "ai_video": 0.02
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real selfie footage: natural skin texture and hair strands, no morphing or texture flicker",
+    "Curtain folds and room background are photographic, with sensor noise",
+    "Native 30fps, no 24-to-30 duplicate frames, no AIGC marker",
+    "Face moves naturally with speech; eyes, mouth and head motion are physically consistent"
+   ],
+   "description": "Hook: title card 'The secret to editing with Claude' above a black card counting editing hours 7h to 14h, then a huge 'Oh'; James's face below in a blue selection box with white handles and a cursor, on a light graph-paper grid.",
+   "narrative": {
+    "role": "hook",
+    "point": "The hook promises a secret no creator will tell you, with the hours-wasted counter as the pain."
+   },
+   "embedded_assets": [
+    {
+     "kind": "live footage",
+     "note": "selfie video of James speaking to camera"
+    }
+   ],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "James Goldbach selfie close-up on a light graph-paper grid background, face inside a blue selection box with white resize handles and a cursor arrow; black rounded card above showing a big white number",
+    "video_prompt": "Face talks fast to camera; the number card counts up 7h to 14h, then the card flips to a huge white 'Oh'",
+    "video_prompt_en": "Face talks fast to camera; the number card counts up 7h to 14h, then the card flips to a huge white 'Oh'",
+    "motion_prompt": "Card pops in with a scale pop; number ticks up; face stays fixed in the selection box",
+    "motion_prompt_en": "Card pops in with a scale pop; number ticks up; face stays fixed in the selection box"
+   },
+   "performance": {
+    "who": "James Goldbach",
+    "emotion": "energetic and confident",
+    "intensity": "high",
+    "face": "direct to camera, fast speech, expressive eyebrows and smile",
+    "body": "head and shoulders, selfie framing",
+    "arc": [],
+    "voice": "fast energetic male voiceover, single speaker",
+    "key": true,
+    "move": "",
+    "movers": 0,
+    "full_body": false,
+    "backdrop": "light graph-paper grid, indoor room",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "3.57-6.67",
+   "label_probs": {
+    "screen_capture": 0.8,
+    "code_render": 0.2
+   },
+   "image_source": "screenshot",
+   "evidence": [
+    "Two real Instagram Reels phone mockups with readable UI: 'Already good', 2.1M views",
+    "Text and icons are crisp real UI, not generated; layout matches Instagram's reels interface",
+    "Window scales up smoothly over the grid background"
+   ],
+   "description": "Two phone mockups side by side showing reels labelled 'Already good' with 2.1M views, an arrow pointing to 'Your video'; caption words highlight below as spoken.",
+   "narrative": {
+    "role": "evidence",
+    "point": "Proof that the method starts from reels that are already good."
+   },
+   "embedded_assets": [
+    {
+     "kind": "screenshot",
+     "note": "Instagram Reels UI, two phone mockups"
+    }
+   ],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "Two iPhone mockups side by side on a light graph-paper grid, each showing an Instagram reel with view count, left one blue-outlined and labelled 'Already good'",
+    "video_prompt": "Mockups scale up slightly; a blue arrow draws from the good reel to 'Your video'",
+    "video_prompt_en": "Mockups scale up slightly; a blue arrow draws from the good reel to 'Your video'",
+    "motion_prompt": "Slow push-in on the mockups; caption words highlight in blue as spoken",
+    "motion_prompt_en": "Slow push-in on the mockups; caption words highlight in blue as spoken"
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "6.67-9.30",
+   "label_probs": {
+    "live_action": 0.95,
+    "avatar": 0.03,
+    "ai_video": 0.02
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real selfie footage: natural skin, hair and hand gesture, photographic room background",
+    "Native 30fps, no duplicate frames, no AIGC marker"
+   ],
+   "description": "Face in the blue selection box under a 'saved reels' window; step 1: find a video whose editing style you like. James raises a finger as he makes the point.",
+   "narrative": {
+    "role": "setup",
+    "point": "Step 1 of the workflow: find a video whose style you like."
+   },
+   "embedded_assets": [
+    {
+     "kind": "live footage",
+     "note": "selfie video of James speaking to camera"
+    },
+    {
+     "kind": "screenshot",
+     "note": "Instagram saved-reels window"
+    }
+   ],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "James selfie close-up in a blue selection box, a small saved-reels window above him on the graph-paper grid",
+    "video_prompt": "James talks and raises a finger; the window stays; caption words pop in below",
+    "video_prompt_en": "James talks and raises a finger; the window stays; caption words pop in below",
+    "motion_prompt": "Face punch-in slightly; caption highlights in blue",
+    "motion_prompt_en": "Face punch-in slightly; caption highlights in blue"
+   },
+   "performance": {
+    "who": "James Goldbach",
+    "emotion": "energetic and confident",
+    "intensity": "high",
+    "face": "direct to camera, fast speech, expressive eyebrows and smile",
+    "body": "head and shoulders, selfie framing",
+    "arc": [],
+    "voice": "fast energetic male voiceover, single speaker",
+    "key": true,
+    "move": "",
+    "movers": 0,
+    "full_body": false,
+    "backdrop": "light graph-paper grid, indoor room",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "9.30-13.57",
+   "label_probs": {
+    "screen_capture": 0.9,
+    "code_render": 0.1
+   },
+   "image_source": "screenshot",
+   "evidence": [
+    "Real dark terminal UI: Claude Code session, readable monospace text, 'Opus 5.5 High'",
+    "Window chrome and text rendering are real screen pixels, not a generated image"
+   ],
+   "description": "Step 2: a dark Claude Code terminal fills the frame; caption 'open up a Claude Code session, use Opus 5.5, the better model'.",
+   "narrative": {
+    "role": "setup",
+    "point": "Step 2: open Claude Code with the best model."
+   },
+   "embedded_assets": [
+    {
+     "kind": "screen recording",
+     "note": "Claude Code terminal session"
+    }
+   ],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "Dark terminal window filling the frame on the graph-paper grid, monospace text, Claude Code prompt visible",
+    "video_prompt": "Terminal content sits still while the caption words highlight below",
+    "video_prompt_en": "Terminal content sits still while the caption words highlight below",
+    "motion_prompt": "Static hold on the terminal; caption words pop in sequence",
+    "motion_prompt_en": "Static hold on the terminal; caption words pop in sequence"
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "13.57-21.33",
+   "label_probs": {
+    "live_action": 0.95,
+    "avatar": 0.03,
+    "ai_video": 0.02
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real selfie footage: natural skin and hair, photographic background, hand and mouth motion consistent with speech",
+    "Native 30fps, no duplicate frames"
+   ],
+   "description": "Face in the selection box under a chat window; 'literally just drop the link of that video into your Claude chat'.",
+   "narrative": {
+    "role": "info",
+    "point": "The one-line action: drop the reel link into Claude chat."
+   },
+   "embedded_assets": [
+    {
+     "kind": "live footage",
+     "note": "selfie video of James speaking to camera"
+    },
+    {
+     "kind": "screenshot",
+     "note": "Claude chat window"
+    }
+   ],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "James selfie close-up in a blue selection box, a chat window above him on the graph-paper grid",
+    "video_prompt": "James talks; the chat window shows the dropped link; caption words highlight below",
+    "video_prompt_en": "James talks; the chat window shows the dropped link; caption words highlight below",
+    "motion_prompt": "Face steady; caption words pop in sync with speech",
+    "motion_prompt_en": "Face steady; caption words pop in sync with speech"
+   },
+   "performance": {
+    "who": "James Goldbach",
+    "emotion": "energetic and confident",
+    "intensity": "high",
+    "face": "direct to camera, fast speech, expressive eyebrows and smile",
+    "body": "head and shoulders, selfie framing",
+    "arc": [],
+    "voice": "fast energetic male voiceover, single speaker",
+    "key": true,
+    "move": "",
+    "movers": 0,
+    "full_body": false,
+    "backdrop": "light graph-paper grid, indoor room",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "21.33-27.90",
+   "label_probs": {
+    "screen_capture": 0.9,
+    "code_render": 0.1
+   },
+   "image_source": "screenshot",
+   "evidence": [
+    "Real text-editor window 'prompt.txt' with 4 numbered instructions, readable monospace text",
+    "A blue highlight sweeps down the list line by line, a real screen interaction"
+   ],
+   "description": "Step 3: the prompt.txt document full screen; the 4 numbered instructions with a blue highlight sweeping down them in sync with the voiceover; huge caption words echo each line below.",
+   "narrative": {
+    "role": "evidence",
+    "point": "Step 3: the exact 4-step prompt, shown as a real file so the viewer can copy it."
+   },
+   "embedded_assets": [
+    {
+     "kind": "screen recording",
+     "note": "prompt.txt text editor, 4 numbered instructions"
+    }
+   ],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "Full-screen text editor window with a numbered prompt list on the graph-paper grid, huge bold caption words below",
+    "video_prompt": "A blue highlight sweeps down the numbered list line by line as the voiceover reads each step",
+    "video_prompt_en": "A blue highlight sweeps down the numbered list line by line as the voiceover reads each step",
+    "motion_prompt": "Highlight sweep synced to speech; caption words scale-pop in below",
+    "motion_prompt_en": "Highlight sweep synced to speech; caption words scale-pop in below"
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "27.90-31.07",
+   "label_probs": {
+    "live_action": 0.95,
+    "avatar": 0.03,
+    "ai_video": 0.02
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real selfie footage: natural skin, hair and mouth motion, photographic background",
+    "Native 30fps, no duplicate frames, no AIGC marker"
+   ],
+   "description": "Face in the selection box under a 'transcript check' window with a blue audio waveform; 'audibly perfect, conceptually perfect, every word checked against the script'.",
+   "narrative": {
+    "role": "evidence",
+    "point": "Verification step: the transcript check proves the edit matches the script."
+   },
+   "embedded_assets": [
+    {
+     "kind": "live footage",
+     "note": "selfie video of James speaking to camera"
+    },
+    {
+     "kind": "screenshot",
+     "note": "transcript check window with audio waveform"
+    }
+   ],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "James selfie close-up in a blue selection box, a white window above with a blue audio waveform and two lines of text",
+    "video_prompt": "Waveform sits still; James talks; caption words highlight below",
+    "video_prompt_en": "Waveform sits still; James talks; caption words highlight below",
+    "motion_prompt": "Face steady; 'audibly' pops huge in white on blue",
+    "motion_prompt_en": "Face steady; 'audibly' pops huge in white on blue"
+   },
+   "performance": {
+    "who": "James Goldbach",
+    "emotion": "energetic and confident",
+    "intensity": "high",
+    "face": "direct to camera, fast speech, expressive eyebrows and smile",
+    "body": "head and shoulders, selfie framing",
+    "arc": [],
+    "voice": "fast energetic male voiceover, single speaker",
+    "key": true,
+    "move": "",
+    "movers": 0,
+    "full_body": false,
+    "backdrop": "light graph-paper grid, indoor room",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "31.07-32.83",
+   "label_probs": {
+    "screen_capture": 0.9,
+    "code_render": 0.1
+   },
+   "image_source": "screenshot",
+   "evidence": [
+    "Real text-editor window, prompt.txt, readable monospace text with blue highlights",
+    "Same document as shot 006, scrolled further"
+   ],
+   "description": "The prompt.txt document again; 'please sample, view and critique' with the blue highlight moving down the list.",
+   "narrative": {
+    "role": "info",
+    "point": "The prompt continues: sample the style, view and critique the output."
+   },
+   "embedded_assets": [
+    {
+     "kind": "screen recording",
+     "note": "prompt.txt text editor"
+    }
+   ],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "Full-screen text editor window with the numbered prompt list, huge bold caption words below",
+    "video_prompt": "Blue highlight moves down the list as the voiceover reads",
+    "video_prompt_en": "Blue highlight moves down the list as the voiceover reads",
+    "motion_prompt": "Highlight sweep synced to speech",
+    "motion_prompt_en": "Highlight sweep synced to speech"
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "32.83-36.63",
+   "label_probs": {
+    "live_action": 0.9,
+    "screen_capture": 0.1
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real selfie footage: natural skin and hair, photographic background",
+    "Phone grid above is a real screenshot of video frames"
+   ],
+   "description": "Face in the selection box under a grid of phone frames; 'a high density of frames from any big moments where there's editing in the video'.",
+   "narrative": {
+    "role": "info",
+    "point": "Why the prompt works: it samples a high density of frames from the big moments."
+   },
+   "embedded_assets": [
+    {
+     "kind": "live footage",
+     "note": "selfie video of James speaking to camera"
+    },
+    {
+     "kind": "screenshot",
+     "note": "grid of video frames on phones"
+    }
+   ],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "James selfie close-up in a blue selection box, a grid of phone frames above him on the graph-paper grid",
+    "video_prompt": "James talks; the frame grid stays; caption words highlight below",
+    "video_prompt_en": "James talks; the frame grid stays; caption words highlight below",
+    "motion_prompt": "Face steady; caption words pop in sync with speech",
+    "motion_prompt_en": "Face steady; caption words pop in sync with speech"
+   },
+   "performance": {
+    "who": "James Goldbach",
+    "emotion": "energetic and confident",
+    "intensity": "high",
+    "face": "direct to camera, fast speech, expressive eyebrows and smile",
+    "body": "head and shoulders, selfie framing",
+    "arc": [],
+    "voice": "fast energetic male voiceover, single speaker",
+    "key": true,
+    "move": "",
+    "movers": 0,
+    "full_body": false,
+    "backdrop": "light graph-paper grid, indoor room",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "36.63-39.73",
+   "label_probs": {
+    "screen_capture": 0.9,
+    "code_render": 0.1
+   },
+   "image_source": "screenshot",
+   "evidence": [
+    "Real text-editor window, prompt.txt, readable monospace text with blue highlights",
+    "Same document as shots 006 and 008"
+   ],
+   "description": "The prompt.txt document again; 'please hill climb the visual and audio aspects of this video'.",
+   "narrative": {
+    "role": "info",
+    "point": "The last prompt step: hill climb the visual and audio aspects."
+   },
+   "embedded_assets": [
+    {
+     "kind": "screen recording",
+     "note": "prompt.txt text editor"
+    }
+   ],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "Full-screen text editor window with the numbered prompt list, huge bold caption words below",
+    "video_prompt": "Blue highlight moves down the list as the voiceover reads",
+    "video_prompt_en": "Blue highlight moves down the list as the voiceover reads",
+    "motion_prompt": "Highlight sweep synced to speech",
+    "motion_prompt_en": "Highlight sweep synced to speech"
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_011",
+   "time": "39.73-43.27",
+   "label_probs": {
+    "live_action": 0.9,
+    "code_render": 0.1
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real selfie footage: natural skin and hair, photographic background",
+    "The black 'Edit quality' card with the rising number and bar chart is a code-rendered overlay on top of the live footage"
+   ],
+   "description": "Face in the selection box under a black 'Edit quality' card; the number climbs 58 to 100 and a blue 5-bar chart rises; 'through multiple iterations until you verify the entire video is perfect'.",
+   "narrative": {
+    "role": "evidence",
+    "point": "The payoff proof: edit quality climbs to 100 because you verify it yourself."
+   },
+   "embedded_assets": [
+    {
+     "kind": "live footage",
+     "note": "selfie video of James speaking to camera"
+    },
+    {
+     "kind": "graphic",
+     "note": "black Edit quality card with rising number and bar chart (code-rendered overlay)"
+    }
+   ],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "James selfie close-up in a blue selection box, a black rounded card above with a big white number and a blue bar chart",
+    "video_prompt": "The number counts up 58 to 100 and the bars rise as the voiceover says 'through multiple iterations'",
+    "video_prompt_en": "The number counts up 58 to 100 and the bars rise as the voiceover says 'through multiple iterations'",
+    "motion_prompt": "Number ticks up fast, bars grow left to right, then hold at 100",
+    "motion_prompt_en": "Number ticks up fast, bars grow left to right, then hold at 100"
+   },
+   "performance": {
+    "who": "James Goldbach",
+    "emotion": "energetic and confident",
+    "intensity": "high",
+    "face": "direct to camera, fast speech, expressive eyebrows and smile",
+    "body": "head and shoulders, selfie framing",
+    "arc": [],
+    "voice": "fast energetic male voiceover, single speaker",
+    "key": true,
+    "move": "",
+    "movers": 0,
+    "full_body": false,
+    "backdrop": "light graph-paper grid, indoor room",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_012",
+   "time": "43.27-44.70",
+   "label_probs": {
+    "code_render": 0.8,
+    "screen_capture": 0.2
+   },
+   "image_source": "screenshot",
+   "evidence": [
+    "Flat blue highlighted transcript lines on white: template-rendered text, no geometry, lighting or depth, so not 3D",
+    "Lines are a real transcript text UI, but the shot as composed is flat rendered text on a card"
+   ],
+   "description": "Blue transcript lines fill the frame; 'please just try this once' with 'once' white on blue.",
+   "narrative": {
+    "role": "conclusion",
+    "point": "The dare: just try this once."
+   },
+   "embedded_assets": [
+    {
+     "kind": "screenshot",
+     "note": "transcript text lines with blue highlight"
+    }
+   ],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "Full-screen white card with blue highlighted transcript lines, huge bold caption words below",
+    "video_prompt": "Highlight sits on the current line; caption words pop in below",
+    "video_prompt_en": "Highlight sits on the current line; caption words pop in below",
+    "motion_prompt": "Static hold; caption pop",
+    "motion_prompt_en": "Static hold; caption pop"
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_013",
+   "time": "44.70-47.63",
+   "label_probs": {
+    "live_action": 0.95,
+    "avatar": 0.03,
+    "ai_video": 0.02
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real selfie footage: natural skin, hair and hand gesture, photographic background",
+    "Native 30fps, no duplicate frames"
+   ],
+   "description": "Face in the selection box with a hand raised, under a row of blue icons; 'literally just supply the inputs and the prompt and let it loop'.",
+   "narrative": {
+    "role": "info",
+    "point": "The loop: supply the inputs and the prompt, let it run."
+   },
+   "embedded_assets": [
+    {
+     "kind": "live footage",
+     "note": "selfie video of James speaking to camera"
+    },
+    {
+     "kind": "graphic",
+     "note": "row of blue input icons (code-rendered overlay)"
+    }
+   ],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "James selfie close-up in a blue selection box, a row of blue icons above him on the graph-paper grid",
+    "video_prompt": "James talks and gestures with one hand; caption words highlight below",
+    "video_prompt_en": "James talks and gestures with one hand; caption words highlight below",
+    "motion_prompt": "Face steady; caption words pop in sync with speech",
+    "motion_prompt_en": "Face steady; caption words pop in sync with speech"
+   },
+   "performance": {
+    "who": "James Goldbach",
+    "emotion": "energetic and confident",
+    "intensity": "high",
+    "face": "direct to camera, fast speech, expressive eyebrows and smile",
+    "body": "head and shoulders, selfie framing",
+    "arc": [],
+    "voice": "fast energetic male voiceover, single speaker",
+    "key": true,
+    "move": "",
+    "movers": 0,
+    "full_body": false,
+    "backdrop": "light graph-paper grid, indoor room",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_014",
+   "time": "47.63-52.70",
+   "label_probs": {
+    "live_action": 0.98,
+    "ai_video": 0.02
+   },
+   "image_source": "photo",
+   "evidence": [
+    "Real selfie footage: natural skin texture, hair detail, slight handheld shake, room background with curtain",
+    "Extreme close-up, warm indoor light, no morphing, no texture flicker, no duplicate frames"
+   ],
+   "description": "Full-screen face close-up, handheld; 'send this video to Claude, prompt in writing, just comment VIDEO, follow so it will reach you'.",
+   "narrative": {
+    "role": "call-to-action",
+    "point": "The CTA: comment VIDEO to get the prompt in writing."
+   },
+   "embedded_assets": [
+    {
+     "kind": "live footage",
+     "note": "handheld selfie video of James speaking to camera"
+    }
+   ],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "Full-screen handheld selfie close-up of James, warm indoor light, curtain behind him",
+    "video_prompt": "James talks fast and direct to camera, slight handheld movement; caption words pop in below",
+    "video_prompt_en": "James talks fast and direct to camera, slight handheld movement; caption words pop in below",
+    "motion_prompt": "Handheld drift; caption words scale-pop in",
+    "motion_prompt_en": "Handheld drift; caption words scale-pop in"
+   },
+   "aspects": {
+    "framing": {
+     "shot_size": "",
+     "camera_angle": "",
+     "composition": ""
+    },
+    "camera": {
+     "camera_support": "",
+     "lens": "",
+     "speed": ""
+    },
+    "lighting": {
+     "location": "",
+     "key_light": "",
+     "light_quality": "",
+     "fill_light": "",
+     "rim_light": "",
+     "catchlight": "",
+     "practicals": "",
+     "color_temp": "",
+     "lighting_setup": ""
+    },
+    "grade": {
+     "color_grade": ""
+    }
+   },
+   "performance": {
+    "who": "James Goldbach",
+    "emotion": "energetic and confident",
+    "intensity": "high",
+    "face": "direct to camera, fast speech, expressive eyebrows and smile",
+    "body": "head and shoulders, selfie framing",
+    "arc": [],
+    "voice": "fast energetic male voiceover, single speaker",
+    "key": true,
+    "move": "",
+    "movers": 0,
+    "full_body": false,
+    "backdrop": "light graph-paper grid, indoor room",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_015",
+   "time": "52.70-54.37",
+   "label_probs": {
+    "code_render": 0.95,
+    "static_hold": 0.05
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "Static graphic card: 'comment VIDEO' in white on blue, small text and a down arrow",
+    "No camera, no footage: a template-rendered end card"
+   ],
+   "description": "End card: 'comment VIDEO and I'll send you the prompt' with a down arrow, on the light grid background.",
+   "narrative": {
+    "role": "call-to-action",
+    "point": "End card repeats the CTA so the loop closes on the hook."
+   },
+   "embedded_assets": [
+    {
+     "kind": "graphic",
+     "note": "comment VIDEO end card (code-rendered)"
+    }
+   ],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "Light graph-paper grid with a centered end card: 'comment' in black script, 'VIDEO' in white on a blue rounded bar, small text and a down arrow below",
+    "video_prompt": "Card sits static; the video loops back to the hook",
+    "video_prompt_en": "Card sits static; the video loops back to the hook",
+    "motion_prompt": "Static hold",
+    "motion_prompt_en": "Static hold"
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "One selfie phone camera for the face, plus screen recordings and UI screenshots for the steps",
+   "gear_guess": "Phone front camera indoors, screen capture for the terminal and documents"
+  },
+  "lighting": {
+   "lighting_overall": "Backlit with a warm key light frame left, three-quarter front; mixed warm lamp and cool screen or window light; soft, about 1.9:1 ratio."
+  },
+  "grade": {
+   "grade_overall": "Natural, close to original colours, low saturation, normal contrast and blacks, overall neutral."
+  },
+  "editing": {
+   "editing": "15 shots, 14 hard cuts, about 15.5 cuts per minute; a new visual beat every 2 to 4 seconds; hard cuts between face and screen; graphics scale and slide in; captions pop word by word in sync with speech."
+  },
+  "format": {
+   "format": "Talking head, 9:16 vertical, face in 100% of shots, close-up 84%, extreme close-up 16%; inserts (screenshots and cards) take 40% of the runtime."
+  }
+ },
+ "story": {
+  "summary": "A creator shows his exact workflow for editing a video with Claude Code: find a good reel, paste the link, give Claude a 4-step prompt, verify the output against the transcript, hill-climb the quality to 100, and loop.",
+  "hook": "First 3 seconds: a black card counts the hours you waste editing (7h up to 14h), then a huge 'Oh' with the line 'no creator will tell you the secret to editing with Claude'.",
+  "highlights": [
+   "Karaoke captions: the spoken word is huge white bold with the next word grey beneath, so the eye reads ahead, in every shot.",
+   "Everything lives in a blue selection box with white handles and a cursor, so the whole reel feels like editing inside a canvas.",
+   "The 4-step prompt is shown as a real text file with a blue highlight sweeping down it in sync with the voiceover (21s to 28s).",
+   "Proof beat: an 'Edit quality' card counts 58 to 100 with a rising blue bar chart (40s to 43s)."
+  ]
+ },
+ "cast": {
+  "style": "Light graph-paper grid canvas; heavy black sans-serif type; white-on-blue highlight bars; black rounded stat cards; blue selection boxes with white handles and a cursor; macOS-style windows.",
+  "characters": [
+   {
+    "id": "A",
+    "name": "James Goldbach",
+    "kind": "creator",
+    "look": "young man, dark styled hair, dark shirt, selfie close-up",
+    "role": "host and narrator",
+    "voice": "fast energetic male voiceover",
+    "shots": [
+     1,
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     14
+    ]
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "light graph-paper grid canvas, face in blue selection box",
+    "when": "throughout",
+    "look": "clean, bright, editor-canvas feel",
+    "shots": [
+     1,
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     14
+    ]
+   },
+   {
+    "id": "S2",
+    "where": "screen content full frame: terminal, prompt.txt, phone mockups, transcript",
+    "when": "steps and proof",
+    "look": "real UI, dark terminal, white documents",
+    "shots": [
+     2,
+     4,
+     6,
+     8,
+     10,
+     12
+    ]
+   },
+   {
+    "id": "S3",
+    "where": "comment VIDEO end card",
+    "when": "last 1.7s",
+    "look": "static graphic card",
+    "shots": [
+     15
+    ]
+   }
+  ],
+  "props": [
+   {
+    "name": "blue selection box with white handles + cursor",
+    "note": "frames the face in every talking-head shot",
+    "shots": [
+     1,
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     14
+    ]
+   },
+   {
+    "name": "black rounded stat cards",
+    "note": "hours counter (7h-14h) and Edit quality 58-100 with bar chart",
+    "shots": [
+     1,
+     11
+    ]
+   },
+   {
+    "name": "macOS-style windows",
+    "note": "transcript check with waveform, prompt.txt, chat window, saved reels",
+    "shots": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10
+    ]
+   },
+   {
+    "name": "white-on-blue highlight bars",
+    "note": "key phrases highlighted as they are spoken",
+    "shots": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": ""
+   },
+   {
+    "id": "text_003",
+    "kind": ""
+   },
+   {
+    "id": "text_004",
+    "kind": ""
+   },
+   {
+    "id": "text_005",
+    "kind": ""
+   },
+   {
+    "id": "text_006",
+    "kind": ""
+   },
+   {
+    "id": "text_007",
+    "kind": ""
+   },
+   {
+    "id": "text_008",
+    "kind": ""
+   },
+   {
+    "id": "text_009",
+    "kind": ""
+   },
+   {
+    "id": "text_010",
+    "kind": ""
+   },
+   {
+    "id": "text_011",
+    "kind": ""
+   },
+   {
+    "id": "text_012",
+    "kind": ""
+   },
+   {
+    "id": "text_014",
+    "kind": ""
+   },
+   {
+    "id": "text_015",
+    "kind": ""
+   },
+   {
+    "id": "text_016",
+    "kind": ""
+   },
+   {
+    "id": "text_017",
+    "kind": ""
+   },
+   {
+    "id": "text_018",
+    "kind": ""
+   },
+   {
+    "id": "text_019",
+    "kind": ""
+   },
+   {
+    "id": "text_020",
+    "kind": ""
+   },
+   {
+    "id": "text_021",
+    "kind": ""
+   },
+   {
+    "id": "text_023",
+    "kind": ""
+   },
+   {
+    "id": "text_024",
+    "kind": ""
+   },
+   {
+    "id": "text_025",
+    "kind": ""
+   },
+   {
+    "id": "text_027",
+    "kind": ""
+   },
+   {
+    "id": "text_028",
+    "kind": ""
+   },
+   {
+    "id": "text_030",
+    "kind": ""
+   },
+   {
+    "id": "text_031",
+    "kind": ""
+   },
+   {
+    "id": "text_033",
+    "kind": ""
+   },
+   {
+    "id": "text_034",
+    "kind": ""
+   },
+   {
+    "id": "text_035",
+    "kind": ""
+   },
+   {
+    "id": "text_036",
+    "kind": ""
+   },
+   {
+    "id": "text_037",
+    "kind": ""
+   },
+   {
+    "id": "text_040",
+    "kind": ""
+   },
+   {
+    "id": "text_042",
+    "kind": ""
+   },
+   {
+    "id": "text_039",
+    "kind": ""
+   },
+   {
+    "id": "text_041",
+    "kind": ""
+   },
+   {
+    "id": "text_043",
+    "kind": ""
+   },
+   {
+    "id": "text_044",
+    "kind": ""
+   },
+   {
+    "id": "text_045",
+    "kind": ""
+   },
+   {
+    "id": "text_046",
+    "kind": ""
+   },
+   {
+    "id": "text_047",
+    "kind": ""
+   },
+   {
+    "id": "text_049",
+    "kind": ""
+   },
+   {
+    "id": "text_048",
+    "kind": ""
+   },
+   {
+    "id": "text_052",
+    "kind": ""
+   },
+   {
+    "id": "text_053",
+    "kind": ""
+   },
+   {
+    "id": "text_054",
+    "kind": ""
+   },
+   {
+    "id": "text_055",
+    "kind": ""
+   },
+   {
+    "id": "text_057",
+    "kind": ""
+   },
+   {
+    "id": "text_058",
+    "kind": ""
+   },
+   {
+    "id": "text_059",
+    "kind": ""
+   },
+   {
+    "id": "text_060",
+    "kind": ""
+   },
+   {
+    "id": "text_061",
+    "kind": ""
+   },
+   {
+    "id": "text_062",
+    "kind": ""
+   },
+   {
+    "id": "text_063",
+    "kind": ""
+   },
+   {
+    "id": "text_064",
+    "kind": ""
+   },
+   {
+    "id": "text_065",
+    "kind": ""
+   },
+   {
+    "id": "text_066",
+    "kind": ""
+   },
+   {
+    "id": "text_067",
+    "kind": ""
+   },
+   {
+    "id": "text_068",
+    "kind": ""
+   },
+   {
+    "id": "text_069",
+    "kind": ""
+   },
+   {
+    "id": "text_070",
+    "kind": ""
+   },
+   {
+    "id": "text_071",
+    "kind": ""
+   },
+   {
+    "id": "text_073",
+    "kind": ""
+   },
+   {
+    "id": "text_072",
+    "kind": ""
+   },
+   {
+    "id": "text_074",
+    "kind": ""
+   },
+   {
+    "id": "text_075",
+    "kind": ""
+   },
+   {
+    "id": "text_076",
+    "kind": ""
+   },
+   {
+    "id": "text_077",
+    "kind": ""
+   },
+   {
+    "id": "text_080",
+    "kind": ""
+   },
+   {
+    "id": "text_079",
+    "kind": ""
+   },
+   {
+    "id": "text_081",
+    "kind": ""
+   },
+   {
+    "id": "text_082",
+    "kind": ""
+   },
+   {
+    "id": "text_083",
+    "kind": ""
+   },
+   {
+    "id": "text_084",
+    "kind": ""
+   },
+   {
+    "id": "text_085",
+    "kind": ""
+   },
+   {
+    "id": "text_086",
+    "kind": ""
+   },
+   {
+    "id": "text_087",
+    "kind": ""
+   },
+   {
+    "id": "text_088",
+    "kind": ""
+   },
+   {
+    "id": "text_089",
+    "kind": ""
+   },
+   {
+    "id": "text_090",
+    "kind": ""
+   },
+   {
+    "id": "text_091",
+    "kind": ""
+   }
+  ],
+  "missed": []
+ }
+}

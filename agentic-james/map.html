@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>agentic.james reel, reverse-engineered</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #E3E7DD;
+    background-image:
+      linear-gradient(rgba(0,0,0,0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,0,0,0.05) 1px, transparent 1px);
+    background-size: 28px 28px;
+    color: #111; padding: 28px 20px 60px;
+  }
+  .wrap { max-width: 1060px; margin: 0 auto; }
+  h1 { font-size: 40px; font-weight: 900; letter-spacing: -1px; line-height: 1.05; }
+  h1 .blue { background: #1B95F2; color: #fff; padding: 2px 12px; border-radius: 8px; }
+  .sub { font-size: 16px; color: #555; margin-top: 10px; }
+  .sub a { color: #1B95F2; }
+  .verdict { display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0 8px; }
+  .stat { background: #050505; color: #fff; border-radius: 14px; padding: 14px 18px; min-width: 130px; }
+  .stat .num { font-size: 34px; font-weight: 900; }
+  .stat .lbl { font-size: 12px; color: #bbb; margin-top: 2px; }
+  .stat.blue { background: #1B95F2; }
+  .stat.blue .lbl { color: #d6ecff; }
+  .note { font-size: 13px; color: #555; margin-top: 10px; line-height: 1.5; }
+  h2 { font-size: 24px; font-weight: 900; margin: 38px 0 4px; }
+  h2 .tag { background: #1B95F2; color: #fff; font-size: 12px; padding: 3px 9px; border-radius: 6px; vertical-align: middle; margin-left: 8px; letter-spacing: 1px; }
+  .sec-sub { font-size: 14px; color: #555; margin-bottom: 16px; }
+  .flow { display: flex; flex-direction: column; gap: 0; }
+  .shot { display: flex; gap: 14px; align-items: stretch; }
+  .rail { display: flex; flex-direction: column; align-items: center; width: 34px; flex-shrink: 0; }
+  .dot { width: 34px; height: 34px; border-radius: 50%; background: #1B95F2; color: #fff; font-weight: 900; font-size: 14px; display: flex; align-items: center; justify-content: center; border: 3px solid #fff; box-shadow: 0 0 0 2px #1B95F2; flex-shrink: 0; }
+  .dot.screen { background: #050505; box-shadow: 0 0 0 2px #050505; }
+  .line { width: 3px; flex: 1; background: #1B95F2; min-height: 14px; }
+  .shot:last-child .line { display: none; }
+  .card { background: #fff; border: 2px solid #111; border-radius: 14px; padding: 14px 16px; margin-bottom: 14px; flex: 1; box-shadow: 4px 4px 0 #111; }
+  .card .top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .card .time { font-size: 12px; font-weight: 700; color: #1B95F2; letter-spacing: 1px; }
+  .card .job { font-size: 12px; font-weight: 900; text-transform: uppercase; letter-spacing: 1px; background: #111; color: #fff; padding: 2px 8px; border-radius: 5px; }
+  .card .job.screen { background: #1B95F2; }
+  .card h3 { font-size: 19px; font-weight: 900; margin: 8px 0 4px; }
+  .card p { font-size: 14px; line-height: 1.5; color: #333; }
+  .card p b { color: #111; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 700px) { .grid2 { grid-template-columns: 1fr; } h1 { font-size: 30px; } }
+  .panel { background: #fff; border: 2px solid #111; border-radius: 14px; padding: 18px; box-shadow: 4px 4px 0 #111; }
+  .panel h3 { font-size: 17px; font-weight: 900; margin-bottom: 10px; }
+  .panel ul { list-style: none; }
+  .panel li { font-size: 14px; line-height: 1.55; padding: 6px 0 6px 22px; position: relative; border-bottom: 1px dashed #ddd; }
+  .panel li:last-child { border-bottom: none; }
+  .panel li:before { content: ""; position: absolute; left: 0; top: 12px; width: 10px; height: 10px; background: #1B95F2; border-radius: 2px; }
+  .swatches { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 6px; }
+  .sw { flex: 1; min-width: 110px; border: 2px solid #111; border-radius: 10px; overflow: hidden; }
+  .sw .chip { height: 44px; }
+  .sw .nm { font-size: 12px; font-weight: 700; padding: 6px 8px; background: #fff; }
+  .type-demo { margin-top: 6px; }
+  .type-demo .huge { font-size: 44px; font-weight: 900; line-height: 1; }
+  .type-demo .huge .hl { background: #1B95F2; color: #fff; padding: 0 10px; border-radius: 6px; }
+  .type-demo .kara { font-size: 15px; color: #888; margin-top: 4px; }
+  .type-demo .small { font-size: 12px; font-family: monospace; color: #666; margin-top: 8px; }
+  .facebox { border: 3px solid #1B95F2; border-radius: 10px; position: relative; padding: 26px 14px 14px; margin-top: 10px; background: #f4f6f2; text-align: center; font-size: 13px; color: #444; }
+  .facebox:before, .facebox:after { content: ""; position: absolute; width: 12px; height: 12px; background: #fff; border: 2px solid #1B95F2; }
+  .facebox:before { top: -8px; left: -8px; }
+  .facebox:after { top: -8px; right: -8px; }
+  .facebox .cursor { position: absolute; top: -14px; right: 22px; font-size: 20px; }
+  .motion li:before { background: #050505; }
+  .copy-no li:before { background: #e5484d; }
+  .footer { margin-top: 40px; font-size: 13px; color: #666; line-height: 1.6; border-top: 2px solid #111; padding-top: 16px; }
+  .footer b { color: #111; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>The secret to editing with Claude,<br><span class="blue">taken apart</span></h1>
+  <p class="sub">agentic.james (James Goldbach) &middot; <a href="https://www.instagram.com/reel/Dgsh3Q0yhl7/">instagram.com/reel/Dgsh3Q0yhl7</a> &middot; 8 Dec 2026 &middot; reversed with rea-video, 15 of 15 shots checked by eye</p>
+
+  <div class="verdict">
+    <div class="stat"><div class="num">54s</div><div class="lbl">15 shots, 14 hard cuts</div></div>
+    <div class="stat"><div class="num">60 / 40</div><div class="lbl">live action / code render</div></div>
+    <div class="stat"><div class="num">3.6s</div><div class="lbl">mean shot, new beat every 2-4s</div></div>
+    <div class="stat blue"><div class="num">No music</div><div class="lbl">voice only, 57 tiny pops on captions</div></div>
+  </div>
+  <p class="note">Face shots are real selfie footage (native 30fps, no duplicate frames, no AIGC marker). The tool first guessed some face shots were AI video at 42 to 49 percent from pixel stats only. Corrected by eye. The screens are real: Claude Code terminal, prompt.txt, Instagram UI.</p>
+
+  <h2>The 15-shot flow <span class="tag">STRUCTURE</span></h2>
+  <p class="sec-sub">Black dots are face shots. Blue dots are screen or card shots. Copy the shape, refill it with our words, cases and screens.</p>
+  <div class="flow">
+    <div class="shot"><div class="rail"><div class="dot">1</div><div class="line"></div></div><div class="card"><div class="top"><span class="time">0.0 - 3.6s</span><span class="job">Hook</span></div><h3>Pain number, then the secret</h3><p>Title card plus a black hours card counting <b>7h to 14h</b>, then a huge <b>"Oh"</b>. Face in the selection box below. Three channels aligned: text, visual and spoken say the same thing.</p></div></div>
+    <div class="shot"><div class="rail"><div class="dot screen">2</div><div class="line"></div></div><div class="card"><div class="top"><span class="time">3.6 - 6.7s</span><span class="job screen">Proof</span></div><h3>Already good, with a number</h3><p>Two phone mockups, reels labelled <b>"Already good"</b>, <b>2.1M views</b>, arrow to "Your video". One real example that is already good.</p></div></div>
+    <div class="shot"><div class="rail"><div class="dot">3</div><div class="line"></div></div><div class="card"><div class="top"><span class="time">6.7 - 9.3s</span><span class="job">Step 1</span></div><h3>Find the reference</h3><p>Face under a saved reels window. "Find a video whose editing style you like." One sentence, one window.</p></div></div>
+    <div class="shot"><div class="rail"><div class="dot screen">4</div><div class="line"></div></div><div class="card"><div class="top"><span class="time">9.3 - 13.6s</span><span class="job screen">Step 2</span></div><h3>Open the tool, name the best model</h3><p>Dark Claude Code terminal fills the frame. "Open up a Claude Code session, use Opus 5.5, the better model."</p></div></div>
+    <div class="shot"><div class="rail"><div class="dot">5</div><div class="line"></div></div><div class="card"><div class="top"><span class="time">13.6 - 21.3s</span><span class="job">The action</span></div><h3>One line, drop the link</h3><p>Face under a chat window. "Literally just drop the link of that video into your Claude chat, and make sure to add this prompt exactly."</p></div></div>
+    <div class="shot"><div class="rail"><div class="dot screen">6</div><div class="line"></div></div><div class="card"><div class="top"><span class="time">21.3 - 27.9s</span><span class="job screen">Step 3, the prompt</span></div><h3>Show the real file</h3><p><b>prompt.txt</b> full screen, 4 numbered instructions. A blue highlight sweeps down the list line by line, in sync with the voice. Huge caption words echo each line below.</p></div></div>
+    <div class="shot"><div class="rail"><div class="dot">7</div><div class="line"></div></div><div class="card"><div class="top"><span class="time">27.9 - 31.1s</span><span class="job">Verification</span></div><h3>Prove it again</h3><p>Face under a "transcript check" window with a blue waveform. "Audibly perfect, conceptually perfect, every word checked against the script."</p></div></div>
+    <div class="shot"><div class="rail"><div class="dot screen">8</div><div class="line"></div></div><div class="card"><div class="top"><span class="time">31.1 - 32.8s</span><span class="job screen">Prompt cont.</span></div><h3>Sample, view, critique</h3><p>prompt.txt again. "Please sample, view and critique." Same file, scrolled.</p></div></div>
+    <div class="shot"><div class="rail"><div class="dot">9</div><div class="line"></div></div><div class="card"><div class="top"><span class="time">32.8 - 36.6s</span><span class="job">Why it works</span></div><h3>The mechanism in one line</h3><p>Face under a grid of phone frames. "A high density of frames from any big moments where there's editing in the video."</p></div></div>
+    <div class="shot"><div class="rail"><div class="dot screen">10</div><div class="line"></div></div><div class="card"><div class="top"><span class="time">36.6 - 39.7s</span><span class="job screen">Last step</span></div><h3>Hill climb it</h3><p>prompt.txt again. "Please hill climb the visual and audio aspects of this video."</p></div></div>
+    <div class="shot"><div class="rail"><div class="dot">11</div><div class="line"></div></div><div class="card"><div class="top"><span class="time">39.7 - 43.3s</span><span class="job">Payoff proof</span></div><h3>The number climbs to 100</h3><p>Face under a black <b>"Edit quality"</b> card. Number climbs <b>58 to 100</b>, blue bars rise. "Through multiple iterations until you verify the entire video is perfect."</p></div></div>
+    <div class="shot"><div class="rail"><div class="dot screen">12</div><div class="line"></div></div><div class="card"><div class="top"><span class="time">43.3 - 44.7s</span><span class="job screen">The dare</span></div><h3>One line, short</h3><p>Blue transcript lines. "Please just try this once." The word "once" is white on blue.</p></div></div>
+    <div class="shot"><div class="rail"><div class="dot">13</div><div class="line"></div></div><div class="card"><div class="top"><span class="time">44.7 - 47.6s</span><span class="job">The loop</span></div><h3>Repeatable</h3><p>Face with a hand raised, row of blue icons. "Literally just supply the inputs and the prompt and let it loop."</p></div></div>
+    <div class="shot"><div class="rail"><div class="dot">14</div><div class="line"></div></div><div class="card"><div class="top"><span class="time">47.6 - 52.7s</span><span class="job">CTA</span></div><h3>Full screen face, direct</h3><p>Handheld close up. "Send this video to Claude and prompt in writing, just comment VIDEO. Follow so it'll reach you."</p></div></div>
+    <div class="shot"><div class="rail"><div class="dot screen">15</div><div class="line"></div></div><div class="card"><div class="top"><span class="time">52.7 - 54.4s</span><span class="job screen">End card</span></div><h3>Loops to the hook</h3><p>"comment VIDEO and I'll send you the prompt" with a down arrow. Loops seamlessly back to shot 1.</p></div></div>
+  </div>
+
+  <h2>The canvas system <span class="tag">STYLE</span></h2>
+  <p class="sec-sub">The whole reel is one canvas. Every shot is built from the same four pieces.</p>
+  <div class="grid2">
+    <div class="panel">
+      <h3>Colours, measured from frames</h3>
+      <div class="swatches">
+        <div class="sw"><div class="chip" style="background:#1B95F2"></div><div class="nm">Blue #1B95F2<br>bars, box, highlights</div></div>
+        <div class="sw"><div class="chip" style="background:#E3E7DD"></div><div class="nm">Grid #E3E7DD<br>background</div></div>
+        <div class="sw"><div class="chip" style="background:#050505"></div><div class="nm">Black #050505<br>stat cards</div></div>
+      </div>
+      <div class="facebox"><span class="cursor">&#10138;</span>Face always sits inside this box: blue stroke, white square handles, cursor at top right. Face lower half, content upper half.</div>
+    </div>
+    <div class="panel">
+      <h3>Type scale</h3>
+      <div class="type-demo">
+        <div class="huge">huge word <span class="hl">key word</span></div>
+        <div class="kara">next word in grey beneath it, so the eye reads ahead</div>
+        <div class="small">small grey mono, 17-30px, for window titles and notes</div>
+      </div>
+      <ul style="margin-top:10px">
+        <li><b>Huge spoken word:</b> black bold, about 100px on 1280 height, or white on a blue rounded bar for key words.</li>
+        <li><b>Key phrase rule:</b> white text on a blue rounded bar. Some words get a blue outline instead.</li>
+        <li><b>Captions:</b> word by word, bottom third, never over the face. 17 subtitle lines, 67 text labels.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Motion list <span class="tag">ANIMATIONS</span></h2>
+  <p class="sec-sub">Seven moves. Build these and the edit is done. No dissolves, no wipes, all 14 changes are hard cuts.</p>
+  <div class="grid2">
+    <div class="panel motion">
+      <h3>What moves, and how</h3>
+      <ul>
+        <li><b>Number count up:</b> hours 7h to 14h in the hook, quality 58 to 100 in the payoff. Ticks fast, then holds.</li>
+        <li><b>Bar chart rise:</b> blue bars grow left to right, then hold at 100.</li>
+        <li><b>Highlight sweep:</b> blue highlight moves down the numbered prompt list line by line, in sync with the voice.</li>
+        <li><b>Window slide in:</b> each new window slides or scales in over the grid.</li>
+        <li><b>Caption pop:</b> each spoken word pops in, hard in mostly, some scale pop.</li>
+        <li><b>Face punch in:</b> one push in for the CTA close up, slow push in on the mockups.</li>
+        <li><b>Cursor:</b> the arrow sits at the top right of the selection box and moves when the box changes.</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>Sound</h3>
+      <ul>
+        <li><b>Voice only, no music.</b> Fast energetic male, about 151 Hz, on 82 percent of the runtime.</li>
+        <li><b>One tiny pop, ding or whoosh on each caption pop.</b> 57 hits in 54 seconds, very short and quiet.</li>
+        <li><b>Loudness:</b> -17.3 dBFS, peak -3.1 dBFS.</li>
+        <li><b>Record it yourself:</b> phone or lavalier close to the mouth, quiet room, fast delivery.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Copy this <span class="tag">TEMPLATE</span></h2>
+  <div class="grid2">
+    <div class="panel">
+      <h3>Yes, copy</h3>
+      <ul>
+        <li>Structure: hook, proof, steps 1 to 3, verification, why it works, payoff number, dare, loop, CTA, end card.</li>
+        <li>Pacing: 15 shots, mean 3.6s, new beat every 2 to 4 seconds, hard cuts only.</li>
+        <li>Canvas: graph grid, blue selection box with handles and cursor, black stat cards, macOS windows.</li>
+        <li>Captions: karaoke, huge word plus grey next word, white on blue key phrases.</li>
+        <li>Animations: count up, bar rise, highlight sweep, window slide in, caption pop.</li>
+        <li>Sound: voice only, one tiny pop per caption pop, no music.</li>
+      </ul>
+    </div>
+    <div class="panel copy-no">
+      <h3>No, never copy</h3>
+      <ul>
+        <li>His footage, his face, his exact script.</li>
+        <li>His prompt text verbatim.</li>
+        <li>His audio.</li>
+        <li>Our words, our cases, our screens. The template is the structure, not the content.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer">
+    <b>Files:</b> breakdown.md (shot list and script), style.json (measured numbers), template.md (reusable recipe), out/agentic-james/VIDEO.md and report.html (full rea output), source.mp4 (the reel). Skill file: 78-agentic-james-template.md.
+    <br><b>Build recipe:</b> one selfie take, phone front camera, close up, warm indoor light. Real screenshots and screen recordings for every step, no fake UI. Template in code (Remotion or CapCut). QA on skill 64 before it ships.
+  </div>
+
+</div>
+</body>
+</html>

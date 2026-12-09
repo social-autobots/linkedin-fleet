@@ -1,0 +1,142 @@
+{
+  "version": 4,
+  "source": {
+    "path": "source.mp4",
+    "duration": 54.367,
+    "size": [
+      720,
+      1280
+    ],
+    "fps": 30.0
+  },
+  "rounds": [
+    [
+      "overview"
+    ],
+    [
+      "r2_s01",
+      "r2_s02",
+      "r2_s03"
+    ]
+  ],
+  "shots_estimate": {
+    "answer": 15,
+    "range": [
+      13,
+      17
+    ]
+  },
+  "scene_names": {
+    "r2_s01": [
+      {
+        "t": 3.5,
+        "name": "Oh card + face"
+      },
+      {
+        "t": 3.8,
+        "name": "phone mockups window"
+      },
+      {
+        "t": 6.667,
+        "name": "face punch-in"
+      },
+      {
+        "t": 8.767,
+        "name": "face + caption"
+      },
+      {
+        "t": 9.3,
+        "name": "black step card"
+      },
+      {
+        "t": 11.5,
+        "name": "dark Claude terminal"
+      },
+      {
+        "t": 14.9,
+        "name": "face + chat window"
+      }
+    ],
+    "r2_s02": [
+      {
+        "t": 20.5,
+        "name": "face + prompt window"
+      },
+      {
+        "t": 21.367,
+        "name": "prompt.txt document"
+      },
+      {
+        "t": 24.133,
+        "name": "prompt.txt document"
+      },
+      {
+        "t": 29.367,
+        "name": "waveform window + face"
+      },
+      {
+        "t": 31.067,
+        "name": "prompt.txt document"
+      },
+      {
+        "t": 32.833,
+        "name": "face only"
+      },
+      {
+        "t": 35.3,
+        "name": "phone grid + face"
+      },
+      {
+        "t": 36.667,
+        "name": "prompt.txt document"
+      }
+    ],
+    "r2_s03": [
+      {
+        "t": 37.4,
+        "name": "prompt.txt document"
+      },
+      {
+        "t": 42.633,
+        "name": "100 bar chart + face"
+      },
+      {
+        "t": 43.3,
+        "name": "blue transcript lines"
+      },
+      {
+        "t": 44.7,
+        "name": "face"
+      },
+      {
+        "t": 46.933,
+        "name": "icon row + face"
+      },
+      {
+        "t": 47.633,
+        "name": "face close-up"
+      }
+    ]
+  },
+  "detail": [
+    "kf_01",
+    "kf_02",
+    "kf_03"
+  ],
+  "detail_for": [
+    107,
+    200,
+    279,
+    407,
+    640,
+    837,
+    932,
+    985,
+    1099,
+    1192,
+    1298,
+    1341,
+    1429,
+    1581
+  ]
+}
