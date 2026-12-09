@@ -1,8 +1,16 @@
-# LinkedIn Fleet
+# Social Autobots: LinkedIn Fleet
 
-A portable Claude and Codex skill pack for a LinkedIn-only agent fleet. It turns real buyer stories into drafted LinkedIn posts, reviews them, measures them against a 10k impressions bar, tests hooks and formats, and learns from the results.
+Social Autobots is Vedant's org for the agents that run his social media. LinkedIn first, then X, then Instagram. This repo holds the LinkedIn fleet: a portable Claude and Codex skill pack that turns real buyer stories into drafted LinkedIn posts, reviews them, measures them against a 10k impressions bar, tests hooks and formats, and learns from the results.
 
 For Vedant Swami, building mimesis. LinkedIn is his main channel for reaching Departure Protection buyers: CS operators at B2B SaaS, martech, and fintech startups, and founders.
+
+Start with CODEX.md. It is the master brief for any AI that works in this repo. Then docs/skill-index.md (every skill file explained), docs/repos.md (every repo and tool, with honest implementation status), and docs/roles.md (every role, with responsibilities and handoffs).
+
+## Branches
+
+- `main`: this pack plus the docs. The branch to hand to Claude or Codex.
+- `research`: all video learning. DM watch summary, Group A analyses, transcripts, and frame notes, Group B notes, tier-list attribution correction, sergebulaev notes, dibratto stack notes, Hat Tip summary, docs/research-index.md. Text only, no MP4s, plus a manifest.
+- `video-editing`: everything about video editing. All 90 skill files, the video fleet map, the v7 edits plus all QA reports, the 250 drafts, the agentic.james breakdown, the Figma filter, TRIBE v2 notes, and a manifest of all 115 renders. No other MP4s, by the size rule (the full render set is 2.2GB).
 
 ## What it is
 
@@ -26,7 +34,7 @@ Monthly: Leo's performance review plus strategy check with Vedant.
 
 ## The bar
 
-10k plus impressions per post minimum. Measured by Otto on every post. A miss gets a written diagnosis plus one specific change for the next post. Never promised as a guarantee. The loop is the mechanism to climb there.
+10k plus impressions per post minimum. Measured by Otto on every post at 7 days after publishing. A miss gets a written diagnosis plus one specific change for the next post. Never promised as a guarantee. The loop is the mechanism to climb there.
 
 Starting point: about 3,746 LinkedIn followers (Nov 9, 2026), so 10k means reaching beyond followers through the interest graph. The system is designed for that: 2 to 3 topics only for Topic Authority, and saves, comments, and dwell as the signals.
 
@@ -88,7 +96,7 @@ This pack is written in our own words. It does not copy any source text verbatim
 - Hat Tip LinkedIn OS, Christian Di Bratto, free MIT repo: https://github.com/ChristianDiBratto25/hattip-linkedin-os . Informs the system (interview, strategy, 20 ideas, CPIO, PASS, REVISE, RETHINK, weekly interview, performance review). No Hat Tip branding, no Calendly link.
 - Di Bratto's 7 LinkedIn writing principles: Curiosity Gap, Authority Anchor, Slippery Slide, Four-Line Rule, Dwell Anchor, Payoff Contract, Read-Aloud Test.
 - Di Bratto's perfect week for B2B tech founders (Mon top, Tue middle, Wed top, Thu middle, Fri bottom).
-- Di Bratto's tier list, from his claims from 6,000 posts and 100M plus impressions, not independently verified. See knowledge/tier-list.md.
+- Di Bratto's tier list, from his claims from 6,000 posts and 100M plus impressions, not independently verified. See knowledge/tier-list.md. The tier list came from his public reel of 21 Nov 2026, not from the DMs.
 - The 9 methods: Strategic Tag, Industry Prediction, Borrowed Authority Teardown, Tech Stack, Unique Mechanism, Tweet Screenshot, News Headline, Bad Tactic Callout, "If I Were".
 - CPIO: Convey, Package, Information, Order.
 - Funnel: 40 percent top (Discover), 40 percent middle (Trust), 20 percent bottom (Buy).
@@ -101,9 +109,9 @@ This pack is written in our own words. It does not copy any source text verbatim
 
 Claims that are the creator's own (6,000 plus posts for 50 plus founders, 100M plus impressions, 1,061,491 impressions on the perfect week reel) are his claims, not verified. Say so wherever they are used.
 
-## How to push to GitHub
+## Pushing to GitHub
 
-See PUSH.md. It lists the exact commands. Do NOT run them until Vedant logs in with `gh auth login`, because `gh` is not logged in on this machine. The push needs his one time login.
+This repo lives in the Social Autobots org at https://github.com/social-autobots/linkedin-fleet. The `gh` CLI is logged in as vdnthtml. See PUSH.md for the original push steps. Normal workflow: commit on a branch, push to origin, open a PR if the change needs Vedant's review. Do not push to main without checking the docs still match the code.
 
 ## License
 
