@@ -1,6 +1,6 @@
-# Stadium Pitch — always keep selling
+# Stadium Pitch, always keep selling
 
-Class: Selling skill — how to sell a service without pitching only to people ready to buy.
+Class: Selling skill, how to sell a service without pitching only to people ready to buy.
 Source reel: https://www.instagram.com/reel/Dgd7MXnxoDy/
 Creator: Tyler York (@tylerdyork, verified), 3 Dec 2026, about 40 sec, 3K likes, 6 comments. Watched in public view, no login, 8 Dec 2026. Caption is just "Stadium Pitch".
 Original idea: Chet Holmes, sales educator, as retold by Tyler York.
@@ -8,7 +8,7 @@ Owner agents: Wren (Writer, finds the shared problem) → Tyler / Steve (sell it
 
 ## Framework, in my own words
 
-Picture your whole market — every potential customer you could ever have — sitting in a stadium. Ask what you could say to keep everyone in their seats. Do not open with a product pitch, or most of the stadium gets up and leaves.
+Picture your whole market, every potential customer you could ever have, sitting in a stadium. Ask what you could say to keep everyone in their seats. Do not open with a product pitch, or most of the stadium gets up and leaves.
 
 1. Picture the whole market in the stadium, not just current buyers.
 2. Ask what keeps everyone seated. Do not pitch the product first.
@@ -24,14 +24,14 @@ Picture your whole market — every potential customer you could ever have — s
 
 - For people in corporate who want change, and for selling services.
 - Works across multiple interests / types of content, because the shared problem is the anchor, not one product.
-- The reel itself does not mention corporate careers or changing jobs — that application is Vedant's, not the reel's. Keep the transfer honest: the method is education-first selling, the corporate-change angle is our use of it.
+- The reel itself does not mention corporate careers or changing jobs, that application is Vedant's, not the reel's. Keep the transfer honest: the method is education-first selling, the corporate-change angle is our use of it.
 
 ## How to use it
 
-- Name the stadium: who is in it, in one line. Be specific — "founders", "CSMs", "corporate operators who want out" — not "everyone".
+- Name the stadium: who is in it, in one line. Be specific, "founders", "CSMs", "corporate operators who want out", not "everyone".
 - Name the shared problem in one line. It must be a problem the stadium already cares about, not a problem we wish they cared about.
 - Write the education sequence first: why it exists → what it costs → what most get wrong → what to look for in a solution.
-- Only then write the offer, and make the offer match the criteria you just taught. If the criteria point elsewhere, fix the criteria or the offer — do not force it.
+- Only then write the offer, and make the offer match the criteria you just taught. If the criteria point elsewhere, fix the criteria or the offer, do not force it.
 - Every piece of content in a Stadium Pitch series teaches one step of that sequence. No piece pitches alone.
 
 ## How it works per platform

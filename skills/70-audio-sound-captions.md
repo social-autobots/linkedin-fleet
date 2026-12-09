@@ -1,9 +1,9 @@
-# 70 — Viral Audio, Sound Engineering, Caption Training
+# 70, Viral Audio, Sound Engineering, Caption Training
 
 Research round, 9 Dec 2026. Owner: Alex (Editor). Used by: Vera (Checker), Wren, Carol, Bella.
 Free-only rule applies throughout: no paid tiers, no paid API plans. Anything marked paid below is listed so it can be recognised and avoided, not used.
 
-## 1. Viral audio — where to find trending sounds, legally
+## 1. Viral audio, where to find trending sounds, legally
 
 ### The rule that matters most
 A trending song on TikTok or Instagram is NOT free to use in a commercial/brand video. Business accounts only see the Commercial Music Library (about 1M pre-cleared tracks); general-library sounds are not pre-cleared for commercial content. @runbyved is a creator account, not a business account, but the day it monetises or runs ads this flips. Two safe lanes:
@@ -16,15 +16,15 @@ A trending song on TikTok or Instagram is NOT free to use in a commercial/brand 
 - **TokConnect** (tokconnect.com): lists sounds for any keyword with video counts; re-run days later to see growth. Free with credit link.
 - **InsightTok AI**: free account scan, no signup; Pro is $9.99/mo, do not pay.
 - **In the apps (free, fastest signal):** TikTok + → Add sound (recommended tracks); tap the spinning record on any video to open its sound page and see how many videos use it. Instagram: trending section in the audio library, and the Reels feed itself. The feed is the trend detector: if you keep hearing a sound, it is trending.
-- **Virlo** (Virlo-AI/Virlo-Agent-Plugin, GitHub): MCP server + skills for Claude Code/Cursor/Codex. Tools include get_breakout_sounds, get_trending_sounds, lookup_sound, search_sounds, get_sound_usage_history, plus trending videos, hooks, creators. Built on the Virlo API; the MCP/skills are free to install but the underlying API is metered — check pricing before running research jobs, and do not run it without Vedant's yes on any spend.
+- **Virlo** (Virlo-AI/Virlo-Agent-Plugin, GitHub): MCP server + skills for Claude Code/Cursor/Codex. Tools include get_breakout_sounds, get_trending_sounds, lookup_sound, search_sounds, get_sound_usage_history, plus trending videos, hooks, creators. Built on the Virlo API; the MCP/skills are free to install but the underlying API is metered, check pricing before running research jobs, and do not run it without Vedant's yes on any spend.
 
 ### Free music libraries (commercial-safe, the default lane)
 - **Mixkit** (mixkit.co): free music + SFX, free for commercial use, no attribution. Already used: "Upbeat Jazz" by Francisco Alvear (item 644) in v1/v2. Keep a local library of 10–20 pre-cleared tracks, tagged by mood/tempo.
 - **Pixabay Music** (pixabay.com/music): Pixabay Content Licence, free commercial, no attribution.
 - **YouTube Audio Library** (studio.youtube.com → Audio Library): free tracks + SFX, each labelled attribution-required or not.
 - **Free Music Archive** (freemusicarchive.org): curated, explicit CC licence per track.
-- **Freesound** (freesound.org): best source for individual SFX (whooshes, impacts, UI sounds). Mixed licences, stated per file — check each one.
-- **Incompetech** (incompetech.com): Kevin MacLeod catalogue, CC-BY (attribution required). Enormously overused — pick the less obvious tracks.
+- **Freesound** (freesound.org): best source for individual SFX (whooshes, impacts, UI sounds). Mixed licences, stated per file, check each one.
+- **Incompetech** (incompetech.com): Kevin MacLeod catalogue, CC-BY (attribution required). Enormously overused, pick the less obvious tracks.
 - **Uppbeat / Zapsplat**: free tiers with varying attribution rules; read each one's terms.
 - **TikTok Commercial Music Library**: 1M+ pre-cleared songs for business accounts; check the "Approved for business use" filter in Creative Center.
 
@@ -42,33 +42,33 @@ Voiceover is dominant, SFX punctuate, the bed is felt, not heard. Mix levels use
 ### Free tools that run on this VM (no GPU, ~782 MB free RAM)
 - **ffmpeg** (installed, 8.1.2): the whole mix chain. `sidechaincompress` (not `sidechaincompressor`) for ducking; `loudnorm` + limiter for LUFS; `asplit` when audio feeds two consumers; fades before concat. Already proven in v1/v2.
 - **pyloudnorm** (csteinmetz1/pyloudnorm): measure and normalise loudness to a LUFS target. Use it last.
-- **librosa** (librosa/librosa): tempo, beats, onsets — place cuts on the beat. Python only, no GPU.
+- **librosa** (librosa/librosa): tempo, beats, onsets, place cuts on the beat. Python only, no GPU.
 - **DeepFilterNet** (Rikorose/DeepFilterNet): denoise speech in real time on CPU. Denoise every voiceover first.
 - **noisereduce** (timsainb/noisereduce): lightweight denoise, no model download.
 - **Ultimate Vocal Remover** (Anjok07/ultimatevocalremovergui): separate vocals from instruments; GPU recommended, use sparingly.
-- **ffmpeg-skill MCP** (kajisho5/ffmpeg-skill, ~15K stars): 41 FFmpeg tools with an MCP server for Claude Code/Cursor/Codex — cut, captions, reframe, loudness, platform exports. No cloud, no API keys. Free, self-hosted. This is the closest thing to an agent-driving-ffmpeg timeline, and it runs on this VM. Install: `npx ffmpeg-skill`.
+- **ffmpeg-skill MCP** (kajisho5/ffmpeg-skill, ~15K stars): 41 FFmpeg tools with an MCP server for Claude Code/Cursor/Codex, cut, captions, reframe, loudness, platform exports. No cloud, no API keys. Free, self-hosted. This is the closest thing to an agent-driving-ffmpeg timeline, and it runs on this VM. Install: `npx ffmpeg-skill`.
 
-### Procedural SFX — generate your own, no licence risk
+### Procedural SFX, generate your own, no licence risk
 - **Reh1t/reel-pipeline** (MIT, created 30 Nov 2026): $0, 100% local AI video pipeline, JSON script → 1080×1920 reel, with procedural SFX (`whoosh`, `pop`, `click`, `key`, `stamp`, `chime`) generated offline in `sfx.py`, speech-ducked music bed, Remotion motion graphics, 15 motion scenes, masters to −16 LUFS. Full local build needs CUDA GPU (tested RTX 3070 Ti) for Chatterbox TTS; the 60-second visual preview needs no GPU. SFX generator is the part to steal: procedural whooshes/pops need no licence and no download.
-- **Meta AudioCraft** (facebookresearch/audiocraft, MIT code, ~23.9K stars): MusicGen (text → music) + AudioGen (text → SFX/environmental audio) + EnCodec. Weights are CC-BY-NC 4.0, non-commercial only. MusicGen-small is 300M params, ~4 GB VRAM; medium 1.5B needs ~8 GB; large 3.3B needs ~16 GB. CPU fallback is very slow (10–30 min for 8 seconds of audio). Verdict: GPU-machine only, non-commercial weights — do NOT use its output in monetised @runbyved videos. Keep it as a research tool.
-- **ElevenLabs SFX v2** (cloud, needs API key, paid): best quality, 48 kHz, up to 30 s, seamless loops. About 1/3 of generations come back near-silent — audit every file with `ffmpeg volumedetect` and reject anything peaking below the threshold. Paid, so NOT used under free-only; listed because the mrpaidsocial sound-design skill documents the audit loop, which applies to any generated SFX.
+- **Meta AudioCraft** (facebookresearch/audiocraft, MIT code, ~23.9K stars): MusicGen (text → music) + AudioGen (text → SFX/environmental audio) + EnCodec. Weights are CC-BY-NC 4.0, non-commercial only. MusicGen-small is 300M params, ~4 GB VRAM; medium 1.5B needs ~8 GB; large 3.3B needs ~16 GB. CPU fallback is very slow (10–30 min for 8 seconds of audio). Verdict: GPU-machine only, non-commercial weights, do NOT use its output in monetised @runbyved videos. Keep it as a research tool.
+- **ElevenLabs SFX v2** (cloud, needs API key, paid): best quality, 48 kHz, up to 30 s, seamless loops. About 1/3 of generations come back near-silent, audit every file with `ffmpeg volumedetect` and reject anything peaking below the threshold. Paid, so NOT used under free-only; listed because the mrpaidsocial sound-design skill documents the audit loop, which applies to any generated SFX.
 
 ### SFX craft rules (from mrpaidsocial sound-design + anymotion motion-audio)
 - Fewer, better cues. One considered impact beats ten UI blips. Sound everything and it becomes a slot machine.
 - Sync to the visual accent, not near it. The ear detects audio-visual misalignment at ~20–40 ms. When in doubt, place the sound 1–2 frames early; audio leading video is far less noticeable than audio lagging.
 - Frequency carries meaning: low frequencies read as weight and arrival; high frequencies as precision and small detail. A large panel sliding in wants a low whoosh with body; a checkbox tick wants a short, bright click.
-- Layer for impact: a convincing impact is three sounds — a transient (click), a body (thump), a tail (reverb/decay). Any one alone sounds thin.
+- Layer for impact: a convincing impact is three sounds, a transient (click), a body (thump), a tail (reverb/decay). Any one alone sounds thin.
 - Whooshes are a taste risk: one reviewer killed every whoosh as "cheesy". Default to silence or a soft pop; reserve whooshes for section cuts.
 - Match sound semantics to on-screen motion: a counter draining to zero gets a falling pitch, never a rising tick.
 - Design for silence first: the visual must read silent, then audio rewards unmuting. Cutting on the beat is the single strongest free thing you can do to make a film feel professional.
 - Build a local SFX library once: whoosh, pop, click, stamp, chime, riser, sub-drop, impact. Procedural (reel-pipeline sfx.py) or Freesound/Mixkit, all licence-checked, tagged by use.
 
-## 3. Caption training — word-by-word, karaoke-style, on CPU
+## 3. Caption training, word-by-word, karaoke-style, on CPU
 
 ### The stack that works on this VM (proven in v2, upgrade path below)
-- **faster-whisper** (SYSTRAN/faster-whisper): Whisper up to 4× faster, less memory, CPU or GPU. Already installed in ~/workspace/video-edits/.venv/ (av pinned to 12.3.0 — av 19 breaks faster-whisper, do not upgrade). Use `small` model on CPU; `tiny` drops words, never use it for captions. Word-level timestamps on.
+- **faster-whisper** (SYSTRAN/faster-whisper): Whisper up to 4× faster, less memory, CPU or GPU. Already installed in ~/workspace/video-edits/.venv/ (av pinned to 12.3.0, av 19 breaks faster-whisper, do not upgrade). Use `small` model on CPU; `tiny` drops words, never use it for captions. Word-level timestamps on.
 - **WhisperX** (m-bain/whisperX): faster-whisper + wav2vec2 forced alignment, word times to <100 ms. Use when the pop drifts off the word. Needs a model download; test one clip first.
-- **libass + ffmpeg**: burn styled captions into the video. v2 used PIL graphics + libass; v2 flaw was captions crossing cuts — re-time captions at every cut (skill 66, Stage 2).
+- **libass + ffmpeg**: burn styled captions into the video. v2 used PIL graphics + libass; v2 flaw was captions crossing cuts, re-time captions at every cut (skill 66, Stage 2).
 
 ### Best free caption tool found: sebetancurch/auto-caption
 - **What it is:** free, local, CapCut-style karaoke captions for shorts and reels. No subscriptions, no watermarks, no uploads. Feed it a video → transcribes locally with faster-whisper (word-level timestamps) → groups words into short lines tuned for 9:16 → generates an .ass subtitle file with per-word karaoke animations → burns captions in with ffmpeg, and always saves the subtitle files too.
@@ -94,5 +94,5 @@ Voiceover is dominant, SFX punctuate, the bed is felt, not heard. Mix levels use
 
 ## 4. How this connects to the pipeline
 - Sound is step 8 in skill 66 (engine v2), captions are step 2/3. Both now have a named free tool per job instead of hand-rolled code.
-- Test order (needs Vedant's yes for installs): auto-caption first (biggest visible upgrade), then ffmpeg-skill MCP (agent-driven ffmpeg), then reel-pipeline SFX generator (procedural SFX library). AudioCraft stays GPU-only and non-commercial — do not install on this VM.
+- Test order (needs Vedant's yes for installs): auto-caption first (biggest visible upgrade), then ffmpeg-skill MCP (agent-driven ffmpeg), then reel-pipeline SFX generator (procedural SFX library). AudioCraft stays GPU-only and non-commercial, do not install on this VM.
 - Every music/SFX file used in an edit gets a licence line in the edit's README: source, licence, commercial-safe yes/no.

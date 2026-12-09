@@ -1,20 +1,20 @@
-# Video ads with Claude — Meta Ad Library + Creatify
+# Video ads with Claude, Meta Ad Library + Creatify
 
-Class: Launch skill — Claude for paid video ads: read competitors' live ads, then make your own.
-Source: Skool Applied AI, Free Resources, guides 14 + 15 — "Claude for Paid Ads" (Luke Garv, 2 pp.) and "Creatify Ad Agent" (Luke Garv, 1 p.). Read as PDFs 8 Dec 2026. No videos watched.
-Owner agents: Steve (X — owns ad angles) → Tyler (LinkedIn ads) → Alex (cuts the video ads). Vera checks which ads actually work.
+Class: Launch skill, Claude for paid video ads: read competitors' live ads, then make your own.
+Source: Skool Applied AI, Free Resources, guides 14 + 15, "Claude for Paid Ads" (Luke Garv, 2 pp.) and "Creatify Ad Agent" (Luke Garv, 1 p.). Read as PDFs 8 Dec 2026. No videos watched.
+Owner agents: Steve (X, owns ad angles) → Tyler (LinkedIn ads) → Alex (cuts the video ads). Vera checks which ads actually work.
 
-## Part 1 — Claude for Paid Ads (Meta)
+## Part 1, Claude for Paid Ads (Meta)
 
 Meta's official Claude connector plus the public Ad Library, so Claude can read your competitors' live ads (predominantly video ads on Meta) and look at your own ad account.
 
 ### Steps
 
-1. **See what your competitors run** — open the Meta Ad Library (public and free); search a competitor's name and see every ad they have live right now.
-2. **Let Claude read them** — the Ad Library is a website, so Claude needs a browser to read it; use Claude in Chrome, or paste in screenshots of the ads.
-3. **Add Meta's connector** — in Claude, open Customize, then Connectors; tap the plus, pick Add custom connector, name it Meta Ads and paste this address: https://mcp.facebook.com/ads
-4. **Sign in with Facebook** — tap Connect and sign in with the Facebook account that can already see your ad account.
-5. **Look first, change nothing** — start with the read-only prompt below; the connector can also make and change ads, so tell Claude to ask before it touches anything.
+1. **See what your competitors run**, open the Meta Ad Library (public and free); search a competitor's name and see every ad they have live right now.
+2. **Let Claude read them**, the Ad Library is a website, so Claude needs a browser to read it; use Claude in Chrome, or paste in screenshots of the ads.
+3. **Add Meta's connector**, in Claude, open Customize, then Connectors; tap the plus, pick Add custom connector, name it Meta Ads and paste this address: https://mcp.facebook.com/ads
+4. **Sign in with Facebook**, tap Connect and sign in with the Facebook account that can already see your ad account.
+5. **Look first, change nothing**, start with the read-only prompt below; the connector can also make and change ads, so tell Claude to ask before it touches anything.
 
 ### Prompts
 
@@ -26,15 +26,15 @@ Meta's official Claude connector plus the public Ad Library, so Claude can read 
 ### Good to know
 
 - It's in open beta (Meta is still rolling it out; if Claude says the connector is off for your account, try again in a few days).
-- It can spend money: the connector can make and change ads, not only read them — keep the ask-first prompt on and check your budgets yourself.
+- It can spend money: the connector can make and change ads, not only read them, keep the ask-first prompt on and check your budgets yourself.
 - What you need: a Facebook account that can see your ad account; no coding and no developer account.
 - Links: Meta Ad Library, Meta's post on the connector, Meta's help page.
 
-## Part 2 — Creatify Ad Agent
+## Part 2, Creatify Ad Agent
 
 A plugin that lets Claude Code make video ads with Creatify: it reads your page, writes the scripts and builds every scene.
 
-Setup — paste into Claude Code: "Set up this free GitHub repo for me: https://github.com/creatify-ai/creatify-ad-agent-skill. It's called Creatify Ad Agent. Plugs Creatify into Claude Code, so Claude can read your page, write ad scripts and build video ads you can tweak in the same chat. I'm not technical, so read the README, install it the recommended way, and walk me through anything you need from me in simple steps. When it's done, show me one quick example of it working."
+Setup, paste into Claude Code: "Set up this free GitHub repo for me: https://github.com/creatify-ai/creatify-ad-agent-skill. It's called Creatify Ad Agent. Plugs Creatify into Claude Code, so Claude can read your page, write ad scripts and build video ads you can tweak in the same chat. I'm not technical, so read the README, install it the recommended way, and walk me through anything you need from me in simple steps. When it's done, show me one quick example of it working."
 
 Plugin on GitHub: github.com/creatify-ai/creatify-ad-agent-skill; try Creatify Agent free: app.creatify.ai/ad-agent.
 
@@ -48,5 +48,5 @@ Plugin on GitHub: github.com/creatify-ai/creatify-ad-agent-skill; try Creatify A
 
 - Nothing installed or connected here. Do not connect the Meta Ads connector or install the Creatify skill without Vedant's yes.
 - **The connector can spend real money.** Always start read-only, keep the ask-before-change prompt on, and check budgets yourself. Never let it change, pause or create anything without a human yes.
-- Ad Library reading is public and free — that's the safe first step, and it works without any connector.
+- Ad Library reading is public and free, that's the safe first step, and it works without any connector.
 - Beta status and connector availability are as in the guide (Nov 2026); re-check before relying on it.

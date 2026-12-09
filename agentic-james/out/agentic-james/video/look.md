@@ -18,7 +18,7 @@ tokens: 1026
 1. Format: talking head
 2. Framing: mostly close-up
 3. Camera: fixed camera (tripod / mount / on the desk) 41%, moving camera (gimbal / handheld pan) 32%, handheld 27%; typical move push-in
-4. Lighting: backlit / background brighter than subject — the background (window, sky, bright wall) is brighter than the subject, which relies on bounce or exposure compensation
+4. Lighting: backlit / background brighter than subject, the background (window, sky, bright wall) is brighter than the subject, which relies on bounce or exposure compensation
 5. Editing: 15.5 cuts per minute, 4.06s average live-action shot; 3 camera set-up(s) / location(s); 0 jump cut(s) and 0 punch-in(s) within the same set-up; inserts (screenshots / screen recordings / cards / stock) take 40%
 
 Gear:

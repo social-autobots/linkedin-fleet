@@ -12,7 +12,7 @@ This is a talking head. Do the steps in this order; the detail for each is in th
 
 1. **Write the content**: write yours in the same 13 steps as the original (narrative line under “Content and structure”)
 2. **Collect material**: the real material in the picture (live footage, UI screenshot, screen recording) needs the original files, listed under “What to prepare”; one reference image per recurring character to lock appearance across shots: James Goldbach
-3. **Shoot**: phone held vertical, mostly close-up; light: backlit / background brighter than subject — the background (window, sky, bright wall) is brighter than the subject, which relies on bounce or exposure compensation, sit with your back to the window, with a bounce board / fill light at the camera to lift the face; grade: natural (close to the original colours) (setups under “Shoot”)
+3. **Shoot**: phone held vertical, mostly close-up; light: backlit / background brighter than subject, the background (window, sky, bright wall) is brighter than the subject, which relies on bounce or exposure compensation, sit with your back to the window, with a bounce board / fill light at the camera to lift the face; grade: natural (close to the original colours) (setups under “Shoot”)
 4. **Motion graphics**: have the agent make an editable first version and change the text and pictures on top of it rather than starting from scratch; the first version is only a start, where it differs from the original is under “Code build”
 5. **Voice**: the original is human recording; record it yourself or use TTS; delivery per “Acting and emotion”
 6. **Edit**: follow the order and lengths in the shot list; the original has 15 shots at 3.6s each

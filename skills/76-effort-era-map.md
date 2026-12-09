@@ -1,18 +1,18 @@
-# Effort Era Map — Kane / Sandcastles skill, adapted free-only
+# Effort Era Map, Kane / Sandcastles skill, adapted free-only
 
-Class: System skill — places our videos and our niche on the Effort Era spectrums (format effort, layout polish, formula crowding), renders the Effort Map, and recommends the next 5 formulas to shift up the premium stack.
+Class: System skill, places our videos and our niche on the Effort Era spectrums (format effort, layout polish, formula crowding), renders the Effort Map, and recommends the next 5 formulas to shift up the premium stack.
 Source: `/tmp/effort-era-map/effort-era-map/SKILL.md`, the full Effort Era Map skill (Kane / Sandcastles), filed 9 Dec 2026 from a file Vedant sent. The skill file is the companion to the Effort Era lead magnet ("We're entering the Effort Era: lazy copy/paste formats are hitting oversupply; premium formats are rewarded disproportionately in trust and buying").
 Owner agents: Vera (Checker, owns the map and the scoring) → Wren (Writer, picks only formulas the map says are open) → Alex (short-form, executes the layout).
 Date: 9 Dec 2026. Free-only rule stands.
 
-## FREE-ONLY ADAPTATION — READ FIRST
+## FREE-ONLY ADAPTATION, READ FIRST
 
 Sandcastles is a PAID tool (credits per video analysis, paid account). Vedant dropped all paid tools on 8 Dec 2026. Every Sandcastles-dependent step in the original skill is therefore **DROPPED** and marked below. Nothing in this file costs money or credits.
 
 - DROPPED: `channel_recap`, `search_my_videos`, `search_all_videos`, `analyze_video` (1 credit per video), `get_video_details`, `top_formats`, `top_topics`, `discover_channels`, `list_workspaces` / `switch_workspace`, the Sandcastles watchlist, and the xlsx/HTML report that depends on Sandcastles payloads.
-- FREE ROUTE (replaces all of the above): classify by hand from title, hook, thumbnail, and transcript. The transcript comes from faster-whisper (already on the VM). The thumbnail is a frame grabbed with ffmpeg. The niche is not a Sandcastles watchlist, it is the 17 followed creators plus the saved reference reels in `~/workspace/runbyved-reference/` — real videos we have already watched, liked, and saved. No credits needed, ever.
+- FREE ROUTE (replaces all of the above): classify by hand from title, hook, thumbnail, and transcript. The transcript comes from faster-whisper (already on the VM). The thumbnail is a frame grabbed with ffmpeg. The niche is not a Sandcastles watchlist, it is the 17 followed creators plus the saved reference reels in `~/workspace/runbyved-reference/`, real videos we have already watched, liked, and saved. No credits needed, ever.
 - What survives untouched: the thesis, both scoring tables, the stack score formula, the four quadrants, the Next 5 method, the "map is the payoff" rule, and the editable-classification rule. Those are the skill. The Sandcastles API was only the plumbing.
-- Relationship to skills 26/27/28: those hold the same tables from the Figma Lego Bricks board. This file is the working skill that turns the tables into a map and a decision. Skill 39 (Sandcastles outlier strategy) is the paid sibling — its credit-based steps are dropped under the same rule; its outlier thinking survives in skill 42.
+- Relationship to skills 26/27/28: those hold the same tables from the Figma Lego Bricks board. This file is the working skill that turns the tables into a map and a decision. Skill 39 (Sandcastles outlier strategy) is the paid sibling, its credit-based steps are dropped under the same rule; its outlier thinking survives in skill 42.
 
 ## The thesis
 
@@ -29,7 +29,7 @@ Every video is two decisions. A **format** is how the information is explained (
 
 ## The reference data (the scoring engine)
 
-### Formats — effort score (Kane's ranking question: *how long from zero to done on one video?*)
+### Formats, effort score (Kane's ranking question: *how long from zero to done on one video?*)
 
 Educational formats only. Storytelling formats are classified but not scored on this spectrum (see below).
 
@@ -52,7 +52,7 @@ Educational formats only. Storytelling formats are classified but not scored on 
 
 Storytelling formats (About Me, Day In The Life, Episodic Series / Social Show, Hero's Journey, Interview Clips, Personal Learning / Epiphany, Personal Update, Skit / Humor): tag them `storytelling`, give them a **provisional** effort score if they need plotting (About Me 3, Personal Update 2, Personal Learning 3.5, Q&A-style Interview Clips 3, Day In The Life 5, Skit/Humor 6, Episodic Series 7, Hero's Journey 8) and mark those dots hollow in the map. Say plainly they are provisional.
 
-### Visual layouts — polish score (Kane's question: *to a non-editor scrolling past, how polished does this look, 0 raw to 10 premium?*)
+### Visual layouts, polish score (Kane's question: *to a non-editor scrolling past, how polished does this look, 0 raw to 10 premium?*)
 
 Grouped by family. 31 layouts.
 
@@ -104,36 +104,36 @@ Apply in this order of precedence:
 
 Any video that fails all three stays `unclassified` and is excluded from scoring, never guessed silently.
 
-## Stage 0 — Silent triage (free version)
+## Stage 0, Silent triage (free version)
 
 - **Whose videos?** Ours (@runbyved edits) or a reference creator's. If unclear, ask once.
 - **Window.** Default 90 days. Only ask if Vedant hints at something else.
 - **Video data supplied** (CSV / pasted titles + views / a folder of mp4s)? Use it. A folder of reference reels in `~/workspace/runbyved-reference/` counts as supplied data.
 - **No Sandcastles workspace step.** There is no workspace to switch. Skip it entirely.
 
-## Stage 1 — Pull our videos (free version)
+## Stage 1, Pull our videos (free version)
 
 1. List the videos to score: our finished edits (v2/v3 files in `~/workspace/video-edits/`) plus any published @runbyved posts, with title + views where known.
 2. **No analysis gate, no credits.** There is nothing to pay for. Transcribe with faster-whisper if a transcript is needed, grab a thumbnail frame with ffmpeg.
 3. For each video keep: title, source file or URL, thumbnail, view count (if known), published date (if known), topic, spoken hook (first line of transcript), format, layout. Write `user_videos.json` in the run folder.
 4. CSV/paste fallback: accept any columns; the minimum is title + views. Compute a stand-in outlier as views divided by the median views of our own set.
 
-## Stage 2 — Classify and score every video
+## Stage 2, Classify and score every video
 
 For each video produce: `format, format_effort, layout, layout_polish, stack_score, quadrant, confidence, topic`.
 
-**Show the table before drawing anything** — title (truncated), format, layout, the two scores, quadrant, confidence — sorted by views desc. One line: "These are my reads from the titles, hooks, and thumbnails. Anything wrong? I'll fix it before I plot." Apply corrections, then proceed. If Vedant says "looks right" or does not object after one prompt, continue.
+**Show the table before drawing anything**, title (truncated), format, layout, the two scores, quadrant, confidence, sorted by views desc. One line: "These are my reads from the titles, hooks, and thumbnails. Anything wrong? I'll fix it before I plot." Apply corrections, then proceed. If Vedant says "looks right" or does not object after one prompt, continue.
 
 Compute our aggregates:
 
 - `n` per quadrant and share of videos per quadrant
 - **Performance by quadrant**: median outlier score and median views per quadrant (the headline: does our premium work actually beat our crowded-corner work?)
-- **Effort-weighted centroid**: views-weighted mean of (format_effort, layout_polish) — the single dot that says "you are here"
+- **Effort-weighted centroid**: views-weighted mean of (format_effort, layout_polish), the single dot that says "you are here"
 - **Formula list**: distinct (topic bucket, format, layout) triples with n, median outlier
 
 Topic bucket: collapse topics into 4–8 buckets by keyword clustering. For @runbyved the buckets start as the 5 mission pillars (Money, GTM, AI, Worldview, New concepts). Show the buckets and let Vedant rename them.
 
-## Stage 3 — Place the niche on the same spectrums (free version)
+## Stage 3, Place the niche on the same spectrums (free version)
 
 The niche is the **17 followed creators plus the saved reference reels**. No Sandcastles pull; instead:
 
@@ -143,24 +143,24 @@ The niche is the **17 followed creators plus the saved reference reels**. No San
 - Layout reads from thumbnails alone get `confidence: low`. Say so in the report, once.
 - If the niche set is thin (fewer than ~20 videos classified), say the niche layer is thin and the map is a first pass, not a verdict.
 
-## Stage 4 — Build the report
+## Stage 4, Build the report
 
 Produce a single self-contained HTML file (inline CSS/JS; no external assets; SVG for the charts) and deliver it. Sections, in order:
 
-1. **Header + verdict line.** "You're in the [quadrant] — [x]% of your videos, but [y]% of your top-quartile views come from the [quadrant]." One sentence, from the numbers.
-2. **Spectrum 1 — Formats by effort.** Horizontal axis 0–10. The 14 educational formats as ticks. Our videos as dots on the axis (jittered vertically), sized by views, colored by quadrant; a bar under each format showing niche crowding.
-3. **Spectrum 2 — Layouts raw → premium.** Same treatment, grouped by family (six thin swimlanes).
+1. **Header + verdict line.** "You're in the [quadrant], [x]% of your videos, but [y]% of your top-quartile views come from the [quadrant]." One sentence, from the numbers.
+2. **Spectrum 1, Formats by effort.** Horizontal axis 0–10. The 14 educational formats as ticks. Our videos as dots on the axis (jittered vertically), sized by views, colored by quadrant; a bar under each format showing niche crowding.
+3. **Spectrum 2, Layouts raw → premium.** Same treatment, grouped by family (six thin swimlanes).
 4. **The Effort Map (the payoff).** 2×2 scatter: x = format effort, y = layout polish; the four quadrants shaded (Premium Stack tinted orange); quadrant names in the corners; our videos as filled dots sized by views (hover: title, format, layout, views, outlier; click: opens the source URL in a new tab); our centroid as a large ringed dot labeled "you"; each niche creator's centroid as a small grey dot labeled with their handle; optional toggle to show all niche videos. Storytelling-format dots hollow.
-5. **Formulas, crowded → open.** Horizontal axis. Every (topic bucket + format + layout) triple seen in ours + niche, positioned by crowding (left = most crowded), dot color = niche reward (grey → orange by median outlier), our own formulas outlined in blue. One-line caption: "the more of a content type that exists, the less it performs — novelty → adoption → saturation → decay."
-6. **The Read.** Four short paragraphs: (a) where our views actually come from by quadrant, with n; (b) what the niche is piling into (top 3 crowded cells) and whether those cells still reward (median outlier); (c) open cells that reward — high stack score, low crowding, n ≥ 3 in niche; (d) the honest caveats: sample sizes, low-confidence layout reads, provisional storytelling scores.
+5. **Formulas, crowded → open.** Horizontal axis. Every (topic bucket + format + layout) triple seen in ours + niche, positioned by crowding (left = most crowded), dot color = niche reward (grey → orange by median outlier), our own formulas outlined in blue. One-line caption: "the more of a content type that exists, the less it performs, novelty → adoption → saturation → decay."
+6. **The Read.** Four short paragraphs: (a) where our views actually come from by quadrant, with n; (b) what the niche is piling into (top 3 crowded cells) and whether those cells still reward (median outlier); (c) open cells that reward, high stack score, low crowding, n ≥ 3 in niche; (d) the honest caveats: sample sizes, low-confidence layout reads, provisional storytelling scores.
 7. **Next 5 formulas.** See Stage 5.
 8. **Method note.** Two lines: the two ranking questions, the split at 5, and that scores are Kane's team's judgment calls, editable.
 
 Also write a scored spreadsheet (xlsx or csv) with sheets: `your_videos` (every field + scores), `niche_videos`, `cells` (format × layout: our n, niche n, crowding, reward, stack score), `formulas`.
 
-## Stage 5 — Recommend: the Next 5
+## Stage 5, Recommend: the Next 5
 
-Every recommendation is a **one-step shift** from something that already works for us — never a leap to the far corner. Generate candidates and rank:
+Every recommendation is a **one-step shift** from something that already works for us, never a leap to the far corner. Generate candidates and rank:
 
 1. Start from our top-performing formulas (by median outlier, n ≥ 2) and our effort-weighted centroid.
 2. For each, generate neighbours: same topic + same format + the next layout up in polish (within the same family first, then any family); same topic + same layout + the next format up in effort; and both moves together.
@@ -172,12 +172,12 @@ If our best work is *already* in the Premium Stack, say so and shift the advice 
 
 ## Output shape (in chat)
 
-Lead with the verdict line. Then the classification table (Stage 2) if not yet confirmed. Then deliver the HTML report and the spreadsheet, then the Next 5 as a short numbered list, then the one-sentence lever. Keep chat prose tight — the report carries the detail.
+Lead with the verdict line. Then the classification table (Stage 2) if not yet confirmed. Then deliver the HTML report and the spreadsheet, then the Next 5 as a short numbered list, then the one-sentence lever. Keep chat prose tight, the report carries the detail.
 
 ## Edge cases
 
 - **Few videos (< 8):** run it, flag that the quadrant read firms up with more posts.
-- **Everything classifies to one layout** (common: all Office Yap): that *is* the finding — the map is a vertical line; say it plainly and make the Next 5 about layouts.
+- **Everything classifies to one layout** (common: all Office Yap): that *is* the finding, the map is a vertical line; say it plainly and make the Next 5 about layouts.
 - **No views yet (@runbyved has 0 posts):** the map runs on formulas and crowding only, no performance read. Say so. The first performance read comes after the first posts.
 - **No analysis credits / user declines:** not applicable here. There are no credits. Classify by judgment from title + thumbnail, mark every row low-confidence, and say the report is a first pass.
 - **Lead-magnet context:** if Vedant arrived from the Effort Era post, the example videos behind every tick on the spectrums live in skills 26–32 (Figma board) and skill 68 (creator models), not behind a Sandcastles paywall.

@@ -1,6 +1,6 @@
-# Script format — Kallaway short-form structure
+# Script format, Kallaway short-form structure
 
-Class: Structure skill — how a whole short video is built, after the hook.
+Class: Structure skill, how a whole short video is built, after the hook.
 Source reel: https://www.instagram.com/reel/DfzlY0XMeeN/
 Creator: Kallaway (@kallawaymarketing, verified), 16 Nov 2026, 7,038 likes, 7.1K comments. Watched in public view, no login, 8 Dec 2026.
 Owner agents: Wren (Writer, owns the script) → Alex (short-form, builds to it) → Carol (uses it per clip). Bella adapts it for long-form sections.

@@ -1,4 +1,4 @@
-# Agent Test Results — first run, 9 Dec 2026 (04:30 to 05:00 IST)
+# Agent Test Results, first run, 9 Dec 2026 (04:30 to 05:00 IST)
 
 Class: Test record. Each agent ran a small real task against its own skill file(s). Scoring is pass/fail per check, with evidence, not vibes. No em dashes anywhere in this file.
 
@@ -18,7 +18,7 @@ Test idea for all seven agents: "why everyone reads the numbers wrong" (first pr
 
 Weakest agent: Alex. Not because the edit plan is sloppy, but because its misses live in skill 66 itself. Every future Alex edit built from that plan will repeat v2's failures (no takeaway card, no CTA, blurred filler allowed, no sharpness gate, interrupts stated but never measured). The other agents fail at draft level and can be fixed in one edit. Alex fails at pipeline level. Fix skill 66 first, then re-test Alex.
 
-## Wren — 30s script
+## Wren, 30s script
 
 Skills used: 01 Triple Hook, 02 Kallaway, 08 Kallaway deepened (supersedes 02 on specifics), 36 Hook Retain Reward, 68 creator models (Jake one-thesis plus file-tree mapping).
 
@@ -70,7 +70,7 @@ Formula line: Numbers lie (Breakdown) plus A vs B comparison (effort 4.5) plus S
 - The full Kallaway chain (Hook, Lock-in, Body 1, Rehook 1, Body 2, Rehook 2, CTA) does not fit 30 seconds at natural pace. It needs about 45 seconds, which is what skill 08 already says (ideal 45 to 90s). A 30s brief forces a cut. Fixed in skill 08: added the rule that a 30s brief uses the X cut or runs 45s, never compresses the full chain.
 - Skill 36 style file cannot be filled yet: it needs "three best performing posts pasted in full" and @runbyved has 0 posts. Not fixable until the first posts ship. Noted, not faked.
 
-## Alex — edit plan for the v2 podcast clip, from skill 66
+## Alex, edit plan for the v2 podcast clip, from skill 66
 
 ### The plan (Stages 0 to 5, applied to the v2 clip)
 
@@ -102,7 +102,7 @@ Note on the count: check 8 is counted as covered in the 15 because the rule is w
 - The five missing checks are exactly the checks v2 failed (4, 6, 7, 8, 19, plus 9 from Vera's re-run). The failures are in the pipeline, not in the execution. Fixed in skill 66: added takeaway card plus CTA as mandatory Stage 3 steps, added the no-blur rule and the sharpness gate, added the interrupt-gap measurement step, fixed the Stage 4 pointer from skill 64 to skill 69.
 - Lane confusion: skill 66 assumes Wren writes the script before any edit. A podcast clip uses someone else's words, which is Carol's lane. Not fixed in the skill yet. Needs a line in skill 66 Stage 1: "If the words are someone else's, this is Carol's lane, use the clipping branch." Left for the next pass, listed under "could not fix" below.
 
-## Bella — 10-min long-form outline, skills 57 and 66
+## Bella, 10-min long-form outline, skills 57 and 66
 
 ### The outline
 
@@ -130,7 +130,7 @@ Formula line: Numbers lie (Breakdown plus Case Study) plus Full Screen / Hybrid 
 
 - Bella can outline, but the skills give her no long-form numbers to build to. She is running short-form rules stretched over 10 minutes. Fix needed in skill 57 or 66: a long-form section with chapter length, rehook interval, mid-roll CTA placement, and thumbnail rules. Not fixed in this pass, it needs Vedant's call on what long-form is for (YouTube is not live yet). Listed under "could not fix".
 
-## Carol — 2 clip moments from transcript.txt
+## Carol, 2 clip moments from transcript.txt
 
 Source: ~/workspace/video-edits/podcast-clip/transcript.txt, the 42.2s clip only (457.3s to 499.5s). Carol's skills say each clip is a complete mini-script with its own hook and CTA (skills 02, 08), never a middle body block with no hook.
 
@@ -160,7 +160,7 @@ Source: ~/workspace/video-edits/podcast-clip/transcript.txt, the 42.2s clip only
 
 - The task scoped Carol to transcript.txt, which is only the clip. The full episode transcript exists as transcript-words.json (1,284 segments, 48 minutes) in the same folder, and it has stronger standalone moments (for example the cold open at 0.3s, "How can you go viral without going lucky?", and the customer-list segment at 161.2s). No skill file change needed, just point Carol at the full transcript next time. Noted, not fixed in a skill file because the scope was the task's, not the skill's.
 
-## Tyler — LinkedIn post, skill 05 plus 68 CPIO plus dibratto week plan
+## Tyler, LinkedIn post, skill 05 plus 68 CPIO plus dibratto week plan
 
 Day picked: Tuesday, middle funnel, stealable framework for the ICP (skill 68 dibratto week plan). CPIO: Convey one message (views lie, the ratio tells the truth), Package it as a number contrast, Information with credibility first (Victor Guo's test, then the framework step by step, then a live example), Order with authority first and a takeaway tie-off.
 
@@ -198,7 +198,7 @@ What is the last small account you saw break out?"
 
 - Tyler's draft is solid, but two of the seven principles need something outside the draft: a graphic for dwell, and an own number for authority. Both are content gaps, not writing gaps. No skill file fix needed. CPIO worked as a checklist, the week plan gave the right day (Tuesday, stealable framework).
 
-## Steve — X post, skills 53 and 19
+## Steve, X post, skills 53 and 19
 
 Hook picked: Epstein number hook (skill 19, hook 1 of 3). Format: skill 53 single post, hook line plus 1 to 3 lines of proof, one idea, end on the idea, no CTA.
 
@@ -227,7 +227,7 @@ Stop reading views. Read the ratio."
 
 - The swap test is the one real catch, and it is the test that separates a post from a diary entry. The draft is good but copyable. One line of Vedant's own work fixes it. No skill file fix needed; skill 19's Attention Check worked exactly as designed.
 
-## Vera — skill 69 20-point checklist on v2.mp4
+## Vera, skill 69 20-point checklist on v2.mp4
 
 Method: ffprobe (spec), loudnorm measurement, 9 frames extracted and 4 viewed (0.5s, 21.9s, 32.4s, 41.9s), captions.ass parsed by script, cut list from the v2 README (21.6s, 26.2s, 32.2s).
 

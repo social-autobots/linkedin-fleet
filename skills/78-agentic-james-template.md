@@ -1,8 +1,8 @@
-# 78 — Editor canvas template (agentic.james Claude reel)
+# 78, Editor canvas template (agentic.james Claude reel)
 
-Class: Template skill — a reusable edit template reverse-engineered from one working reel, filed so the next edit starts from measured numbers, not taste guesses.
+Class: Template skill, a reusable edit template reverse-engineered from one working reel, filed so the next edit starts from measured numbers, not taste guesses.
 Source: agentic.james, "The secret to editing with Claude", 54s, 15 shots. Reversed 9 Dec 2026 with rea-video (survey, decompose, eye review of 15 of 15 shots). Target folder: workspace/reverse-engineering/agentic-james-video-reel/ (shot list, transcript, frames, VIDEO.md, style.json, template, map.html).
-Owner agents: Vera (Checker — owns the template and the QA gate) → Alex (short-form — builds from it). Wren writes the script to it.
+Owner agents: Vera (Checker, owns the template and the QA gate) → Alex (short-form, builds from it). Wren writes the script to it.
 Date: 9 Dec 2026. Free-only rule stands. No em dashes in any writing from this template.
 
 ## What it is

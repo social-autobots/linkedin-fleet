@@ -1,7 +1,7 @@
-# Kallaway guide receipt — user-sent PDF, verified against skill 08
+# Kallaway guide receipt, user-sent PDF, verified against skill 08
 
 Class: Receipt / cross-reference, not a new framework. This file exists so the user-sent PDF is filed and its relationship to the existing skill is on the record.
-Source file: `~/workspace/user/files/Short-Form_Storytelling__Writing_Guide.pdf` — "Short-Form Storytelling (Writing Guide)", Kallaway (@kallawaymarketing), 3 pages, received from Vedant 9 Dec 2026.
+Source file: `~/workspace/user/files/Short-Form_Storytelling__Writing_Guide.pdf`, "Short-Form Storytelling (Writing Guide)", Kallaway (@kallawaymarketing), 3 pages, received from Vedant 9 Dec 2026.
 Owner agents: Wren (Writer, owns the script structure).
 
 ## Verdict: this PDF is the same source skill 08 already files
@@ -31,4 +31,4 @@ No new framework content in this PDF beyond skill 08. The only items in the PDF 
 
 ## Most useful line (from skill 08, the canonical filing)
 
-A short video is a chain of curiosity loops, not a list of points — every block must contain at least one contrarian take, and two hits of non-obvious value in one video drive follows at a much higher rate than one.
+A short video is a chain of curiosity loops, not a list of points, every block must contain at least one contrarian take, and two hits of non-obvious value in one video drive follows at a much higher rate than one.

@@ -1,6 +1,6 @@
-# X writing — Prashant Sharma 2: the Instinct viral breakdown
+# X writing, Prashant Sharma 2: the Instinct viral breakdown
 
-Class: Writing — how to write a long-form breakdown thread that explains why something went viral, without claiming it was scripted.
+Class: Writing, how to write a long-form breakdown thread that explains why something went viral, without claiming it was scripted.
 Source post: https://x.com/nitprashant/status/2123025923842953664
 Creator: Prashant Sharma (@nitprashant), ex-Head of Growth & Marketing at Emergent. Posted 18 Nov 2026, 113,757 views. The post breaks down how Instinct (Noah's personal AI assistant) went viral.
 Owner agents: Steve (X threads, owns it) → Wren (writes to it) → Tyler (adapts for LinkedIn long-form).
@@ -19,27 +19,27 @@ Run every breakdown thread through all 9 before publishing.
 4. **Map the network, not the announcement.** Who already knew it or was already using it: an investor-user, someone spending every other Friday at the office, early users with real stories. The launch is a graph, not a moment.
 5. **Contrast the stories.** None of the early voices told the same story: one says holy shit, one talks about trusting it enough to transact, one about hours of life back, one about 677 messages in five days and "OpenClaw for normal people". Twenty different pieces of evidence that something unusual is happening beats twenty people repeating one launch message.
 6. **Invert the standard playbook.** Most launches: build product, announce it, activate creators, amplify. Instinct inverted it: put the product in the hands of the right small group much earlier, let them use it long enough to have real stories, let each pull only a few more people in, let curiosity and access compound before the founder properly enters the conversation.
-7. **Hedge honestly.** "I don't think the lesson is that Instinct scripted virality. There isn't enough evidence for that, and some of the people involved have described parts of it as accidental or organic." The honest hedge is what makes the real claim — they created the conditions in which virality had a very good chance — believable.
+7. **Hedge honestly.** "I don't think the lesson is that Instinct scripted virality. There isn't enough evidence for that, and some of the people involved have described parts of it as accidental or organic." The honest hedge is what makes the real claim, they created the conditions in which virality had a very good chance, believable.
 8. **Explain the mechanism in one loop.** The 5 invites: someone posts, gets 100+ DMs asking for access, has only 5 invites. Someone gets one, uses it, has their own crazy experience, posts it, now has 5 invites of their own. Product experience feeds distribution, distribution feeds the next product experience.
 9. **End with the better question, not a conclusion.** Not "who can we get to post about us at launch?" but "who are the first 100–200 people we want using this before the world even knows it exists?" A question the reader can steal is worth more than a summary. Credit your sources in the comments.
 
 ## The same skeleton, second example
 
-His Desi Batman post the same month uses the identical structure: spot an early cultural signal (a song + Batman remix circulating in October), track the numbers per episode (Part 1: 1.8M, Part 3: 130K, Part 10: 14M in 14 hours), note the key insight (a creative not working is different from the hypothesis being wrong — keep the premise, iterate the execution), and land the principle (find a creative premise you can make 100 videos inside, not 100 different video ideas). Same skeleton, different story. That is the point: the skeleton is reusable.
+His Desi Batman post the same month uses the identical structure: spot an early cultural signal (a song + Batman remix circulating in October), track the numbers per episode (Part 1: 1.8M, Part 3: 130K, Part 10: 14M in 14 hours), note the key insight (a creative not working is different from the hypothesis being wrong, keep the premise, iterate the execution), and land the principle (find a creative premise you can make 100 videos inside, not 100 different video ideas). Same skeleton, different story. That is the point: the skeleton is reusable.
 
 ## How it works per platform
 
 - X (Steve, main use): all 9, in one long post. Mystery → method → spark → network → mechanism → better question.
-- LinkedIn (Tyler): same skeleton, longer. Add the per-episode numbers as a small table. Keep the honest hedge — it reads as authority on LinkedIn, not weakness.
+- LinkedIn (Tyler): same skeleton, longer. Add the per-episode numbers as a small table. Keep the honest hedge, it reads as authority on LinkedIn, not weakness.
 - YouTube long (Bella / Wren): the spark becomes the cold open; the network map becomes the middle chapters; the better question becomes the close.
 - Instagram captions (Alex / Wren): mystery + one spark + the loop, in short form. The full network map goes in a carousel, not the caption.
-- Clips (Carol): one beat per clip — the spark, the loop, or the question. Never compress the whole thread into one clip.
+- Clips (Carol): one beat per clip, the spark, the loop, or the question. Never compress the whole thread into one clip.
 
 ## Checks before using
 
 - Is there a real mystery, or are we dressing up a normal launch? If there is no "before the launch" story, do not invent one.
 - Are the numbers exact and sourced? A spark with "1 like, 0 reposts, 2 replies" is evidence; "it blew up fast" is not.
-- Is the hedge in? If the thread claims a launch was fully scripted, it is probably wrong — and readers who know will say so.
+- Is the hedge in? If the thread claims a launch was fully scripted, it is probably wrong, and readers who know will say so.
 - Does the thread end with a question the reader can use tomorrow? If it ends with a summary, rewrite the close.
 - Did we credit the underlying analysis? Link it in the comments, like he did with Brace.
 
