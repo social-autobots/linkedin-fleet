@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Since Yesterday: Dec 8 to 9, 2026. Everything built, what worked, what did not.</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; margin: 0; background: #f4f4f2; color: #1a1a1a; line-height: 1.45; }
+  .page { max-width: 1100px; margin: 0 auto; padding: 24px 20px 48px; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  .sub { color: #555; margin: 0 0 20px; font-size: 14px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 24px; }
+  .chip { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .done { background: #d9f2dd; color: #146c2e; }
+  .prog { background: #fff3c4; color: #7a5b00; }
+  .bad { background: #ffd9d9; color: #8f1d1d; }
+  .wait { background: #e2e2e2; color: #444; }
+  .info { background: #dbeafe; color: #1e40af; }
+  section { background: #fff; border: 1px solid #ddd; border-radius: 12px; padding: 18px 20px; margin: 0 0 18px; }
+  section h2 { font-size: 19px; margin: 0 0 4px; }
+  section h2 .num { color: #888; font-weight: 700; }
+  .lede { color: #555; font-size: 13px; margin: 0 0 12px; }
+  h3 { font-size: 15px; margin: 16px 0 6px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; margin: 8px 0; }
+  th, td { border: 1px solid #ddd; padding: 6px 8px; text-align: left; vertical-align: top; }
+  th { background: #f0f0ee; }
+  ul { margin: 6px 0; padding-left: 20px; font-size: 14px; }
+  li { margin: 3px 0; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .card { border: 1px solid #ddd; border-radius: 10px; padding: 12px 14px; background: #fbfbfa; }
+  .card h3 { margin: 0 0 6px; font-size: 14px; }
+  .card p, .card li { font-size: 13px; }
+  .flow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 10px 0; }
+  .node { border: 2px solid #1a1a1a; border-radius: 10px; padding: 8px 12px; font-weight: 700; font-size: 13px; background: #fff; }
+  .node small { display: block; font-weight: 400; color: #555; font-size: 11px; }
+  .arrow { font-size: 18px; color: #888; }
+  .tl { border-left: 3px solid #1a1a1a; padding-left: 14px; margin: 10px 0; }
+  .tl div { margin: 6px 0; font-size: 13px; }
+  .tl b { display: inline-block; min-width: 92px; }
+  code { background: #f0f0ee; padding: 1px 5px; border-radius: 4px; font-size: 12px; word-break: break-all; }
+  .path { font-size: 12px; color: #444; word-break: break-all; }
+  .warn { background: #fff7e0; border: 1px solid #e8c96a; border-radius: 8px; padding: 10px 12px; font-size: 13px; margin: 10px 0; }
+  .foot { color: #777; font-size: 12px; margin-top: 8px; }
+  @media (max-width: 700px) { .grid2 { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="page">
+
+<h1>Since yesterday: Dec 8 to 9, 2026</h1>
+<p class="sub">Everything built, all the data, what worked, what did not work, and every open decision. Two fleets of agents, one Instagram account, two edit lines, 250 drafts, one LinkedIn fleet. All numbers verified on disk unless marked otherwise.</p>
+
+<div class="legend">
+  <span class="chip done">DONE</span>
+  <span class="chip prog">IN PROGRESS</span>
+  <span class="chip bad">BROKEN / FAILED</span>
+  <span class="chip wait">WAITING ON VEDANT</span>
+  <span class="chip info">NOTE</span>
+</div>
+
+<!-- 1. TIMELINE -->
+<section>
+<h2><span class="num">1.</span> Timeline, Dec 8 to 9</h2>
+<p class="lede">Two days, one overnight loop while Vedant slept, one afternoon fleet build. Times are IST.</p>
+<div class="tl">
+<div><b>Dec 8</b> Skool profile verified, free Aplyd Ai membership only. Paid material dropped for good.</div>
+<div><b>Dec 8</b> Video fleet named: Wren, Alex, Bella, Carol, Tyler, Steve, Vera Checker. Grouped Writer to Editor to Checker.</div>
+<div><b>Dec 8</b> Content rule set: folders, not scattered files. Read all framework files before writing content.</div>
+<div><b>Dec 8</b> Skills 52 to 66 built: X system, LinkedIn system, pipeline, sound, MCPs, roster, dashboard.</div>
+<div><b>Dec 8, 22:42</b> 26 reference reels downloaded into <code>runbyved-reference/</code>.</div>
+<div><b>Dec 9, 03:02</b> @runbyved confirmed as the posting account, managed by Muse. Save only, no likes or posts without a yes on each post.</div>
+<div><b>Dec 9, 03:07</b> Mission set: first principles. How money moves, how economies move, how thought works. Not salary or money tips.</div>
+<div><b>Dec 9, 04:23</b> Standing loop: keep watching, reverse-engineering, testing until 8am.</div>
+<div><b>Dec 9, 04:27</b> Bio A1 saved live on @runbyved.</div>
+<div><b>Dec 9, 04:31</b> Install everything authorised, free tools only. 50-variation mandate: 50 each of hooks, scripts, LinkedIn posts, X posts, sounds.</div>
+<div><b>Dec 9, 04:34</b> Profile photo set from @prettymuchved, front-facing sunlight photo. Kept.</div>
+<div><b>Dec 9, 04:37</b> Winner bio replaced A1 live (delivery record; see the conflict note in section 3).</div>
+<div><b>Dec 9, 04:25-05:20</b> Watch and reverse-engineer run: 9 reels frame by frame, transcripts, scene counts.</div>
+<div><b>Dec 9, 05:30</b> Installs tested, QA pass on podcast v4, pit v2 against references.</div>
+<div><b>Dec 9, 06:00-06:40</b> Render loop: podcast v5, v6, v7 and shortform v4, v5, v6, v7.</div>
+<div><b>Dec 9, 06:15</b> Effort Era Map scored: 32 items, 26 reference reels plus 6 of our edits.</div>
+<div><b>Dec 9, 06:17</b> Overnight loop reported done. Wake-up digest delivered after disk verification about 07:19.</div>
+<div><b>Dec 9</b> X account confirmed via Vedant's own Chrome: @vedaudits, 517 posts, 110 following, 75 followers. Bio still says Helixar, which is stale.</div>
+<div><b>Dec 9, 15:38</b> LinkedIn fleet brief: learn from the DM videos, build a LinkedIn-only agent fleet, 10k impressions minimum per post.</div>
+<div><b>Dec 9, 15:52</b> LinkedIn fleet built: skills 79 to 88, portable pack, fleet map.</div>
+<div><b>Dec 9, 16:13</b> DM watch finished: 20 videos watched through, 10 LinkedIn, 10 not LinkedIn.</div>
+<div><b>Dec 9, 16:28</b> Video-phase fold-in running: downloads and transcripts done, fleet files being updated.</div>
+<div><b>Dec 9, 16:30</b> This recap map requested.</div>
+</div>
+</section>
+
+<!-- 2. VIDEO FLEET -->
+<section>
+<h2><span class="num">2.</span> Video fleet: Wren, Alex, Bella, Carol, Tyler, Steve, Vera</h2>
+<p class="lede">One shared engine, different configs and personalities, not separate builds. Writer to Editor to Checker, plus Tyler (LinkedIn) and Steve (X) as platform adapters.</p>
+<div class="flow">
+  <div class="node">Wren Writer<small>writes, reframes, first principles</small></div>
+  <span class="arrow">&rarr;</span>
+  <div class="node">Alex Editor<small>short-form, 9:16</small></div>
+  <span class="arrow">&rarr;</span>
+  <div class="node">Bella Editor<small>long-form, 16:9</small></div>
+  <span class="arrow">&rarr;</span>
+  <div class="node">Carol Editor<small>clips long-form to short-form</small></div>
+  <span class="arrow">&rarr;</span>
+  <div class="node">Vera Checker<small>scores, QA, taste bar</small></div>
+</div>
+<div class="flow">
+  <div class="node">Tyler LinkedIn<small>platform adapter</small></div>
+  <span class="arrow">&nbsp;</span>
+  <div class="node">Steve X<small>platform adapter</small></div>
+</div>
+<p><span class="chip done">DONE</span> <b>39 new skill files Dec 8 to 9</b> (52 to 88). Folder now holds 89 skill files plus SOURCES-STATUS.md. Map: <code>workspace/custom-skills/video-editing-agent/fleet-map.html</code></p>
+<table>
+<tr><th>Batch</th><th>Files</th><th>What it added</th></tr>
+<tr><td>52 to 56</td><td>X system, X writing playbook, GTM marketing agents, LinkedIn system, LinkedIn post playbook</td><td>Platform systems for X and LinkedIn, built from creator study. Skill 05 LinkedIn writing (7 principles: Curiosity Gap, Authority Anchor, Slippery Slide, Four-Line Rule, Dwell Anchor, Payoff Contract, Read-Aloud Test) came from the Christian Di Bratto reel.</td></tr>
+<tr><td>57 to 66</td><td>Video pipeline, sound design, art styles, editor MCPs, more repos, agent roster, checking dashboard, taste and craft, reverse-engineering tools, engine v2, topic hunt</td><td>The build engine: ingest to export pipeline, sound rules, taste checklist, MCP map, agent roster, checking dashboard.</td></tr>
+<tr><td>67 to 78</td><td>Topic hunt, creator models, taste standards, agent test results, audio and captions, editor MCPs tested, TRIBE v2 evaluation, viral audio, caption training, installs tested, Figma filtered, Effort Era Map, Kallaway guide receipt, agentic.james template</td><td>The test and taste layer: what was installed and verified, what the references score, the Figma filter, the evaluation method, the shot-by-shot template.</td></tr>
+<tr><td>79 to 88</td><td>LinkedIn fleet roster, Nora, Silas, Petra, Milo, Ruth, Otto, Tessa, Leo, hook-schools conflict</td><td>The LinkedIn fleet itself, see section 6.</td></tr>
+</table>
+<p class="foot">Known defect in this batch: two files numbered 70 and two numbered 71. Refer by filename until Vedant decides renumbering.</p>
+</section>
+
+<!-- 3. RUNBYVED ACCOUNT -->
+<section>
+<h2><span class="num">3.</span> @runbyved account</h2>
+<p class="lede">New account, Professional, Creator type, category Digital creator. Signed in by Vedant himself. Bio rules: no NITK, no Mimesis, no word "power" in the bio.</p>
+<div class="grid2">
+<div class="card">
+<h3>Bio: 50 variations, one winner <span class="chip done">DONE</span></h3>
+<p>Winner, variation 50, scored 9.7/10 against reference bios (@socho.abhi 829K and others):</p>
+<p><b>"Ved, 20. Most of what you believe, you never chose. I take it apart on camera, one idea at a time. Follow along if you are too."</b></p>
+<p>126 characters. Baseline A1 scored 7.2. All 50 in <code>runbyved-reference/bio-variations.md</code>. Top runners-up: 49, 47, 45 at 9.6; 44, 40 at 9.5.</p>
+<p>What the 50 prove: the reframe line beat the school line every time; "on camera" beat versions without it; "follow along if you are too" beat every other CTA; "one idea at a time" beat "one video at a time"; simple present ("I take") beat present continuous.</p>
+</div>
+<div class="card">
+<h3>Profile photo and feed build <span class="chip done">DONE</span></h3>
+<p>Photo: his @prettymuchved front-facing sunlight photo, set 04:34 IST Dec 9, kept. He changes the other account himself.</p>
+<p>Feed build, verified in skill 68 from the logged-in study: <b>17 creators followed, 23 videos liked, 17 videos saved</b> into collections (Hooks, Scripts, Trial Reel Formats, CTAs and Guides, Brand Pitches), <b>31+ reels watched</b>.</p>
+<p>Closest creator model: @socho.abhi (Tvisha Tuli, 829K). Great human creators use a real face photo.</p>
+</div>
+</div>
+<div class="warn"><b>Conflict to verify live:</b> the delivery record says the winner bio replaced A1 live at 04:37 IST Dec 9. The bio-variations.md file still says "Not saved to Instagram. The parent agent saves the winner. Current live bio is still A1." One of these is stale. Check the live profile before assuming either. Also, Vedant's bio QA the same day: the live bio opens with an abstract claim and the follow line does not say what a follower gets. Two plainspoken alternatives were already given in chat. Leave the live profile alone until he picks.</div>
+</section>
+
+<!-- 4. EDITS -->
+<section>
+<h2><span class="num">4.</span> Edits: podcast v7 18/20, shortform v7 16/20</h2>
+<p class="lede">Two edit lines, each rendered v2 to v7. 12 version renders plus 3 comparison renders. Nothing published. Scores are skill 69 (20 checks), verified on the final files.</p>
+<table>
+<tr><th>Line</th><th>v2</th><th>v3</th><th>v4</th><th>v5</th><th>v6</th><th>v7</th><th>Final file</th></tr>
+<tr><td>Podcast clip, "IT WASN'T THE AUDIENCE" (Victor Guo, Composio, Greg Isenberg podcast)</td><td>14</td><td>14</td><td>16*</td><td>17</td><td>18</td><td><b>18</b></td><td><code>video-edits/podcast-clip/v7.mp4</code>, 44.3s, 1080x1920, 5.9 MB, -14.03 LUFS, -1.39 dBTP</td></tr>
+<tr><td>Shortform, Ka'Chava testimonial montage (8 speakers)</td><td>12</td><td>12</td><td>14</td><td>15</td><td>16</td><td><b>16</b></td><td><code>video-edits/shortform-edit/v7.mp4</code>, 38.6s, 1080x1920, 22.1 MB, -14.76 LUFS, -1.49 dBTP</td></tr>
+</table>
+<p class="foot">* Podcast v4 README said 17/20. The QA pass corrected it to 16/20 (caption check 9 and peak check 12 failed). Shortform v3 is the sibling karaoke-captions render, captions only, same score as v2.</p>
+<h3>QA findings (05:30 IST pass, podcast v4 vs v2 vs Jack Gordon reference)</h3>
+<ul>
+<li>First proof beat late at 21.6s. Late for a reframe channel.</li>
+<li>Caption "But" 21.56 to 21.68s and "video" 30.96 to 31.08s spanned cuts. Caption band low, about y1600 to 1680, below the reference band.</li>
+<li>True peak -0.39 dBTP at about 4.4s, check 12 failed on peak only. Fixed in v5: volume 0.90, measured -14.06 LUFS, -1.37 dBTP, score 16 to 17.</li>
+<li>Kallaway 10/12: missing Rehook 2, CTA value ramp, 0.7s under the 45s floor.</li>
+<li>Effort Era Map: v4 stack 6.25 (Breakdown 6.5 plus Hybrid 6.0), Premium Stack. Jack reference 6.75 to 8.25.</li>
+<li>Side by side built: <code>podcast-clip/qa-side-by-side.mp4</code>, v4 next to v2 next to Jack Gordon parable (about 1.2M views).</li>
+<li>Pit verdict: job 1 was a slide with a voiceover (68 percent of the frame dead grey blur, 2 hard cuts in 42.3s, 13.6s dead stretch, no title on frame 0). Job 2 was competent except Michelle's face cut in half at 3.0s. Both shared one-word caption flicker (a word every 0.3s vs 3 to 6 word phrases in references) and the same flat jazz bed.</li>
+</ul>
+<h3>Ceilings: why the scores stop where they stop</h3>
+<ul>
+<li><b>Podcast line, ceiling 18/20.</b> Still failing only check 6 (480p source, soft, unfixable) and check 19 (no spoken CTA). Both need a new source, not a new render.</li>
+<li><b>Shortform line, ceiling 16/20.</b> Still failing checks 2, 13, 16, 19, all inherent to the footage: no reframe, mid-sentence reframe at 26.12s, eight testimonials with no single idea, no spoken CTA.</li>
+<li><b>Failed experiment, recorded honestly:</b> merging segments 7a/7b with a time-varying crop did NOT fix the 26.12s jump. Skin-centroid measurement showed the face drifting left and clipping at the frame edge, then jumping right. Reverted to the v2 split in v5. The precise lesson: a moving crop cannot span the source framing change, but inside one source shot it tracks the pan (fixed in v6 with x = 523 + 483t).</li>
+<li><b>New flaw found in v4:</b> the 0.96 scale-down on the last segment put the speaker's mouth at y1150, under the lower third. Fixed in v5 by suppressing the lower third on that segment.</li>
+</ul>
+</section>
+
+<!-- 5. DRAFTS, JAMES, FIGMA, TRIBE -->
+<section>
+<h2><span class="num">5.</span> 250 drafts, agentic.james, Figma filter, TRIBE v2</h2>
+<p class="lede">Writing volume, one shot-by-shot template, one filter, one evaluation method. All verified on disk.</p>
+<div class="grid2">
+<div class="card">
+<h3>250 written variations <span class="chip done">DONE</span></h3>
+<p>Exactly 50 per file, counted on disk:</p>
+<ul>
+<li>hooks.md, 50</li>
+<li>scripts.md, 50</li>
+<li>linkedin.md, 50</li>
+<li>x-posts.md, 50</li>
+<li>sounds.md, 50</li>
+</ul>
+<p>Plus <code>effort-map.md</code> (32 items scored) and <code>kallaway-audit.md</code>. Folder: <code>runbyved-reference/variations/</code>. These are drafts, not renders. Do not claim 50 rendered videos.</p>
+</div>
+<div class="card">
+<h3>agentic.james breakdown <span class="chip done">DONE</span></h3>
+<p>Reel: "The secret to editing with Claude", 54.37s, posted 8 Dec 2026. Verified shot by shot: <b>15 shots, 14 hard cuts</b>. Live action 60 percent plus code and template render 40 percent. 57 tiny pop, ding and whoosh hits on caption pops. Filed as skill 78, the reusable template. Files: <code>reverse-engineering/agentic-james-video-reel/</code>.</p>
+</div>
+<div class="card">
+<h3>Figma Lego Bricks, filtered <span class="chip done">DONE</span></h3>
+<p>Skill 75, dated 9 Dec 04:33 IST. Full board audited in skills 26 to 32: 21 formats, 31 layouts, 47 visual hooks, plus spoken and text hooks, sorted into KEEP, PARK, or CUT. Filter rule: a brick fits only if it can carry a first-principles perspective-shift explainer, one belief named and flipped, one idea per video, in 30 to 60 seconds. Wren picks only from KEEP. A video outside KEEP needs Vedant's yes before scripting.</p>
+</div>
+<div class="card">
+<h3>TRIBE v2 evaluation <span class="chip done">DONE</span></h3>
+<p>Skill 71. <b>TRIBE v2 is real.</b> Meta FAIR, released 26 March 2026. A model that predicts how a human brain responds to video, audio, or text, without a scanner. Trained on 1,000+ hours of fMRI from about 720 people. Use: a human-feel score without a human in the loop. Limit: GPU or Colab only, no CPU path on this VM. Research note: <code>runbyved-reference/reverse-engineering/TRIBE-V2-RESEARCH.md</code>.</p>
+</div>
+</div>
+<p><b>Reverse-engineering, overnight loop:</b> 9 reels watched frame by frame with transcripts and scene counts (Jack Gordon parable, Jake Van Clief x2, Angus Sewell, socho.abhi x2, Kelsey, Mila, philosophyminis). Top lesson: the reframe lives in a mechanism, not in the hook. Evidence beats effects. One idea, one sentence, one card. Notes: <code>runbyved-reference/reverse-engineering/</code>.</p>
+<p><b>Installs tested (skill 74):</b> verified working on a 12s test clip: auto-caption (karaoke word-pop captions), autoclip-mcp 1.7.1, auto-editor 31.12.0, noisereduce 3.0.3 plus pyloudnorm. Blocked, recorded not retried: auto-subtitle (multi-GB torch CUDA stack, no GPU), editly (node-canvas build fails), npm ffmpeg-mcp (wrong package). rea-video and Capite were clone-gated, then installed via inspected tarballs.</p>
+</section>
+
+<!-- 6. LINKEDIN FLEET -->
+<section>
+<h2><span class="num">6.</span> LinkedIn fleet</h2>
+<p class="lede">Built Dec 9 afternoon from the Hat Tip LinkedIn OS repo, existing skills 05, 55, 56, the tier list, and stack research. Then the DM videos arrived and the video phase started.</p>
+<div class="flow">
+  <div class="node">Nora Writer<small>interviews Vedant, mines transcripts</small></div>
+  <span class="arrow">&rarr;</span>
+  <div class="node">Silas Strategist<small>funnel 40/40/20, 20-idea bank, calendar</small></div>
+  <span class="arrow">&rarr;</span>
+  <div class="node">Petra Picker<small>method plus tier format, CPIO plan</small></div>
+  <span class="arrow">&rarr;</span>
+  <div class="node">Milo Post Maker<small>drafts from CPIO plus source only</small></div>
+  <span class="arrow">&rarr;</span>
+  <div class="node">Ruth Checker<small>PASS, REVISE, or RETHINK</small></div>
+</div>
+<div class="flow">
+  <div class="node">Vedant approves and publishes</div>
+  <span class="arrow">&rarr;</span>
+  <div class="node">Otto Impressions<small>reads analytics by hand, 10k bar at 7 days</small></div>
+  <span class="arrow">&rarr;</span>
+  <div class="node">Tessa Tester<small>A/B tests one variable at a time</small></div>
+  <span class="arrow">&rarr;</span>
+  <div class="node">Leo Learner<small>feeds results back, monthly review</small></div>
+</div>
+<p>Lead: Tyler. Topics locked to 3: Departure Protection and CS operator problems; markets move by people (mimesis thesis); building in public as a student founder. Ideas outside these 3 are parked. Bar: 10,000+ impressions per post minimum, a target, never a guarantee. Two misses in a row in the same bucket flags a retirement candidate. Three misses in a row overall flags a system problem.</p>
+<table>
+<tr><th>Piece</th><th>What</th><th>Status</th></tr>
+<tr><td>Skill files 79 to 88</td><td>Roster, Nora, Silas, Petra, Milo, Ruth, Otto, Tessa, Leo, hook-schools conflict</td><td><span class="chip done">DONE</span> Built 15:52 IST Dec 9. Video-phase updates being folded in as of 16:28 IST.</td></tr>
+<tr><td>Portable pack</td><td>31 files: SKILL.md, README, LICENSE, PUSH.md, 10 workflows, 8 knowledge files, 8 templates</td><td><span class="chip done">DONE</span> <code>linkedin-system/linkedin-fleet-skill/</code>. GitHub-ready, push blocked on login.</td></tr>
+<tr><td>Fleet map</td><td>Static HTML, 18 cards, 11 flow nodes, 0 script tags, 0 em dashes</td><td><span class="chip done">DONE</span> <code>linkedin-system/linkedin-fleet-map.html</code></td></tr>
+<tr><td>Hat Tip repo</td><td>github.com/ChristianDiBratto25/hattip-linkedin-os, public, MIT, created 29 Oct 2026. Cloned for plain-text reads only, no execution inside the clone.</td><td><span class="chip done">DONE</span> <code>linkedin-system/hattip-linkedin-os/</code></td></tr>
+<tr><td>DM watch</td><td>20 shares in the Ved thread, all watched through. 10 LinkedIn, 10 not LinkedIn.</td><td><span class="chip done">DONE</span> Finished 16:13 IST Dec 9. Read-only, nothing liked, followed, or sent.</td></tr>
+<tr><td>Video phase fold-in</td><td>10 LinkedIn videos downloaded plus transcripts and frames. 10 non-LinkedIn notes written. Frameworks being folded into skills 79 to 88 and the pack.</td><td><span class="chip prog">IN PROGRESS</span> Downloads in <code>linkedin-system/dm-videos/</code>, notes in <code>runbyved-reference/dm-videos-non-linkedin/</code>.</td></tr>
+</table>
+<h3>DM videos, the 10 for LinkedIn</h3>
+<ul>
+<li>dibratto, perfect week of LinkedIn content (Mon to Fri founder plan)</li>
+<li>dibratto, LinkedIn reach fundamentals (3 to 5 posts, 15 comments, 20 connections a day)</li>
+<li>dibratto, Legora founder-led strategy (reverse-engineer the ICP)</li>
+<li>dibratto, Lesson 1 of 10, write for the For You tab, 3 hook types</li>
+<li>dibratto, new algorithm explained for a 5th grader, Inferred Credibility Score</li>
+<li>dibratto, slippery slide, 1.2M impressions</li>
+<li>dibratto, dangerous copywriter, 5 principles</li>
+<li>insightsbyabheet, Hormozi LinkedIn playbook (53% quote posts, Twitter-first testing)</li>
+<li>saakshiityaagii, how to write on LinkedIn 101 (hook, core, 1-3-1 formatting)</li>
+<li>heystevetan, 11 free LinkedIn skills on GitHub, engagement tracker (same 40 people weekly)</li>
+</ul>
+<h3>DM videos, the 10 not for LinkedIn (stored separately, not mixed into the fleet)</h3>
+<p>bart High Effort Era, quinn story arc, billion-context image post, angus Forbes, Paul Graham Startup Yoda, vic.aigrowth Claude Code editing, Claude marketing guide, X viral guide, angus Palantir vibe code, angus PR and Knowledge Panel. One note per video in <code>runbyved-reference/dm-videos-non-linkedin/</code>.</p>
+<div class="warn"><b>Correction:</b> there is NO dibratto tier list video in the DMs. The tier list in the fleet came from his public reel of 21 Nov 2026, found by web search, not from a video Vedant sent. If he meant a different video, say which.</div>
+</section>
+
+<!-- 7. WHAT WORKED -->
+<section>
+<h2><span class="num">7.</span> What worked</h2>
+<ul>
+<li><b>Overnight loop delivered.</b> Reported done 06:17 IST, verified on disk, digest delivered. Standing order worked: find another route, do not wait.</li>
+<li><b>Edit scores climbed every version.</b> Podcast 14 to 18, shortform 12 to 16, with honest ceilings named instead of inflated scores.</li>
+<li><b>QA caught real defects before they shipped.</b> Caption crossing cuts, true peak over the bar, faces cut in half, an empty-room tail. Each fixed and re-measured.</li>
+<li><b>Bio variations worked as a method.</b> 50 scored variations, each fixing the last, winner 9.7 vs baseline 7.2, with the learning written per variation.</li>
+<li><b>Feed build completed.</b> 17 follows, 23 likes, 17 saves, 31+ reels watched, all verified in collections.</li>
+<li><b>TRIBE v2 verified real, not assumed.</b> Meta FAIR, 26 March 2026, with its limits stated (GPU or Colab only).</li>
+<li><b>Installs verified on a real test clip,</b> not just installed. auto-caption, autoclip-mcp, auto-editor, noisereduce, pyloudnorm.</li>
+<li><b>DM watch found all 20 videos</b> and classified them cleanly, 10 and 10, with nothing liked, followed, or sent.</li>
+<li><b>LinkedIn fleet built in one afternoon</b> from the repo plus existing skills, pack and map verified clean.</li>
+<li><b>Failed experiments recorded, not hidden.</b> The 7a/7b merge, the v4 scale-down flaw, the QA score correction from 17 to 16.</li>
+<li><b>Effort Era Map scored 32 items</b> and named the gap honestly: our edits score Premium Stack on formula, but skill 69 is the execution layer, and the substance is borrowed or missing.</li>
+</ul>
+</section>
+
+<!-- 8. WHAT DID NOT WORK -->
+<section>
+<h2><span class="num">8.</span> What did not work, or is still broken</h2>
+<ul>
+<li><b>Early "done" call.</b> The LinkedIn fleet was delivered as done before the DM videos were learned. Vedant caught it. Nothing is done until the videos are learned and folded in. The video phase is still running.</li>
+<li><b>Tier list not in the DMs.</b> No dibratto tier list video was shared. The fleet's tier list came from his public reel of 21 Nov, found by web search.</li>
+<li><b>Cloud browser X is 403-blocked.</b> X only works from Vedant's own Chrome. @vedaudits confirmed there, bio still says Helixar, which is stale (Helixar was the previous company).</li>
+<li><b>gh not logged in.</b> No GitHub push has happened yet, for the LinkedIn pack or anything else. Push needs Vedant's one-time login. A browser window was opened for him to log in.</li>
+<li><b>Certificate-bypass policy undecided.</b> One worker used --no-check-certificate for downloads. A sibling note said not to bypass verification. Logged, not resolved. Do not bypass until Vedant decides.</li>
+<li><b>70/71 numbering collision.</b> Two files numbered 70, two numbered 71. Pending Vedant's call.</li>
+<li><b>Skill 69 vs 73 conflict.</b> Skill 69 check 10 wants static keyword highlighting in captions. Skill 73 retires it from captions and keeps it on title cards, pops, and lower thirds. Pending decision.</li>
+<li><b>Video fleet map still contains em dashes.</b> 35 lines in <code>fleet-map.html</code> use them, against the permanent no em dash rule. The LinkedIn fleet map is clean at zero. The video map needs a sweep.</li>
+<li><b>Duplicate worker overwrote /tmp build scripts mid-run,</b> and a runtime restart wiped /tmp, killing a render mid-pass-2 and deleting all build scripts. Rebuilt from scratch; scripts now live in <code>workspace/video-edits/.pit-scripts/</code>.</li>
+<li><b>First v2 renders failed frame checks.</b> Faces cut in half, a tail played over an empty room, one-word caption flicker, the same flat jazz bed on both videos. Fixed across v3 to v7.</li>
+<li><b>Installs blocked:</b> auto-subtitle killed mid-install (multi-GB torch CUDA stack, no GPU), editly build failed (node-canvas, no prebuilt binary for Node 24), npm ffmpeg-mcp was the wrong package. rea-video and Capite were clone-gated, later installed via inspected tarballs.</li>
+<li><b>dibratto perfect-week download failed.</b> No local file, so it was not scored on the Effort Era Map. Scoring from a page summary would be invented.</li>
+<li><b>Profile pages login-walled for 6 creators,</b> so no listing was possible, direct URLs only. 3 creators still need reel URLs from the logged-in browser (kelseys.brainfood, julias.algos, yourinvestmenthq).</li>
+<li><b>Skool paid material dropped.</b> Truejoat paid half, content.game paid products, locked courses, HyperFrames Pro, Claude Design paid, Sandcastles paid, One Take Pro. Free material only, per Vedant.</li>
+<li><b>Transcription is slow under contention.</b> Tiny model, about 15 minutes for 9 short reels while a sibling worker ran a heavy job. One heavy job at a time is a real constraint.</li>
+<li><b>No rendered @runbyved edit has been pitted against the references yet</b> in the reverse-engineering loop (noted in LOOP-LOG). The pit work in section 4 was against the two test edit lines, not against a @runbyved original.</li>
+</ul>
+</section>
+
+<!-- 9. DATA AND FILES -->
+<section>
+<h2><span class="num">9.</span> Data and files: every deliverable</h2>
+<table>
+<tr><th>Deliverable</th><th>Path</th></tr>
+<tr><td>Video fleet skill files, 89 total, 39 new Dec 8 to 9</td><td><code>workspace/custom-skills/video-editing-agent/skills/</code></td></tr>
+<tr><td>Video fleet map</td><td><code>workspace/custom-skills/video-editing-agent/fleet-map.html</code></td></tr>
+<tr><td>LinkedIn fleet skill files 79 to 88</td><td><code>workspace/custom-skills/video-editing-agent/skills/79-linkedin-fleet-roster.md</code> through <code>88-linkedin-hook-schools-conflict.md</code></td></tr>
+<tr><td>LinkedIn portable pack, 31 files</td><td><code>workspace/linkedin-system/linkedin-fleet-skill/</code></td></tr>
+<tr><td>LinkedIn fleet map</td><td><code>workspace/linkedin-system/linkedin-fleet-map.html</code></td></tr>
+<tr><td>Hat Tip repo clone (plain-text reads only)</td><td><code>workspace/linkedin-system/hattip-linkedin-os/</code></td></tr>
+<tr><td>DM video downloads, LinkedIn, 10 videos plus transcripts and frames</td><td><code>workspace/linkedin-system/dm-videos/</code></td></tr>
+<tr><td>Non-LinkedIn DM notes, 10 notes plus video files</td><td><code>workspace/runbyved-reference/dm-videos-non-linkedin/</code></td></tr>
+<tr><td>Bio variations, 50, winner 9.7</td><td><code>workspace/runbyved-reference/bio-variations.md</code></td></tr>
+<tr><td>Overnight loop log</td><td><code>workspace/runbyved-reference/LOOP-LOG.md</code></td></tr>
+<tr><td>26 reference reels downloaded Dec 8</td><td><code>workspace/runbyved-reference/*.mp4</code></td></tr>
+<tr><td>250 written variations, 50 per file</td><td><code>workspace/runbyved-reference/variations/</code></td></tr>
+<tr><td>Reverse-engineering notes, 9 reels, pit report, TRIBE research</td><td><code>workspace/runbyved-reference/reverse-engineering/</code></td></tr>
+<tr><td>Podcast clip line, v2 to v7 plus QA report and side by side</td><td><code>workspace/video-edits/podcast-clip/</code></td></tr>
+<tr><td>Shortform line, v2 to v7 plus sibling karaoke v3</td><td><code>workspace/video-edits/shortform-edit/</code></td></tr>
+<tr><td>agentic.james breakdown, 15 shots, template skill 78</td><td><code>workspace/reverse-engineering/agentic-james-video-reel/</code></td></tr>
+<tr><td>Build scripts (moved here after /tmp was wiped)</td><td><code>workspace/video-edits/.pit-scripts/</code></td></tr>
+<tr><td>This recap map</td><td><code>workspace/runbyved-reference/since-yesterday-2026-12-08-09.html</code></td></tr>
+</table>
+<p class="foot">Counts verified on disk: 90 files in the skills folder (89 skill files plus SOURCES-STATUS.md), 31 files in the LinkedIn pack, 50 items in each of the 5 variation files, 10 LinkedIn DM videos downloaded, 10 non-LinkedIn notes written, 26 reference reels on disk, 12 version renders plus 3 comparison renders.</p>
+</section>
+
+<!-- 10. OPEN DECISIONS -->
+<section>
+<h2><span class="num">10.</span> Open decisions still waiting on Vedant</h2>
+<ul>
+<li><b>Hook schools:</b> Hat Tip bans reversal framing. Vedant's style uses "everyone thinks X" reframe openings. Fleet currently tests both. Needs his call.</li>
+<li><b>70/71 numbering collision:</b> renumber or leave as is. Refer by filename meanwhile.</li>
+<li><b>Skill 69 vs 73:</b> static keyword highlighting in captions, keep or retire. Needs his call.</li>
+<li><b>Certificate bypass:</b> --no-check-certificate for downloads, allow or never. Needs his call.</li>
+<li><b>GitHub login:</b> one-time <code>gh auth login</code> so the LinkedIn pack can be pushed. Browser window opened for him.</li>
+<li><b>Bio:</b> live bio QA says it opens with an abstract claim and the follow line does not say what a follower gets. Two plainspoken alternatives were given in chat. Plus the file vs delivery-record conflict in section 3, verify live.</li>
+<li><b>X bio:</b> @vedaudits still says Helixar. Flag before any X launch work.</li>
+<li><b>Video fleet map em dashes:</b> sweep the 35 lines, or accept and note the exception.</li>
+<li><b>DM queue, carried over:</b> 21 LinkedIn DMs waiting, Vedant writes them himself. Keerthana Ravi first, then Kristin Maguire Clark, then Arijit Das.</li>
+<li><b>Batch 4 remaining 18:</b> send ownership still ambiguous. Do not touch until he decides.</li>
+<li><b>Kalesh, carried over:</b> merge the 6 Indian GIF pairs or not, redeploy v3, GitHub login for the 2,244-row catalogue, how Vercel is connected.</li>
+<li><b>US path, carried over:</b> branch and CGPA still unanswered (decisive for Viterbi), Idea2Impact diagnostic call due before 15 Dec, optional Viterbi re-check 11 to 12 Dec only with his go-ahead.</li>
+</ul>
+<p class="foot">Rules that still stand: no publishing or posting without his yes on each post. No em dashes ever. No guessed LinkedIn URLs or emails. No scraping LinkedIn. Do not copy dibratto's 100 blank requests per week. Free tools only.</p>
+</section>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,26 @@
+duration=57.7s language=en
+[0.0-3.3] Believe it or not, anybody can predict their own decisions now.
+[3.3-7.4] Never wonder why both Cheerios and the Pentagon pay for Palentir's.
+[7.4-12.1] Because it helps them turn every one of their decisions into a prediction for the next one.
+[12.1-14.7] It turns out you could just vibe code your own version of this.
+[14.7-19.1] You just have to have your AI pull all your decisions from one single type like pricing decisions.
+[19.1-21.5] From all your software data using this prompt right now.
+[21.5-23.5] Which I'll send you a few comment this word right here.
+[23.5-26.0] For long every quote you made with what you knew at the time.
+[26.0-27.8] Like who the client was, where they came from.
+[27.8-29.3] What was the scope of the project?
+[29.3-30.3] Was there a discount?
+[30.3-32.3] Then it would pull the outcome of that decision.
+[32.3-35.1] Like what happened after every quote did they sign and pay you?
+[35.1-36.1] Did they go to you?
+[36.1-37.1] Now it can tell you things like.
+[37.1-40.1] What was the price that won the most often that was actually worth it?
+[40.1-42.8] What discounts have you given that never actually changed the outcome?
+[42.8-48.1] So next time you have to quote somebody just feed all the context to this engine and it will tell you exactly what worked last time.
+[48.1-49.9] And then log the outcome of that decision.
+[49.9-51.6] So the engine starts to self-improve.
+[51.6-52.6] Go get out there big dog.
+[52.6-57.6] Go make Alex Carp proud of you and follow me on my mission to vibe code everything.
+
+FULL TEXT:
+Believe it or not, anybody can predict their own decisions now. Never wonder why both Cheerios and the Pentagon pay for Palentir's. Because it helps them turn every one of their decisions into a prediction for the next one. It turns out you could just vibe code your own version of this. You just have to have your AI pull all your decisions from one single type like pricing decisions. From all your software data using this prompt right now. Which I'll send you a few comment this word right here. For long every quote you made with what you knew at the time. Like who the client was, where they came from. What was the scope of the project? Was there a discount? Then it would pull the outcome of that decision. Like what happened after every quote did they sign and pay you? Did they go to you? Now it can tell you things like. What was the price that won the most often that was actually worth it? What discounts have you given that never actually changed the outcome? So next time you have to quote somebody just feed all the context to this engine and it will tell you exactly what worked last time. And then log the outcome of that decision. So the engine starts to self-improve. Go get out there big dog. Go make Alex Carp proud of you and follow me on my mission to vibe code everything.

@@ -1,0 +1,30 @@
+duration=50.8s language=en
+[0.0-4.6] Somebody released a repo that runs your LinkedIn like a proper growth team and it's completely free.
+[4.6-8.6] So someone's put 11 LinkedIn skills on GitHub for free and they plug straight into
+[8.6-9.6] clot.
+[9.6-10.6] One writes the posts.
+[10.6-12.6] One finds who's post you should be showing up under.
+[12.6-13.6] One writes the comment.
+[13.6-17.5] One catches it when they reply back and one rebuilds your profile so the people who click
+[17.5-18.9] through actually stick around.
+[18.9-21.6] But the one that actually matters is the engagement tracker.
+[21.6-25.2] Give it any post in your industry and it pulls every single person who liked it or
+[25.2-26.2] commented on it.
+[26.2-27.3] Then it splits them up for you.
+[27.3-28.3] These are your peers.
+[28.3-29.6] These are the ones above you.
+[29.6-31.8] These are the ones who could actually buy from you.
+[31.8-35.7] So you stop leaving comments everywhere and start showing up under the same 40 people every
+[35.7-36.7] week.
+[36.7-37.7] That's the whole game.
+[37.7-38.7] And nothing goes out until you say yes.
+[38.7-40.3] It shows you every draft and weights.
+[40.3-41.9] It also strips the AI patterns out.
+[41.9-43.7] It's free and it's built around one thing.
+[43.7-45.4] Nobody's deal ever came from a post.
+[45.4-46.7] It came from conversation.
+[46.7-50.3] Comment network and I'll send you the repo and follow for more ideas that make your life
+[50.3-50.7] easier.
+
+FULL TEXT:
+Somebody released a repo that runs your LinkedIn like a proper growth team and it's completely free. So someone's put 11 LinkedIn skills on GitHub for free and they plug straight into clot. One writes the posts. One finds who's post you should be showing up under. One writes the comment. One catches it when they reply back and one rebuilds your profile so the people who click through actually stick around. But the one that actually matters is the engagement tracker. Give it any post in your industry and it pulls every single person who liked it or commented on it. Then it splits them up for you. These are your peers. These are the ones above you. These are the ones who could actually buy from you. So you stop leaving comments everywhere and start showing up under the same 40 people every week. That's the whole game. And nothing goes out until you say yes. It shows you every draft and weights. It also strips the AI patterns out. It's free and it's built around one thing. Nobody's deal ever came from a post. It came from conversation. Comment network and I'll send you the repo and follow for more ideas that make your life easier.

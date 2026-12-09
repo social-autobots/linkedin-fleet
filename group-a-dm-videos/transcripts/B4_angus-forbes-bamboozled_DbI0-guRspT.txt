@@ -1,0 +1,48 @@
+duration=78.7s language=en
+[0.0-2.1] Forbes just bamboozled all of us.
+[2.1-4.2] You ever seen an Instagram account that looks like this
+[4.2-6.2] says like as seen on Forbes.
+[6.2-8.4] What are how did this guy get into Forbes?
+[8.4-9.4] He paid the money.
+[9.4-11.7] It's how Forbes makes $300 million a year.
+[11.7-13.7] Welcome back to, wait, can we just build this ourselves?
+[13.7-15.7] Spin up a series of social media account.
+[15.7-17.9] Line to bunch of influencers that you think are cool
+[17.9-19.1] on one of these platforms.
+[19.1-20.4] And then DM them being like, yo,
+[20.4-23.1] I got like a blog and shimmy give you a feature.
+[23.1-25.1] Hey, yeah, you could just have an AI agent too.
+[25.1-26.7] All that's like giving this propped or something.
+[26.7-28.0] Eventually somebody will be like,
+[28.0-29.4] sure buddy, that's fine.
+[29.4-31.4] Wait, don't be like Forbes and charges the money
+[31.4-32.2] that's so cringe.
+[32.2-34.4] Instead take one of these writing humanizer
+[34.4-36.8] to get a repository and choose one of the influencers
+[36.8-37.9] high performing posts.
+[37.9-39.3] If you're AI agent this pro,
+[39.3-42.3] it will take that top post and write it as a humanized article
+[42.3-43.6] and style one of these repositories
+[43.6-45.6] that specialize in creating Instagram carousel.
+[45.6-48.4] Next pro, it will create a series of Instagram carousels
+[48.4-49.3] based on the article.
+[49.3-51.5] Hey, just AI is so bad at making content.
+[51.5-52.3] How do I make it good?
+[52.3-53.2] Have you figured that part out?
+[53.2-54.0] Yeah, I'm sorry, bro.
+[54.0-56.3] How you have your article and your carousels.
+[56.3-58.9] Give those puppies a pose and try to get the influencer
+[58.9-60.6] to collab with you on the pose.
+[60.6-62.7] They'll probably reject you, but worth a try.
+[62.7-64.8] I then just keep doing that over and over and over again
+[64.8-66.6] until you're big enough to land brand deals.
+[66.6-68.3] Maybe even hire a creative director
+[68.3-69.6] to create actually good content.
+[69.6-72.1] Gradulations you are now basically the next for,
+[72.1-74.5] pay $5,000 a year to just get future.
+[74.5-76.0] Follow your boy instead.
+[76.0-78.1] I'll show you how to build cool stuff like this.
+[78.1-79.0] For free.
+
+FULL TEXT:
+Forbes just bamboozled all of us. You ever seen an Instagram account that looks like this says like as seen on Forbes. What are how did this guy get into Forbes? He paid the money. It's how Forbes makes $300 million a year. Welcome back to, wait, can we just build this ourselves? Spin up a series of social media account. Line to bunch of influencers that you think are cool on one of these platforms. And then DM them being like, yo, I got like a blog and shimmy give you a feature. Hey, yeah, you could just have an AI agent too. All that's like giving this propped or something. Eventually somebody will be like, sure buddy, that's fine. Wait, don't be like Forbes and charges the money that's so cringe. Instead take one of these writing humanizer to get a repository and choose one of the influencers high performing posts. If you're AI agent this pro, it will take that top post and write it as a humanized article and style one of these repositories that specialize in creating Instagram carousel. Next pro, it will create a series of Instagram carousels based on the article. Hey, just AI is so bad at making content. How do I make it good? Have you figured that part out? Yeah, I'm sorry, bro. How you have your article and your carousels. Give those puppies a pose and try to get the influencer to collab with you on the pose. They'll probably reject you, but worth a try. I then just keep doing that over and over and over again until you're big enough to land brand deals. Maybe even hire a creative director to create actually good content. Gradulations you are now basically the next for, pay $5,000 a year to just get future. Follow your boy instead. I'll show you how to build cool stuff like this. For free.

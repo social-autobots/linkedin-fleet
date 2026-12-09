@@ -1,0 +1,113 @@
+duration=171.3s language=en
+[0.0-3.0] Watch me cook a random tech founders LinkedIn content strategy.
+[3.0-4.5] Max from Legore, okay, this is cool.
+[4.5-5.6] By the way, just you trust me.
+[5.6-6.9] We've done this for 50 plus founders.
+[6.9-8.8] Many of them are backed by YC, A60Z.
+[8.8-10.5] And more, we have multiple billion dollar companies
+[10.5-11.0] we write for.
+[11.0-12.5] This is my entire life pay attention.
+[12.5-13.8] Also, this video might be a little long,
+[13.8-15.0] but I promise you it's more valuable
+[15.0-17.1] than anything any LinkedIn guru has ever taught you
+[17.1-17.8] on this platform.
+[17.8-19.0] We're gonna assume like most founders,
+[19.0-20.5] Max wants to generate pipeline for Legore
+[20.5-21.6] via his personal LinkedIn.
+[21.6-22.8] Our methodology that we've used
+[22.8-24.0] across those 50 plus founders
+[24.0-25.3] is to effectively reverse engineer
+[25.3-28.0] what his ICP wants to see and then serve them that content.
+[28.0-30.5] In other words, what content does Max's buyer need to see
+[30.5-33.3] to discover Max, trust Max, and ultimately buy from Max.
+[33.3-34.8] This brings us to the content funnel.
+[34.8-36.1] We're gonna generate top of funnel buckets
+[36.1-38.1] to help people discover Max, middle of funnel buckets
+[38.1-40.2] to help people trust him, and bottom of funnel buckets
+[40.2-41.0] to help people buy from him.
+[41.0-43.0] Now, as for the ICP, Legore is supposed to both
+[43.0-44.8] in-house council and law firm partners.
+[44.8-46.3] So, before we write a single post,
+[46.3-48.1] we must know exactly what they want to see.
+[48.1-49.4] We're gonna ask the Legore sales team
+[49.4-51.0] for sales call transcripts so we can see
+[51.0-52.6] and hear how they describe their problems
+[52.6-53.4] and the language they use.
+[53.4-54.6] Then, we're gonna set up agents
+[54.6-56.7] to research and monitor things like R slash law,
+[56.7-58.6] R slash big law, R slash legal tech,
+[58.6-59.6] and other legal forums.
+[59.6-60.6] We're looking for four things.
+[60.6-62.0] The content they already consume,
+[62.0-63.6] the questions I come up in their day-to-day,
+[63.6-65.5] where they are now versus where they want to be
+[65.5-66.6] and the pain they want to avoid.
+[66.6-68.8] Every topic Max posts about roughly has to map back
+[68.8-69.7] to one of those things.
+[69.7-70.8] I already ran some of his research,
+[70.8-71.7] here's what I came up with.
+[71.7-73.2] Nearly 60% of in-house council
+[73.2-74.7] feel they've seen no noticeable savings
+[74.7-76.1] from their law firms using AI.
+[76.1-77.6] Big Law is worried about AI wiping
+[77.6-78.8] of the junior work that historically
+[78.8-79.6] has trained associates.
+[79.6-81.5] And GCs are being asked to govern, implement,
+[81.5-83.9] and evaluate AI on a budget that was already stretched.
+[83.9-85.8] So these findings are gonna help determine our buckets
+[85.8-86.7] at the top of the funnel.
+[86.7-88.4] We're gonna talk about topics designed to get reach.
+[88.4-90.4] Like, Max was 23 with no legal background
+[90.4-91.2] when he started the law,
+[91.2-94.0] or how they grew to $100 million of ARR in 21 months,
+[94.0-95.8] or his hiring and company building philosophy,
+[95.8-97.2] or how the law is building with AI.
+[97.2-99.0] In the middle, we're gonna talk about topics designed to get
+[99.0-100.9] trust, which is largely where the research pays off.
+[100.9-102.5] He'll speak on the junior associate problem
+[102.5-104.4] that AI is creating and maybe how to mitigate it.
+[104.4-106.4] He'll speak on whether AI is actually driving savings
+[106.4-108.5] for legal departments, and if it's not, how to maybe do so.
+[108.5-110.0] And he'll share more on how in-house teams
+[110.0-111.4] can do more with less using AI.
+[111.4-113.1] At the bottom, we're gonna cash in on that trust.
+[113.1-115.3] We're gonna talk about the law, our product updates, team updates.
+[115.3-118.7] Sales call FAQs, sales call objections, testimonials,
+[118.7-119.5] and all things product.
+[119.5-121.2] But Max is obviously way too busy
+[121.2-122.2] to write all this content himself,
+[122.2-123.2] so here's how we're gonna fix that.
+[123.2-125.6] We're gonna get him on what's called a bi-weekly content interview.
+[125.6-126.9] We're gonna simply ask him prompts
+[126.9-128.3] that map back to these content buckets,
+[128.3-129.7] so we have enough ammunition to build them
+[129.7-131.6] free really high quality posts per week.
+[131.6-133.2] Now, every draft will go to Max's to review,
+[133.2-134.8] so we're not just blindly posting for him.
+[134.8-137.6] He's gonna give us notes on tone, word choice, structure, et cetera.
+[137.6-138.5] And we're gonna log all of that,
+[138.5-140.2] so he never has to give us the same feedback twice.
+[140.2-141.9] We can ship content easily through a scheduling-related
+[141.9-143.5] like ordinal, but posting isn't enough.
+[143.5-145.2] We have to make sure this gets in the right of people's feet.
+[145.2-146.6] To do so, we're gonna build a master list
+[146.6-148.9] of law firm partners and GCs and Max wants to connect with.
+[148.9-150.4] And then we're gonna send blank and action requests
+[150.4-151.4] to 100 of them every week.
+[151.4-152.6] Once they accept his content,
+[152.6-153.8] we'll start showing up in their feet.
+[153.8-155.6] Every week, we're also gonna pull the law firm partners
+[155.6-157.1] and GCs who viewed Max's content,
+[157.1-159.2] like this content or competent on his content that week.
+[159.2-161.2] So, Logora sales team can go out down to those people.
+[161.2-162.6] Then, every week, we'll report our performance,
+[162.6-163.6] and we'll track which topics,
+[163.6-165.4] folks, media choices, posts, links, et cetera,
+[165.4-166.6] worked well so we can do more.
+[166.6-168.5] It is unreasonable for this not-to-generate pipeline
+[168.5-169.3] within 90 days.
+[169.3-170.4] If you wanna surround this for you,
+[170.4-171.3] hook a call from my bio.
+
+FULL TEXT:
+Watch me cook a random tech founders LinkedIn content strategy. Max from Legore, okay, this is cool. By the way, just you trust me. We've done this for 50 plus founders. Many of them are backed by YC, A60Z. And more, we have multiple billion dollar companies we write for. This is my entire life pay attention. Also, this video might be a little long, but I promise you it's more valuable than anything any LinkedIn guru has ever taught you on this platform. We're gonna assume like most founders, Max wants to generate pipeline for Legore via his personal LinkedIn. Our methodology that we've used across those 50 plus founders is to effectively reverse engineer what his ICP wants to see and then serve them that content. In other words, what content does Max's buyer need to see to discover Max, trust Max, and ultimately buy from Max. This brings us to the content funnel. We're gonna generate top of funnel buckets to help people discover Max, middle of funnel buckets to help people trust him, and bottom of funnel buckets to help people buy from him. Now, as for the ICP, Legore is supposed to both in-house council and law firm partners. So, before we write a single post, we must know exactly what they want to see. We're gonna ask the Legore sales team for sales call transcripts so we can see and hear how they describe their problems and the language they use. Then, we're gonna set up agents to research and monitor things like R slash law, R slash big law, R slash legal tech, and other legal forums. We're looking for four things. The content they already consume, the questions I come up in their day-to-day, where they are now versus where they want to be and the pain they want to avoid. Every topic Max posts about roughly has to map back to one of those things. I already ran some of his research, here's what I came up with. Nearly 60% of in-house council feel they've seen no noticeable savings from their law firms using AI. Big Law is worried about AI wiping of the junior work that historically has trained associates. And GCs are being asked to govern, implement, and evaluate AI on a budget that was already stretched. So these findings are gonna help determine our buckets at the top of the funnel. We're gonna talk about topics designed to get reach. Like, Max was 23 with no legal background when he started the law, or how they grew to $100 million of ARR in 21 months, or his hiring and company building philosophy, or how the law is building with AI. In the middle, we're gonna talk about topics designed to get trust, which is largely where the research pays off. He'll speak on the junior associate problem that AI is creating and maybe how to mitigate it. He'll speak on whether AI is actually driving savings for legal departments, and if it's not, how to maybe do so. And he'll share more on how in-house teams can do more with less using AI. At the bottom, we're gonna cash in on that trust. We're gonna talk about the law, our product updates, team updates. Sales call FAQs, sales call objections, testimonials, and all things product. But Max is obviously way too busy to write all this content himself, so here's how we're gonna fix that. We're gonna get him on what's called a bi-weekly content interview. We're gonna simply ask him prompts that map back to these content buckets, so we have enough ammunition to build them free really high quality posts per week. Now, every draft will go to Max's to review, so we're not just blindly posting for him. He's gonna give us notes on tone, word choice, structure, et cetera. And we're gonna log all of that, so he never has to give us the same feedback twice. We can ship content easily through a scheduling-related like ordinal, but posting isn't enough. We have to make sure this gets in the right of people's feet. To do so, we're gonna build a master list of law firm partners and GCs and Max wants to connect with. And then we're gonna send blank and action requests to 100 of them every week. Once they accept his content, we'll start showing up in their feet. Every week, we're also gonna pull the law firm partners and GCs who viewed Max's content, like this content or competent on his content that week. So, Logora sales team can go out down to those people. Then, every week, we'll report our performance, and we'll track which topics, folks, media choices, posts, links, et cetera, worked well so we can do more. It is unreasonable for this not-to-generate pipeline within 90 days. If you wanna surround this for you, hook a call from my bio.

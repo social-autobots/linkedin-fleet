@@ -1,0 +1,26 @@
+duration=72.5s language=en
+[0.0-3.0] Welcome to LinkedIn's new algorithm explained like you're in fifth grade.
+[3.0-7.1] Last month, LinkedIn's engineers explained how a new part of the feed works.
+[7.1-9.9] LinkedIn now has a robot that reads your profile.
+[9.9-14.5] It reads your headline, your aboutsection, your skills, your experience, etc.
+[14.5-18.1] Then it reads your posts and if you post a video, it reads what's in that video.
+[18.1-22.2] Then it finds strangers whose profiles match the posts you're making and try to serve it to them.
+[22.2-25.4] And if you do it right, those strangers should look a lot like your customers.
+[25.4-27.9] LinkedIn also keeps a report card on you.
+[27.9-32.1] If you download your LinkedIn data, there's a file called inferred credibility score.
+[32.1-36.8] It grades you from 1 to 4 on things like your job, how long you've done it, what you post,
+[36.8-38.7] and if other people say nice things about you.
+[38.7-42.2] LinkedIn has never explained exactly what the inferred credibility score is for.
+[42.2-45.4] But on the chance it does increase your reach, I would want good grades.
+[45.4-46.8] So here's your homework.
+[46.8-50.4] Right a headline that a fifth grader could understand about who you are and what you do.
+[50.4-53.4] Fill out every job on your profile and not just the title.
+[53.4-57.0] Add the skills your buyers would search for using the words they would use.
+[57.0-59.7] But don't stuff 50 of them because LinkedIn says that'll get you flagged.
+[59.7-64.8] Ask five customers to write a recommendation about you so I can see that other people are saying nice things about you.
+[64.8-67.0] Only post about things your profile says that you know.
+[67.0-71.5] Comment on posts in your space every day so LinkedIn can see that you're a real human and follow me for more.
+[71.5-72.5] I'm obsessed with this.
+
+FULL TEXT:
+Welcome to LinkedIn's new algorithm explained like you're in fifth grade. Last month, LinkedIn's engineers explained how a new part of the feed works. LinkedIn now has a robot that reads your profile. It reads your headline, your aboutsection, your skills, your experience, etc. Then it reads your posts and if you post a video, it reads what's in that video. Then it finds strangers whose profiles match the posts you're making and try to serve it to them. And if you do it right, those strangers should look a lot like your customers. LinkedIn also keeps a report card on you. If you download your LinkedIn data, there's a file called inferred credibility score. It grades you from 1 to 4 on things like your job, how long you've done it, what you post, and if other people say nice things about you. LinkedIn has never explained exactly what the inferred credibility score is for. But on the chance it does increase your reach, I would want good grades. So here's your homework. Right a headline that a fifth grader could understand about who you are and what you do. Fill out every job on your profile and not just the title. Add the skills your buyers would search for using the words they would use. But don't stuff 50 of them because LinkedIn says that'll get you flagged. Ask five customers to write a recommendation about you so I can see that other people are saying nice things about you. Only post about things your profile says that you know. Comment on posts in your space every day so LinkedIn can see that you're a real human and follow me for more. I'm obsessed with this.
