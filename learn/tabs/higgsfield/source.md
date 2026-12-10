@@ -1,0 +1,298 @@
+# Source: Higgsfield homepage
+
+URL: https://higgsfield.ai/
+Fetched: 10 Dec 2026, public page, no login. Text extracted from the page HTML.
+Note: homepage text is mostly navigation. The useful Higgsfield substance for the fleet is in skill 152, from the Chandler SLASH doc: the MCP connector at https://mcp.higgsfield.ai/mcp, 3-day free trial for new users, and the referral link https://higgsfield.ai/?fpr=marc66 (Marc referral, clean link, no token).
+Warning from the overnight run: a commenter said Higgsfield unlimited is not unlimited. Treat any unlimited claim as false until proven otherwise.
+Note: em dashes in the original replaced with commas for house style. Nothing else changed.
+
+---
+
+Higgsfield AI, AI-native creative suite
+Higgsfield
+Home
+Image
+Video
+Audio
+MCP
+Agentic
+Studios
+Community
+Contests
+Arena
+Learn
+More
+Enterprise
+Pricing
+Get started
+Open Nano Banana 3.0
+Your browser does not support the video.
+Nano Banana 3.0:
+Nano Banana 3.0
+Open Prompt Battle $500,000 Hackathon
+Your browser does not support the video.
+Prompt Battle $500,000 Hackathon: Write the most challenging video prompt you can.
+The community votes, and the strongest prompts share the prize pool.
+Prompt Battle $500,000 Hackathon
+Write the most challenging video prompt you can.
+The community votes, and the strongest prompts share the prize pool.
+Open RUN:TIME $500,000 Hackathon
+Your browser does not support the video.
+RUN:TIME $500,000 Hackathon: Make a short film in 48 hours
+RUN:TIME $500,000 Hackathon
+Make a short film in 48 hours
+Open Higgsfield Isekai
+Your browser does not support the video.
+Higgsfield Isekai: Wake up as the main character of your own anime
+Higgsfield Isekai
+Wake up as the main character of your own anime
+Seedance 2.5
+The most advanced video model
+4K
+Seed Audio 1.5
+Audio for video, 6 voices and translation
+New
+Higgsfield Genjutsu
+One video, many versions
+Trending
+Higgsfield Editing Room
+Change the angle, light and camera of any video
+Higgsfield MCP for Claude
+Generate images and videos in Claude
+Supercomputer
+Agent powered by Fable 5.2
+Claude
+Fable 5.2
+with Higgsfield MCP
+Connect Higgsfield MCP
+Explore use cases
+Your browser does not support the video.
+Build a dragon-riding game
+Game
+Three.js
+Your browser does not support the video.
+Create the TORQK launch film with Claude
+3D render
+Blender
+Your browser does not support the video.
+Build a transparent glass head from a 360° video
+3D render
+Blender
+Your browser does not support the video.
+Build a fantasy browser MMO
+3D render
+Three.js
+Your browser does not support the video.
+Build a 931-part jet entirely in code
+3D render
+Blender
+Your browser does not support the video.
+Houndkeeper: an animated short made in code
+Video
+WebGL
+Your browser does not support the video.
+Model and render in Blender with Claude
+3D modeling
+Blender
+Your browser does not support the video.
+The Three Little Pigs
+Videos
+Three.js
+See all
+Higgsfield Shorts Studio
+Make new viral shorts or recreate the ones already trending, with your character, voice, and style.
+204.8K
+7K
+Recreate
+193.3K
+10.7K
+Recreate
+453.8K
+39.1K
+Recreate
+97.2K
+6K
+Recreate
+2.2M
+227.8K
+Recreate
+1.1M
+141.3K
+Recreate
+704.9K
+24.1K
+Recreate
+48.4K
+2.6K
+Recreate
+View all presets
+Higgsfield Genjutsu by Community
+Take the motion and recast it with your characters, locations, and products, or swap specific elements while keeping the rest untouched.
+Start generating
+Learn more
+View all presets
+Explore the inside of every project
+See all prompts, assets, and how each project was created
+N
+noubir
+15
+MURDERER (MUSIC VIDEO)
+R
+r4ijen
+44
+SOLACE
+A
+alpius
+37
+The Marker
+C
+corailcreation
+6
+The Ascent
+B
+bp180theater
+5
+혈압극장, 봉투
+D
+deanroberts
+14
+The Monster In My Wardrobe
+F
+filippo_di_primio
+76
+9091
+T
+treeswallowproductions
+33
+Pining for Yesterday
+T
+thomasdeoliveira
+106
+Déjà Vu
+E
+elijahk
+13
+General knowledge
+C
+chillucci
+8
+WCC#3 · Chillucci
+O
+one94our
+11
+OFF THE RECORD
+Explore community
+Seedance 2.5
+The most advanced AI video model
+View all of Seedance 2.5
+AI-native creative suite
+Create
+AI Video
+AI Video Effects
+AI Image to Video
+AI Text to Video
+AI Video Editor
+Shorts Studio
+Faceless Studio
+AI Explainer
+AI Image
+Edit Image
+Inpaint
+AI Image Upscaler
+AI Video Upscaler
+Mixed Media
+AI Face Swap
+AI Influencer
+Apps
+Video Models
+Seedance 2.5
+Seedance 2.0
+Kling 4.0
+HappyWan
+Veo 3.1
+MAGI-2
+Wan 3.0
+Grok Imagine 1.5
+Gemini Omni Flash
+MiniMax H3
+Image Models
+Nano Banana 3
+GPT Image 2.6
+Seedream 5.5
+Flux 3.1 Image
+Kling Image 4.0
+Ideogram 4.6
+Studios
+Cinema Studio
+Short Drama
+Ads Studio
+Marketing Studio
+Lipsync Studio
+Higgsfield Popcorn
+Higgsfield Canvas
+Higgsfield Mangaka
+Higgsfield Genjutsu
+Higgsfield Isekai
+Soul
+Soul 2.0
+Soul ID Character
+Soul Cinema
+Platform
+Supercomputer
+AI Motion Designer
+MCP/CLI
+API
+Collab
+Games
+Reference Extension
+Resources
+Blog
+Help Center
+Academy
+Prompt Guide
+Company
+About
+Trust
+Report a vulnerability
+Enterprise
+Team
+Pricing
+Careers
+Contact
+Community
+Contests
+Creative Partners
+X / Twitter
+Youtube
+LinkedIn
+Tiktok
+Discord
+535 Mission St., 14th Floor, San Francisco, California 94105
+X / Twitter
+Youtube
+LinkedIn
+Tiktok
+Discord
+©
+2026
+Higgsfield, Inc.
+All rights reserved.
+Help center
+Cookie Notice
+Terms
+Privacy
+Affiliate Terms
+Report a vulnerability
+Your browser does not support the video.
+Sign up and get your
+extra discount
+Get unlimited
+top models
+Unlock your extra discount
+Get your discount
+Sign up and get your discount
+Higgsfield Isekai
+Add yourself and your friends to anime, cartoon, and storybook scenes, each in its own style and still recognizable.
+Start generating
+Learn more
+View all presets

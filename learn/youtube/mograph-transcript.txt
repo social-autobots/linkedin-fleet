@@ -1,0 +1,100 @@
+duration=491.5s language=en prob=1.00
+
+[   0.00 -   13.80] I'm a graph edit there unique okay I'm not going to do that anyway so first
+[  13.80 -   18.60] thing we're gonna do is open our new project guys and today do you guys see
+[  18.60 -   28.64] that I'll be teaching you how to do the style with the help of prime tool
+[  28.64 -   34.04] basically he wanted to me he was like yo and like I was shocked he texted me
+[  34.04 -   37.78] back but anyways that's not the point he has come out with a new script
+[  37.78 -   43.48] basically he can put his own little tool and it's called prime tools and as you
+[  43.48 -   46.88] can see right here this is what it is and I'll just like kind of show you how
+[  46.88 -   51.52] to use it throughout the video so yeah I love you first we are going to make
+[  51.52 -   56.80] a new composition keep it 1080 by 1080 first tip I would say is you really need
+[  56.80 -   60.76] to know what colors are aesthetically pleasing I'm gonna put some on the
+[  60.76 -   65.36] screen any of those colors those are really good using once grit what we're
+[  65.36 -   70.00] going to do is actually press this and actually gives us a solid if we want
+[  70.00 -   74.00] to change the color we can obviously change that to whatever you want I
+[  74.00 -   79.68] think white looks really good with monograph edits mono edits white looks
+[  79.68 -   85.24] really like clean so I'm gonna use white second thing is obviously depth now
+[  85.24 -   89.96] what do I mean by depth well I saw this really cool effect on TikTok I'm gonna
+[  89.96 -   94.28] use a suitcase we are going to find a couple png's this can be anything all
+[  94.28 -   98.56] these are not png's with the food after we get our suitcase png's what we're
+[  98.56 -  102.92] gonna do is import it using control eye or command eye just drag them on here
+[ 102.92 -  108.52] and yeah basically what I'm gonna do first is scale this down I'm going to
+[ 108.52 -  112.48] rotate it using R and then what I'm gonna do is try to make this look
+[ 112.48 -  116.96] aesthetically pleasing already from like this right here this already looks
+[ 116.96 -  122.28] cool we're gonna make these 3D boom boom boom and then we're gonna press this
+[ 122.28 -  126.88] right here which is active camera I'm gonna go to left we're going to push
+[ 126.88 -  130.60] this one up we're gonna push this first layer the highest and then we're gonna go
+[ 130.60 -  134.62] to the second one right there in the middle and then we're gonna move this
+[ 134.62 -  138.60] one up just like a little bit as we can see it kind of scaled up and it doesn't
+[ 138.60 -  142.72] look like there's depth but then once we add a no layer which we can add it
+[ 142.72 -  148.68] from right here no click boom no layer right there got to make this 3D and then
+[ 148.68 -  152.96] we're gonna click the first one hold shift click the bottom layer and then
+[ 152.96 -  158.24] connect it to the middle and then once we press P and we scale this one in
+[ 158.24 -  164.08] we're out as we can see it has depth but we want more low key we're just gonna
+[ 164.08 -  169.52] clap this bad boy up here that's depth right there yeah I'm just gonna keep on
+[ 169.52 -  174.16] adding more honestly like and then once I go to the side I can also see the
+[ 174.16 -  178.12] depth a little bit number three guys we got drop shadows if we want to add a
+[ 178.12 -  182.84] drop shadow we don't even have to go to the effects all we have to do is click
+[ 182.84 -  187.52] guess which one it is drop shadow so this right here this is not the cleanest
+[ 187.52 -  190.88] drop shadow for what we're going for so what I'm gonna do is change the
+[ 190.88 -  195.40] softness and we're gonna do just like that and then we can add a little bit of
+[ 195.40 -  199.68] softness but I think once you drop the opacity down just a little bit and then
+[ 199.68 -  205.68] you have distance like the appropriate amount of distance I think it looks good
+[ 205.68 -  209.88] so I think about there is good and then what we can do is just copy and paste
+[ 209.88 -  215.08] this effect so command C command V command V what we can do is change direction of
+[ 215.08 -  219.28] it we can change it to go this way honestly it didn't really need drop shadow
+[ 219.28 -  223.40] but number four we have graphs I'm gonna show you how to do it press P on your
+[ 223.40 -  227.40] no layer and they're gonna press position and then you're gonna go in the
+[ 227.40 -  232.92] beginning go forward boom just highlight these keyframes FN if you have windows or
+[ 232.92 -  236.60] you can just like create a shortcut we're going to actually press this we're
+[ 236.60 -  240.00] gonna press that and then go to speed graph and then we're gonna kind of like
+[ 240.00 -  244.16] change it to whatever we want I think that that looks good this is what it looks
+[ 244.16 -  250.08] like with the motion book number four no number five we have text so we're
+[ 250.08 -  254.36] gonna have text obviously so just right click new text okay I'm just gonna put
+[ 254.36 -  258.80] time to travel you have to have the right font but I have this font right
+[ 258.80 -  262.80] here I'm going to make it black and then what I'm gonna do is scale this up press
+[ 262.80 -  266.96] S and then guys if I want to change the anchor point of my text all I have to do
+[ 266.96 -  272.60] is press this corner or this corner or this corner or if I want to center I just
+[ 272.60 -  276.00] press the center thing I think I'm gonna scale this down just a little bit this
+[ 276.00 -  280.60] is too big duplicate this again control D and then guys like mess around with
+[ 280.60 -  285.84] the rotation it's it just adds to it like that's all I can say for real just do
+[ 285.84 -  289.60] it we're gonna duplicate the time one more time see what I do there and then we're
+[ 289.60 -  293.92] gonna put travel and then we're gonna put it right there I want to hollow out my
+[ 293.92 -  297.76] text right here so to do that what I have to do is double click it after you move
+[ 297.76 -  302.36] the film and then I'm gonna add a stroke gonna be black and then I'm gonna
+[ 302.36 -  307.68] increase the stroke and then as you can see my text is hollow after that what
+[ 307.68 -  310.84] we're gonna do is create a new no layer so we're gonna press this from our
+[ 310.84 -  314.84] prime tools we're gonna put this at the top connect all our text to the no
+[ 314.84 -  320.32] layer oh also make these 3D sorry and then we're gonna move this over pressing
+[ 320.32 -  327.20] P and then we are going to put this like maybe right here after we do that
+[ 327.20 -  334.40] we can connect this layer to our personal add motion blur if you want you
+[ 334.40 -  339.32] know what it like looks like it looks like a commercial kind of anyways going
+[ 339.32 -  344.84] back to our graphs what we can do is add some motion to this tech and then boom
+[ 344.84 -  350.12] and then if you look at like the point where there's like more motion blur we're
+[ 350.12 -  354.88] just gonna match our graph to that it just adds like motion to it I guess yeah
+[ 354.88 -  358.96] I really like that opacity flicker and that's gonna be under there's like too much
+[ 358.96 -  363.00] flicker like right there we're just gonna press you on our keyboard and we can
+[ 363.00 -  367.00] just delete these like last few keyframes hold up yeah we're gonna have it like
+[ 367.00 -  372.20] stop right there we're gonna delete this and we're gonna delete that it's a little
+[ 372.20 -  376.28] bit better I also don't like this part so I'm gonna delete that as well I like that
+[ 376.28 -  381.12] I like that we can obviously like add a text expression go watch my video if
+[ 381.12 -  386.48] you haven't already guys what's a monograph edit without shapes add a new
+[ 386.48 -  390.84] solid layer and we're gonna press this button obviously and then we can change
+[ 390.84 -  394.08] it to whatever color we want I'm gonna do red anyways after that we're going to
+[ 394.08 -  398.60] do a shape so this can be any shape I'm gonna start with a star put this at
+[ 398.60 -  403.68] the bottom of the layers that we want I'm gonna put it like right there go the
+[ 403.68 -  407.88] anchor points off hey did you guys see how handy that was like and then this
+[ 407.88 -  413.32] should be like a part of it and then adding to that movement we're just gonna
+[ 413.32 -  417.24] make a keyframe for rotation we can also add some trim paths I actually went
+[ 417.24 -  420.32] over this in one of my YouTube videos I definitely suggest you check that out
+[ 420.32 -  427.16] I'm just gonna like do something really fast let's play this back yes I'm
+[ 427.16 -  433.44] just playing around and seeing what looks best oh guys this is cute this is cute
+[ 433.44 -  440.80] last thing with this depth adding blur and then if we add it to this or where's
+[ 440.80 -  446.88] blur blur boom yeah and then just like that's you guys that just added so much I
+[ 446.88 -  452.92] can't I can't even lie all right and then what I all have to do left is pre-compose
+[ 452.92 -  457.88] right here thank you guys so much for watching I really appreciate the support
+[ 457.88 -  463.12] thank you guys so much for 9000 subscribers yo we're almost at 10k like we're at
+[ 463.12 -  468.76] 9.5 here right now we go okay anyways have a good one stay safe and I'll see you in
+[ 468.76 -  477.48] the next video bye or should I say I love you okay since Juan let me use his
+[ 477.48 -  482.92] tools really we're gonna end the video with I love you yo I'm so corny okay

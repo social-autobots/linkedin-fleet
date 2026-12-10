@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Video OS Agent, Master Map</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: Georgia, serif; margin: 0; padding: 24px; background: #f7f3ea; color: #111; line-height: 1.5; }
+.wrap { max-width: 1100px; margin: 0 auto; }
+h1 { font-size: 34px; margin: 0 0 4px 0; }
+.sub { font-size: 17px; color: #444; margin: 0 0 20px 0; }
+.kpis { display: flex; gap: 12px; flex-wrap: wrap; margin: 0 0 24px 0; }
+.kpi { background: #fff; border: 1px solid #d8d2c2; border-radius: 10px; padding: 12px 16px; min-width: 150px; }
+.kpi b { display: block; font-size: 26px; }
+.kpi span { font-size: 13px; color: #555; }
+section { background: #fff; border: 1px solid #d8d2c2; border-radius: 12px; padding: 18px 20px; margin: 0 0 18px 0; }
+h2 { font-size: 21px; margin: 0 0 6px 0; }
+h2 .count { font-size: 13px; color: #1e7a4c; font-weight: normal; }
+.desc { color: #444; margin: 0 0 12px 0; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; }
+.chip { font-size: 14px; border-bottom: 1px dotted #ccc; padding: 3px 0; }
+.chip .n { display: inline-block; min-width: 30px; font-weight: bold; color: #1e7a4c; }
+.flow { display: flex; flex-wrap: wrap; gap: 8px; align-items: stretch; }
+.step { flex: 1 1 200px; background: #f7f3ea; border: 1px solid #d8d2c2; border-radius: 10px; padding: 12px; }
+.step b { display: block; font-size: 15px; margin-bottom: 4px; }
+.step p { font-size: 13px; margin: 0; color: #333; }
+.step .s { color: #1e7a4c; font-weight: bold; }
+.roles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.role { background: #f7f3ea; border: 1px solid #d8d2c2; border-radius: 10px; padding: 12px; }
+.role b { display: block; font-size: 16px; }
+.role p { font-size: 13px; margin: 4px 0 0 0; color: #333; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+td, th { border: 1px solid #d8d2c2; padding: 6px 8px; text-align: left; vertical-align: top; }
+th { background: #f7f3ea; }
+ul { margin: 6px 0; padding-left: 20px; }
+li { margin-bottom: 4px; }
+.note { background: #fff8e1; border: 1px solid #e5cf7a; border-radius: 10px; padding: 12px 16px; margin: 0 0 18px 0; }
+.foot { font-size: 13px; color: #555; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Video OS Agent, Master Map</h1>
+<p class="sub">One agent that turns a raw video into a finished video for Instagram, X, TikTok, LinkedIn, or YouTube. Writer to Editor to Checker, with a human approval gate before anything publishes. Built 8 to 10 Dec 2026. Free tools only.</p>
+<div class="kpis">
+<div class="kpi"><b>161</b><span>skill files in skills/</span></div>
+<div class="kpi"><b>158</b><span>distinct skill numbers (07 missing, two 70s, two 71s)</span></div>
+<div class="kpi"><b>71</b><span>new skills from the 10 Dec learn run (89 to 159)</span></div>
+<div class="kpi"><b>16</b><span>repos in the Ishaan tool vault (157)</span></div>
+<div class="kpi"><b>10</b><span>taste rules, evidence-backed</span></div>
+<div class="kpi"><b>3</b><span>roles: Writer, Editor, Checker</span></div>
+</div>
+
+<section>
+<h2>The three roles</h2>
+<div class="roles">
+<div class="role"><b>Writer, Wren</b><p>Finds the idea, picks the angle, writes the hook and the script. Owns the storyboard. Nothing gets built before the storyboard is agreed.</p></div>
+<div class="role"><b>Editor, Alex, Bella, Carol</b><p>Alex cuts short-form. Bella builds long-form. Carol clips long-form into short-form. They run the tools, build the graphics, motion, and sound.</p></div>
+<div class="role"><b>Checker, Vera</b><p>Scores every draft against the taste bar in skill 69. A fail with an honest reason is still a fail. A deliberate fail ships only with Vedant's explicit yes on that exact check.</p></div>
+<div class="role"><b>Tyler, LinkedIn adapter</b><p>Turns the video into LinkedIn posts with the nine-agent LinkedIn fleet (Nora, Silas, Petra, Milo, Ruth, Otto, Tessa, Leo). The video is the post.</p></div>
+<div class="role"><b>Steve, X adapter</b><p>Turns the video into X posts and threads. Same idea, rewritten for X, never a copy paste.</p></div>
+<div class="role"><b>Tessa and Leo, test and learn</b><p>Tessa A/B tests hooks and formats, one variable at a time. Leo feeds the results back into the idea bank, the picker, and the writing rules.</p></div>
+</div>
+</section>
+
+<section>
+<h2>The pipeline, end to end</h2>
+<p class="desc">Eight steps, in order, every time. The storyboard is the contract. The human approves before anything goes live.</p>
+<div class="flow">
+<div class="step"><b>1. Pick a style</b><p>20 video styles <span class="s">153</span>, mograph style <span class="s">150</span>, Lego Bricks <span class="s">26</span>, layouts <span class="s">28</span>, art styles <span class="s">59</span>.</p></div>
+<div class="step"><b>2. Storyboard first</b><p>Storyboard before render <span class="s">101</span>, the Claude workflow <span class="s">151</span>, script skeleton <span class="s">02</span>, storytelling <span class="s">08</span>.</p></div>
+<div class="step"><b>3. Make custom visuals</b><p>Arcads overlays and B-roll <span class="s">154</span>, vault repos <span class="s">157</span>, effects catalogue <span class="s">47</span>, code video <span class="s">35</span>.</p></div>
+<div class="step"><b>4. Build the effects</b><p>Slash commands <span class="s">152</span> and <span class="s">105</span>, kinetic type <span class="s">143</span>, blackout punctuation <span class="s">140</span>.</p></div>
+<div class="step"><b>5. Restyle if needed</b><p>Reel Style Match <span class="s">156</span>, style transfer split <span class="s">107</span>. Study the reference, rebuild in its style, keep your original.</p></div>
+<div class="step"><b>6. Package it</b><p>Hooks <span class="s">01</span>, <span class="s">29</span>, list as hook <span class="s">158</span>, captions <span class="s">73</span>, carousels <span class="s">38</span>.</p></div>
+<div class="step"><b>7. Test it</b><p>One body, many hooks <span class="s">95</span>, Hook Stack <span class="s">155</span>, A versus B <span class="s">99</span>, Tessa tests <span class="s">86</span>.</p></div>
+<div class="step"><b>8. Check it</b><p>Taste bar <span class="s">69</span>, craft <span class="s">64</span>, verification loops <span class="s">96</span>, claim checks <span class="s">149</span>, dashboard <span class="s">63</span>.</p></div>
+</div>
+</section>
+
+<section>
+<h2>The tool shelf</h2>
+<p class="desc">Engines only. The taste and the final call are the agent's job, not the repo's job. Nothing here was installed or paid for by the fleet unless the file says it was tested on this VM.</p>
+<h3>The 16 Ishaan repos (skill 157, from the Google Doc vault)</h3>
+<table>
+<tr><th>Repo</th><th>Job</th></tr>
+<tr><td>huashu-motion (alchaincyf)</td><td>Agent skill that turns Claude Code or Codex into a commercial film director, 30 second product promos.</td></tr>
+<tr><td>HyperFrames (heygen-com)</td><td>HTML to MP4 video engine and desktop studio app.</td></tr>
+<tr><td>OneTake (feitangyuan)</td><td>Continuous-camera product launch film engine for coding agents.</td></tr>
+<tr><td>anything2explainer (Vincentwei1021)</td><td>Claude skill that turns any topic into a narrated black-canvas motion-graphics explainer (Remotion).</td></tr>
+<tr><td>Lemo Opuscar (lemomo-ai)</td><td>Programmable filmmaking style toolbox, 99 cinematic styles in code. Count conflict: a Skool guide says 66. Check the README before quoting a number.</td></tr>
+<tr><td>Remotion (remotion-dev)</td><td>React framework for programmatic video. The engine in skill 151.</td></tr>
+<tr><td>EffectCraft (effectcraft-app)</td><td>Free open-source After Effects alternative in pure Rust, 306 effects, MCP server.</td></tr>
+<tr><td>OpenScreen (getopenscreen)</td><td>Free open-source screen recorder and product demo studio.</td></tr>
+<tr><td>GSAP (greensock)</td><td>JavaScript animation library. The motion engine behind Remotion and HTML renders.</td></tr>
+<tr><td>MCP for Blender (ahujasid)</td><td>Lets Claude, Cursor, or Codex drive Blender 3D directly.</td></tr>
+<tr><td>Three.js (mrdoob)</td><td>WebGL and WebGPU 3D library for scenes, shaders, product showcases.</td></tr>
+<tr><td>ComfyUI (Comfy-Org)</td><td>Node-based GUI and backend for AI image, video, and audio generation. GPU-heavy.</td></tr>
+<tr><td>OpenDesign (nexu-io)</td><td>Local-first collaborative AI design workspace, 151 modular DESIGN.md brand systems.</td></tr>
+<tr><td>Impeccable (pbakaus)</td><td>Design vocabulary and a 62-rule AI slop detector for coding agents.</td></tr>
+<tr><td>Taste Skill (Leonxlnx)</td><td>Art direction and design-taste rules for coding agents.</td></tr>
+<tr><td>Hallmark (Nutlope)</td><td>Anti-AI-slop landing page skill, 50 curated design themes.</td></tr>
+</table>
+<h3>The Claude skills in the system</h3>
+<ul>
+<li><b>Hook Stack (155)</b>, tenfoldmarc/hook-stack-skill: record one body, many hooks, Claude cuts each into its own ad, launch on Meta. Edit-only mode works without Meta. Launching ads costs real money and needs a yes every time.</li>
+<li><b>Reel Style Match (156)</b>, tenfoldmarc/reel-style-match-skill: rebuild a reel in a reference creator's style. Needs a reel project built with HyperFrames, so it is not plug and play for the v7 edits.</li>
+<li><b>video-shotcraft (SKILL.md engine map)</b>, Vincentwei1021/video-shotcraft: cinematic product promos, 124 shot recipes, storyboard, Remotion, beat-synced cuts.</li>
+<li><b>anything2explainer (157)</b>: the explainer-film version of the Remotion workflow in 151.</li>
+<li><b>huashu-motion (157)</b>: the commercial film director skill.</li>
+</ul>
+<h3>Render and edit engines</h3>
+<ul>
+<li><b>Remotion, HyperFrames, Manim, Motion Canvas, GSAP:</b> video in code, no generative video model needed.</li>
+<li><b>ffmpeg, faster-whisper, whisperX, auto-editor, librosa, noisereduce, pyloudnorm:</b> the CPU-safe path on this VM. Cut silence, transcribe, denoise, normalise loudness.</li>
+<li><b>Higgsfield (152):</b> the MCP behind the one-command effects in Claude. Free for 3 days, then paid. The slash commands are the skill, not the subscription.</li>
+<li><b>Arcads (154):</b> the MCP behind unique overlays, B-roll, and sound effects. Approve stills first, approve cost before any video generates.</li>
+<li><b>ElevenLabs (SOUND):</b> 10,000 free credits from the Chandler DM. Voice and sound for the edit.</li>
+<li><b>PrimeTools (150):</b> a third-party After Effects script panel by NaughtyyJuan. Price not stated in the video and not checked. Skill 150 lists manual After Effects equivalents for every move and does not depend on it.</li>
+</ul>
+</section>
+
+<section>
+<h2>The taste system, 10 rules</h2>
+<p class="desc">From the TASTE-SYSTEM.md evidence file, built from 71 analyses. The rules live in skills 64, 69, and 76. This is the short version.</p>
+<ol>
+<li><b>The video is its own proof.</b> If it teaches a style, it uses that style itself, to the end.</li>
+<li><b>Proof before claim.</b> No stat card before the demo. The before and after is judged in one second, before any explanation.</li>
+<li><b>Show the bad input first.</b> Without the rough footage, the good output proves nothing.</li>
+<li><b>One object, one colour, one meaning.</b> A second colour needs a second meaning. Decoration breaks the system.</li>
+<li><b>The viewer judges, the host does not declare.</b> Same input, both versions, no host verdict. A declared verdict ends the conversation.</li>
+<li><b>Silence is a tool, not dead air.</b> Four seconds of no speech while the work shows is evidence, not a gap.</li>
+<li><b>The last frame is the frame the viewer remembers.</b> End on the strongest line. No end card, no follow ask after it.</li>
+<li><b>Numbers on screen, not just spoken.</b> A number with no source, no date, and no label is a prop, not proof.</li>
+<li><b>The prompt is shown, readable, and pausable.</b> A prompt hidden in speech only cannot be used, and the video will not be saved.</li>
+<li><b>The human gate stays visible.</b> Approve first, then post. A demo that shows autonomous posting teaches the wrong workflow.</li>
+</ol>
+</section>
+
+<section>
+<h2>Where each part came from</h2>
+<table>
+<tr><th>Batch</th><th>Skills</th><th>What it is</th></tr>
+<tr><td>8 Dec 2026, big content batch</td><td>01 to 51</td><td>Video editing core and creator systems: hooks, scripts, formats, Lego Bricks, Skool guides, X and LinkedIn systems. Sources in SOURCES-STATUS.md.</td></tr>
+<tr><td>8 Dec 2026, X plus LinkedIn plus pipeline</td><td>52 to 66</td><td>X system and writing, LinkedIn system and playbook, video pipeline, sound, art styles, MCPs, repos, roster, dashboard, taste and craft, reverse-engineering tools, engine v2.</td></tr>
+<tr><td>9 Dec 2026, v2 rebuild and LinkedIn fleet</td><td>67 to 88</td><td>Topic hunt, creator models, taste standards, test results, captions, installs, Effort Era map, agentic.james template, and the nine-agent LinkedIn fleet (Tyler, Nora, Silas, Petra, Milo, Ruth, Otto, Tessa, Leo).</td></tr>
+<tr><td>10 Dec 2026, overnight learn run</td><td>89 to 149</td><td>70 unique videos analysed, frames plus audio: 40 from @tenfoldmarc, 22 from @chandlerintelligence, 10 DM videos, 2 singles. Hooks, verification loops, style transfer, trial reels, testing.</td></tr>
+<tr><td>10 Dec 2026, mograph tutorial</td><td>150</td><td>One YouTube tutorial by jayd3nfx, sent by Deen Mukhi (@dmat.yt). Seven moves in After Effects, 8 minutes 11 seconds.</td></tr>
+<tr><td>10 Dec 2026, Requests tabs batch</td><td>151 to 159</td><td>11 tabs Vedant opened from Instagram Requests and Hidden Requests. Storyboard-first workflow, Higgsfield slash commands, 20 styles, Arcads visuals, Hook Stack, Reel Style Match, the Ishaan tool vault, the list-as-hook breakdown, Creator Studio reference.</td></tr>
+</table>
+</section>
+
+<section><h2>Writer, Wren: hooks, scripts, ideas <span class="count">44 skills</span></h2><p class="desc">Wren writes the idea, the hook, and the script. Everything starts here.</p><div class="grid">
+<div class="chip"><span class="n">01</span> Hooks, Triple Hook</div>
+<div class="chip"><span class="n">02</span> Script format, Kallaway short-form structure</div>
+<div class="chip"><span class="n">03</span> Idea + showcasing, Illusion of Novelty</div>
+<div class="chip"><span class="n">08</span> Short-form storytelling, Kallaway writing guide (scr...</div>
+<div class="chip"><span class="n">09</span> Content Dept, Kane Kallaway's short-form system</div>
+<div class="chip"><span class="n">27</span> Formats, 20 educational + storytelling formats, effo...</div>
+<div class="chip"><span class="n">29</span> Hooks, visual, spoken, text (first 2–6 seconds)</div>
+<div class="chip"><span class="n">30</span> Signature series, spec cards from page 9</div>
+<div class="chip"><span class="n">31</span> Content system template, outlier research + winning...</div>
+<div class="chip"><span class="n">36</span> Hook, Retain, Reward, turn Claude into your script e...</div>
+<div class="chip"><span class="n">43</span> Remy's content principles, scripts that don't sound...</div>
+<div class="chip"><span class="n">44</span> Brand Brain, one project that makes everything sound...</div>
+<div class="chip"><span class="n">89</span> Looped metaphor: one object, five returns</div>
+<div class="chip"><span class="n">90</span> Colour as meaning: one colour, one meaning, never de...</div>
+<div class="chip"><span class="n">91</span> Feeling first, proof second: authority arrives late</div>
+<div class="chip"><span class="n">92</span> Two-beat hook: a puzzle, then a reframe that contrad...</div>
+<div class="chip"><span class="n">95</span> One Body Plus Many Hooks</div>
+<div class="chip"><span class="n">98</span> Prompt Typed Live Plus Approval Gate</div>
+<div class="chip"><span class="n">101</span> Storyboard Before Render</div>
+<div class="chip"><span class="n">106</span> Books Into Tools</div>
+<div class="chip"><span class="n">108</span> One Second Per Item, Name Plus Demo Only</div>
+<div class="chip"><span class="n">109</span> Contradiction Hook</div>
+<div class="chip"><span class="n">111</span> Diagnostic, Not a List, Plus Level Ladder</div>
+<div class="chip"><span class="n">113</span> Work Backwards From the Judges</div>
+<div class="chip"><span class="n">115</span> Context Is the Input</div>
+<div class="chip"><span class="n">116</span> Trend Hijack</div>
+<div class="chip"><span class="n">118</span> The Number Is the Hook</div>
+<div class="chip"><span class="n">119</span> Name the Criticism First</div>
+<div class="chip"><span class="n">120</span> False Binary as a Hook</div>
+<div class="chip"><span class="n">121</span> Doomer Callout</div>
+<div class="chip"><span class="n">122</span> Emotion-First Hook Plus Named Characters</div>
+<div class="chip"><span class="n">123</span> Definition by Negative</div>
+<div class="chip"><span class="n">127</span> Duration as a Cost Hook</div>
+<div class="chip"><span class="n">128</span> One Question as the Spine</div>
+<div class="chip"><span class="n">129</span> Multiple Choice as a Format</div>
+<div class="chip"><span class="n">130</span> Ask the Model a Lazy Question, Show the Answer</div>
+<div class="chip"><span class="n">131</span> Headline Tests: Time Promise and Single Word</div>
+<div class="chip"><span class="n">132</span> Identity List, Bravest Trait First</div>
+<div class="chip"><span class="n">133</span> Screenshot Instruction as a Hook</div>
+<div class="chip"><span class="n">135</span> Confession Before Criticism</div>
+<div class="chip"><span class="n">136</span> Viewer's Thought as the Hook</div>
+<div class="chip"><span class="n">139</span> Brand Cards and the One Red Circle</div>
+<div class="chip"><span class="n">155</span> Hook Stack: one body, many hooks, edit and launch on...</div>
+<div class="chip"><span class="n">158</span> Eleven effects in twenty seconds: the list-as-hook b...</div>
+</div></section>
+<section><h2>Editor, Alex, Bella, Carol: build the video <span class="count">42 skills</span></h2><p class="desc">Alex cuts short-form, Bella builds long-form, Carol clips long into short. The storyboard is the contract.</p><div class="grid">
+<div class="chip"><span class="n">04</span> Breakdown + posting, the 100-reel creator breakdown</div>
+<div class="chip"><span class="n">11</span> Creative Mode library, Nate Gaffney's Signature Seri...</div>
+<div class="chip"><span class="n">26</span> Lego Bricks system, Effort Era, formula, Effort Map</div>
+<div class="chip"><span class="n">28</span> Visual layouts, 31 layouts in 6 families, raw → prem...</div>
+<div class="chip"><span class="n">34</span> Motion principles, stop vibe-coded motion</div>
+<div class="chip"><span class="n">37</span> Remotion + Claude video editor, edit video in plain...</div>
+<div class="chip"><span class="n">41</span> Idea to edit in 5 steps, Rory's whole process</div>
+<div class="chip"><span class="n">47</span> 40 effects Claude can animate, 20 video effects + 20...</div>
+<div class="chip"><span class="n">59</span> Art styles + animation, stylised looks and motion gr...</div>
+<div class="chip"><span class="n">93</span> Self-Demonstration as Proof</div>
+<div class="chip"><span class="n">94</span> Persistent Checklist as a Progress Bar</div>
+<div class="chip"><span class="n">97</span> Analyse Then Generate</div>
+<div class="chip"><span class="n">100</span> Show the Bad Input First</div>
+<div class="chip"><span class="n">102</span> Silence as a Pacing Tool</div>
+<div class="chip"><span class="n">103</span> Trust the Screen Over the Transcript</div>
+<div class="chip"><span class="n">104</span> Check the Numbers Match</div>
+<div class="chip"><span class="n">105</span> Slash Commands as the Unit</div>
+<div class="chip"><span class="n">107</span> Style Transfer Split</div>
+<div class="chip"><span class="n">110</span> Open Inside a Scene, End on the Routine</div>
+<div class="chip"><span class="n">112</span> Two-Option Stack With a Decision Rule, Cheap Path In...</div>
+<div class="chip"><span class="n">114</span> One-Shot Test Plus Self-Improvement Loop</div>
+<div class="chip"><span class="n">117</span> Experiment Structure</div>
+<div class="chip"><span class="n">124</span> Silent Demo Format</div>
+<div class="chip"><span class="n">125</span> Weekly News List Plus One Saveable Item</div>
+<div class="chip"><span class="n">126</span> Challenge the Tool</div>
+<div class="chip"><span class="n">134</span> One Continuous Shot</div>
+<div class="chip"><span class="n">137</span> Phone Inset as a Demo Stage</div>
+<div class="chip"><span class="n">138</span> Show the Comments, Do Not Just Ask for Them</div>
+<div class="chip"><span class="n">140</span> Physical Effects and Blackout as Punctuation</div>
+<div class="chip"><span class="n">141</span> Picker as a Product Shot and Named Styles</div>
+<div class="chip"><span class="n">142</span> Direction Diagram and Room as the Demo</div>
+<div class="chip"><span class="n">143</span> Kinetic Type Scale and Strikethrough as a Visual Ver...</div>
+<div class="chip"><span class="n">144</span> Sound-Off Design and No Wasted Frames</div>
+<div class="chip"><span class="n">145</span> Price Anchor With Two Invoices and Ticket Graphic</div>
+<div class="chip"><span class="n">146</span> Long-Form Chapter Structures, Bella</div>
+<div class="chip"><span class="n">147</span> Clip the Complete Beat, Carol</div>
+<div class="chip"><span class="n">150</span> Mograph edit style: seven moves in After Effects</div>
+<div class="chip"><span class="n">151</span> Edit with Claude: the storyboard-first workflow</div>
+<div class="chip"><span class="n">152</span> One-command video effects in Claude (Higgsfield slas...</div>
+<div class="chip"><span class="n">153</span> Twenty video styles in Claude (Higgsfield Shorts Stu...</div>
+<div class="chip"><span class="n">154</span> Unique overlays, B-roll, and sound with Arcads and C...</div>
+<div class="chip"><span class="n">156</span> Reel Style Match: rebuild a reel in a reference crea...</div>
+</div></section>
+<section><h2>Platform adapters, Tyler on LinkedIn, Steve on X <span class="count">23 skills</span></h2><p class="desc">Tyler adapts the video into LinkedIn posts. Steve adapts it into X posts. The video is the post.</p><div class="grid">
+<div class="chip"><span class="n">05</span> LinkedIn writing, 7 principles</div>
+<div class="chip"><span class="n">16</span> X writing, Prashant Sharma 1: the "Unicorn Hires" po...</div>
+<div class="chip"><span class="n">19</span> How to use X to Raise Money, launch first, raise sec...</div>
+<div class="chip"><span class="n">20</span> X writing, Prashant Sharma 2: the Instinct viral bre...</div>
+<div class="chip"><span class="n">21</span> Everything I know about Launching on X, the full lau...</div>
+<div class="chip"><span class="n">24</span> X launch framework, agency launch playbook</div>
+<div class="chip"><span class="n">32</span> Keyword-comment CTA, the dominant pattern from the f...</div>
+<div class="chip"><span class="n">38</span> Carousels that don't look AI, Claude Design</div>
+<div class="chip"><span class="n">52</span> X system, how X works now, and the daily routine</div>
+<div class="chip"><span class="n">53</span> X writing playbook, hooks, threads, long-form</div>
+<div class="chip"><span class="n">55</span> LinkedIn system, how LinkedIn works now, and the wee...</div>
+<div class="chip"><span class="n">56</span> LinkedIn post playbook, hooks, skeletons, carousels,...</div>
+<div class="chip"><span class="n">79</span> LinkedIn fleet roster, Tyler leads, nine named agent...</div>
+<div class="chip"><span class="n">80</span> LinkedIn writer Nora, interview Vedant, harvest real...</div>
+<div class="chip"><span class="n">81</span> LinkedIn strategist Silas, funnel, buckets, idea ban...</div>
+<div class="chip"><span class="n">82</span> LinkedIn framework picker Petra, pick the method, wr...</div>
+<div class="chip"><span class="n">83</span> LinkedIn post maker Milo, draft from the CPIO plan p...</div>
+<div class="chip"><span class="n">84</span> LinkedIn checker Ruth, PASS / REVISE / RETHINK every...</div>
+<div class="chip"><span class="n">85</span> LinkedIn impressions checker Otto, measure every pos...</div>
+<div class="chip"><span class="n">86</span> LinkedIn tester Tessa, A/B test hooks, formats, and...</div>
+<div class="chip"><span class="n">87</span> LinkedIn learner Leo, feed results back, update the...</div>
+<div class="chip"><span class="n">88</span> LinkedIn hook-schools conflict, reversal framing ver...</div>
+<div class="chip"><span class="n">148</span> The Video Is the Post, Tyler and Steve</div>
+</div></section>
+<section><h2>Checker, Vera: taste, QA, and the bar <span class="count">9 skills</span></h2><p class="desc">Vera scores every draft against the taste bar. A fail with an honest reason is still a fail.</p><div class="grid">
+<div class="chip"><span class="n">63</span> Checking dashboard, how Vera watches Instagram, X, L...</div>
+<div class="chip"><span class="n">64</span> Taste and craft, what makes a short-form edit actual...</div>
+<div class="chip"><span class="n">69</span> Taste Standards: the pass/fail bar every @runbyved e...</div>
+<div class="chip"><span class="n">70</span> Agent Test Results, first run, 9 Dec 2026 (04:30 to...</div>
+<div class="chip"><span class="n">73</span> Caption Training: the caption system for @runbyved</div>
+<div class="chip"><span class="n">76</span> Effort Era Map, Kane / Sandcastles skill, adapted fr...</div>
+<div class="chip"><span class="n">96</span> Verification Loops</div>
+<div class="chip"><span class="n">99</span> A Versus B Test, Viewer as Judge</div>
+<div class="chip"><span class="n">149</span> Claim and Credit Checks, Vera</div>
+</div></section>
+<section><h2>Engine and tools: repos, MCPs, pipelines <span class="count">23 skills</span></h2><p class="desc">The engines the agent uses. A repo is an engine only. The taste and the final call are the agent's job.</p><div class="grid">
+<div class="chip"><span class="n">15</span> Free Social API, free data for trend and creator res...</div>
+<div class="chip"><span class="n">33</span> Gemini + Claude video, fill Claude's three gaps</div>
+<div class="chip"><span class="n">35</span> 5 skills that create videos, describe it, Claude bui...</div>
+<div class="chip"><span class="n">45</span> Video ads with Claude, Meta Ad Library + Creatify</div>
+<div class="chip"><span class="n">46</span> Free skills that edit videos, Ghost, FFmpeg, Higgsfi...</div>
+<div class="chip"><span class="n">48</span> Turn Claude into your video editor, 10-repo map</div>
+<div class="chip"><span class="n">50</span> Claude watches videos (and listens to podcasts), Wat...</div>
+<div class="chip"><span class="n">57</span> Video pipeline system, ingest to export, with the fr...</div>
+<div class="chip"><span class="n">58</span> Sound design, clean voice, music, SFX, loudness</div>
+<div class="chip"><span class="n">60</span> Editor MCPs, Premiere Pro, DaVinci Resolve, Blender,...</div>
+<div class="chip"><span class="n">61</span> More repos, verified catalogue (plain-English, one l...</div>
+<div class="chip"><span class="n">65</span> Reverse-engineering tools, verified catalogue + comb...</div>
+<div class="chip"><span class="n">66</span> Engine v2, the rebuilt pipeline (reverse-engineer fi...</div>
+<div class="chip"><span class="n">67</span> Topic hunt, GitHub video-editing repos, 9 Dec 2026</div>
+<div class="chip"><span class="n">70</span> Viral Audio, Sound Engineering, Caption Training</div>
+<div class="chip"><span class="n">71</span> Editor MCPs tested on this VM: 9 Dec 2026</div>
+<div class="chip"><span class="n">71</span> TRIBE v2 Evaluation: a human-feel score without a hu...</div>
+<div class="chip"><span class="n">72</span> Viral audio and sound engineering for @runbyved</div>
+<div class="chip"><span class="n">74</span> Skill 74: installs tested (rea-video + Capite retry)</div>
+<div class="chip"><span class="n">77</span> Kallaway guide receipt, user-sent PDF, verified agai...</div>
+<div class="chip"><span class="n">78</span> Editor canvas template (agentic.james Claude reel)</div>
+<div class="chip"><span class="n">157</span> The tool vault: 16 open-source repos for motion, 3D,...</div>
+<div class="chip"><span class="n">159</span> Creator Studio, reference only: the 46-effect catalo...</div>
+</div></section>
+<section><h2>System and learning: creator models, tracking, content systems <span class="count">19 skills</span></h2><p class="desc">How the agent learns, tracks creators, and keeps the system improving.</p><div class="grid">
+<div class="chip"><span class="n">06</span> Creator operating principles, Mochary Method (founde...</div>
+<div class="chip"><span class="n">10</span> Substack, True Jack of All Trades (and Substack as a...</div>
+<div class="chip"><span class="n">12</span> Instagram team skills, 13 free skills, one agent tea...</div>
+<div class="chip"><span class="n">13</span> Eden breakdown, how the company works, so we can bui...</div>
+<div class="chip"><span class="n">14</span> AI UGC factory, teardown to finished ad</div>
+<div class="chip"><span class="n">17</span> How to go viral, Victor Guo's supply-and-demand fram...</div>
+<div class="chip"><span class="n">18</span> Competitor customer list, from their public embed sn...</div>
+<div class="chip"><span class="n">22</span> Gojiberry founder frameworks, distribution, not the...</div>
+<div class="chip"><span class="n">23</span> Stadium Pitch, always keep selling</div>
+<div class="chip"><span class="n">25</span> Thesis + style, service + AI, Jake Van Clief</div>
+<div class="chip"><span class="n">39</span> Sandcastles content strategy, reverse-engineer any c...</div>
+<div class="chip"><span class="n">40</span> Creator tracking system, four pillars, five tabs, se...</div>
+<div class="chip"><span class="n">42</span> Find viral outliers, rebuild, the /viral skill</div>
+<div class="chip"><span class="n">49</span> Saved reels to Claude skills, manual: sort, merge, s...</div>
+<div class="chip"><span class="n">51</span> Saved reels to skills, automatic: scrape, watch, bui...</div>
+<div class="chip"><span class="n">54</span> GTM + marketing agents, what they do, inside Vedant'...</div>
+<div class="chip"><span class="n">62</span> Agent roster, who does what, and the handoffs</div>
+<div class="chip"><span class="n">68</span> Creator Models, the people @runbyved learns from</div>
+<div class="chip"><span class="n">75</span> Figma Filtered, only what @runbyved will actually ma...</div>
+</div></section>
+
+<section>
+<h2>What is not in this agent</h2>
+<ul>
+<li><b>No publishing without approval.</b> Nothing posts, schedules, or sends without Vedant approving the exact file, caption, and platform first.</li>
+<li><b>No paid tools bought.</b> Creator Studio is 67 dollars and was not bought. Higgsfield is free for 3 days, then paid. PrimeTools price was not checked. Shottr is 12 dollars for commercial use and was not bought.</li>
+<li><b>No installs run by the fleet.</b> No repo in the tool shelf was installed by the fleet unless its file says it was tested on this VM. Install commands in the files are the sources' words, not tested installs.</li>
+<li><b>No scraped data.</b> All learning is from public videos, public docs, and DMs Vedant sent or opened himself. No LinkedIn scraping, no bulk viewing.</li>
+<li><b>Not collected:</b> the cartoon-ad skill behind the Tenfold opt-in form (needs a name and email, not submitted), the Chandler HIGGS guide and the dmat effects how-to guide (the DMs never arrived, do not re-comment), style 20 of the 20 styles (not in the fetched text, not guessed).</li>
+<li><b>Open decisions:</b> skill 69 versus 73 on static keyword highlighting in captions (pending Vedant), the 70 and 71 numbering collisions (two files each), 07 stays missing (built as skills 26 to 32 instead), Lemo Opuscar style count 99 versus 66 (check the README before quoting).</li>
+<li><b>Left out of the repo:</b> the full 2.2 GB video-edits folder (only the two v7 renders and the QA comparison render are in), the 309 tool docs under video-edits/tools (upstream repo docs, not QA reports), the agentic.james rea-video checkout (534 MB, a Python venv, not breakdown media), the DM video MP4s (text analyses only), and the 50 bio variations (documented, not copied).</li>
+</ul>
+</section>
+
+<section>
+<h2>Where everything lives</h2>
+<ul>
+<li><b>This agent, local:</b> ~/workspace/custom-skills/video-editing-agent/ (SKILL.md, README.md, INDEX.md, fleet-map.html, video-os-map.html, skill.yaml, skills/)</li>
+<li><b>Learn material, local:</b> ~/workspace/video-editing-learn/ (LEARN-LOG.md, SYNTHESIS.md, TASTE-SYSTEM.md, resources/README.md, tabs-material-index.md, tabs/, youtube/, dm-videos/, tenfoldmarc/, chandlerintelligence/, singles/)</li>
+<li><b>GitHub:</b> https://github.com/social-autobots/linkedin-fleet, video-editing branch. skills/ holds the 161 files, learn/ holds the learn material, docs/skill-index.md is the full index.</li>
+<li><b>Video edits:</b> ~/workspace/video-edits/ (podcast v7 18/20, shortform v7 16/20, QA reports, 250 drafts in ~/workspace/runbyved-reference/variations/)</li>
+</ul>
+<p class="foot">Built 10 Dec 2026. Free only. No em dashes ever. Vedant is the architect. The agent runs the tools. Vedant approves the cut, the caption, and the publish.</p>
+</section>
+</div>
+</body>
+</html>

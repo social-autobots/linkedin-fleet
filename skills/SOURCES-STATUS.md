@@ -140,3 +140,19 @@ Why: Vedant rejected the v1 test edits (Dec 9) as plain clips with no graphics, 
 - 66, `66-engine-v2.md`: rebuilt pipeline. Reverse-engineer first (rea-video → video-remake-kit breakdown → reverse-video style.json, with video-reverse-engineering excluded as blocked) → script (01/02/08/36) → edit with graphics/motion/sound (Stage 3, the stage v1 skipped) → QA against skill 64 → export + approval. Per-step tool table with free/CPU status per step. Supersedes skill 57 as the working pipeline; skill 57 stays as the v1 record.
 - SKILL.md updated: entries 64–66 added (one line each), reverse-engineering tools added to the engine map (one plain-English line each), pipeline section now points to engine v2, Vera's QA checklist reference moved from skill 57 to skill 64, Vera's fleet line now owns taste QA + reverse-engineering. Free-only rule line unchanged.
 - Still unverified / open: reverse-video on this VM (one-clip RAM test not run, no installs in this pass); video-reverse-engineering without Gemini (no rework attempted); rea-video plugin install (needs Vedant's yes); autoclip on this VM (listed in skill 61, not yet tested here).
+
+## Requests tabs batch, 10 Dec 2026 (skills 151 to 159)
+
+Vedant opened 11 tabs from the Instagram Requests and Hidden Requests folders. No browser tab report came back, so everything was collected by direct fetch. Nothing bought, no form submitted, no comment, like, follow, accept, or reply. Map: ~/workspace/video-editing-learn/tabs-material-index.md. Archived material: ~/workspace/video-editing-learn/tabs/.
+
+- 151, Chandler EDIT workflow: BUILT as `151-claude-edit-workflow-storyboard-first.md`. Notion doc fetched as page text (first part only, ends mid section 4, Tool labels), rest from the full reel analysis in dm-videos. Storyboard first, text behind head, captions, tool labels, moody grade recipe (saturation down 15 percent), 3x3 grid prompt exact.
+- 152, Higgsfield slash commands: BUILT as `152-higgsfield-slash-commands.md`. SLASH Notion doc fetched in full, setup prompt verbatim. 7 commands. Per-effect sections below "Tier list" were not returned by the fetch. Higgsfield is paid with a 3-day trial; unlimited claim treated as false.
+- 153, 20 video styles: BUILT as `153-twenty-video-styles-claude.md`. STYLES Notion doc fetched. 19 of 20 styles retrieved, style 20 missing, do not guess.
+- 154, Arcads unique visuals: BUILT as `154-arcads-unique-visuals.md`. Arcads guide fetched as page text. 1,000 free credit trial; Claude connector needs a paid Claude plan.
+- 155, Hook Stack: BUILT as `155-hook-stack.md`. Repo cloned read-only, method only, code not run. Free repo. Launching ads costs real money and needs a yes every time.
+- 156, Reel Style Match: BUILT as `156-reel-style-match.md`. Repo cloned read-only, method only, code not run. Free repo. Reference downloads may cost a few cents via Apify, ask first.
+- 157, Ishaan tool vault: BUILT as `157-ishaan-tool-vault.md`. Google Doc fetched via public export, 16 repos. This was the VIDEO DM resource that never arrived overnight. The 4th repo heard as "1 take" is OneTake. None of the 16 repos was opened or installed.
+- 158, dmat 11 effects: BUILT as `158-eleven-effects-list-as-hook.md`. From the singles analysis plus a public profile fetch confirming Deen Mukhi is @dmat.yt. The EFFECTS how-to guide is still not collected.
+- 159, Creator Studio reference: BUILT as `159-creator-studio-reference.md`. Sales page fetched as text. Paid, $67 one payment, NOT bought. 46 effects counted from the page. Walkthroughs and demo videos not watched.
+- 150, mograph edit style: built just before this batch by a separate analysis agent, `150-mograph-edit-style.md`, from the YouTube tutorial in the same tabs.
+- Not collected: cartoon-ad skill behind the Tenfold optin form (first name plus email, not submitted), HIGGS DM guide, dmat EFFECTS guide.

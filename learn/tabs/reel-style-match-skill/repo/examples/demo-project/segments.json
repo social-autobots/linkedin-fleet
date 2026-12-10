@@ -1,0 +1,18 @@
+[
+ {
+  "id": "a",
+  "clip": "c1",
+  "src_in": 0.0,
+  "src_out": 6.0,
+  "frame": 0,
+  "line": "Stop writing one hook. Write three. Same video, three different openings."
+ },
+ {
+  "id": "b",
+  "clip": "c1",
+  "src_in": 7.0,
+  "src_out": 14.0,
+  "frame": 180,
+  "line": "Post all three, keep the one that wins. Comment HOOKS and I'll send the checklist."
+ }
+]

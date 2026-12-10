@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>What we actually learnt, overnight run 10 Dec 2026</title>
+<style>
+body{font-family:Georgia,serif;background:#f7f3ea;color:#111;margin:0;padding:24px}
+h1{font-size:26px;margin:0 0 4px}.sub{color:#555;margin:0 0 20px}
+h2{font-size:16px;margin:26px 0 8px;border-bottom:2px solid #1e7a4c;padding-bottom:4px}
+h3{font-size:15px;margin:18px 0 6px}
+table{border-collapse:collapse;width:100%;background:#fff}
+td,th{border:1px solid #ccc;padding:8px 10px;text-align:left;font-size:14px;vertical-align:top}
+th{background:#1e7a4c;color:#fff}
+ul{margin:6px 0}li{margin:4px 0}
+p{font-size:14px;line-height:1.5}
+code{background:#eee;padding:1px 5px;border-radius:4px;font-size:13px}
+.prompt{background:#fff;border-left:4px solid #1e7a4c;padding:10px 14px;margin:8px 0;font-size:14px}
+.warn{background:#fff3cd;border:1px solid #d9a400;border-radius:8px;padding:12px 14px;margin:10px 0}
+.small{font-size:13px;color:#555}
+</style>
+</head>
+<body>
+<h1>What we actually learnt: the stuff, not the skills</h1>
+<p class="sub">Overnight run, 10 Dec 2026. 70 videos: @tenfoldmarc 40, @chandlerintelligence 21 unique, 8 DM shares, 2 singles. This page is the content itself: the resources in hand, the exact prompts, the tools, the effect lists, the frameworks, the taste rules. Skills 89 to 149 are where it is filed. This is what is in them.</p>
+
+<h2>1. The stuff we got, in hand now</h2>
+<table>
+<tr><th>What</th><th>Where it lives</th><th>What it is</th></tr>
+<tr><td>EDIT workflow doc</td><td>feedmedia.notion.site, "How to edit videos with Claude"</td><td>Chandler's full workflow. Storyboard first as a table (line, on-screen, tool), Whisper word timing, person segmentation so text sits behind the head, Remotion motion graphics, FFmpeg moody grade (curves, saturation, vignette), whip-pan transitions.</td></tr>
+<tr><td>SOUND</td><td>try.elevenlabs.io/d5qr2agv8va2</td><td>10,000 free ElevenLabs Creative credits. Voice, music, sound effects. Chandler's sound video uses ElevenLabs audio for everything you hear in it.</td></tr>
+<tr><td>STYLES</td><td>chandlerintelligence.notion.site, "20 Video Styles You Can Make Right Inside Claude"</td><td>20 styles in Claude, plus a Higgsfield free link. Styles list is in section 5 below.</td></tr>
+<tr><td>SLASH</td><td>chandlerintelligence.notion.site, "The Most Useful Video Effects in Claude"</td><td>5 slash commands plus 2 bonus, plus Higgsfield MCP setup (https://mcp.higgsfield.ai/mcp, 3-day free trial).</td></tr>
+<tr><td>Arcads guide</td><td>guides.tenfoldmarketing.com/arcads-unique-edits</td><td>Make B-rolls, overlays and sound effects nobody else has. Connector https://mcp.arcads.ai, trial 1,000 free credits at arcads.ai/?via=marc-cleroux, free skill at guides.tenfoldmarketing.com/video-edit. Method: Pinterest to find a unique style, feed Claude raw clips plus style examples, Claude builds with Arcads.</td></tr>
+<tr><td>Hook Stack skill</td><td>github.com/tenfoldmarc/hook-stack-skill</td><td>Record one body plus a bunch of hooks. Claude edits every hook into its own video ad and launches them on Meta via the official Meta connector. Then /hook-stack results after about 3 days ranks hooks by hook rate, click rate, cost per result. Needs Claude Code, ffmpeg, Python 3.11 to 3.14, a Meta ad account and Page.</td></tr>
+<tr><td>Reel Style Match skill</td><td>github.com/tenfoldmarc/reel-style-match-skill</td><td>Rebuilds every overlay and animation of a reel in a reference creator's style, side by side with the original, original untouched. Needs Claude Code, a HyperFrames-built reel project, ffmpeg, Python 3.11 to 3.14, Node 22 plus.</td></tr>
+<tr><td>Ishaan's repos</td><td>GitHub, free</td><td>huashu-motion (alchaincy/huashu-motion, npx skills add alchaincy/huashu-motion): Claude Code skill for 30 second product promo films. anything2explainer (VincentWen1021/anything2explainer): turns any topic into a black canvas motion graphics explainer with TTS voiceover, subtitles, chapter progress bar, built with Remotion. OpenScreen (getopenscreen/openscreen, npx skills add getopenscreen/openscreen): free open source desktop app, record your screen and turn it into polished product demos. A fourth repo was spoken but its name is not legible, left blank, not guessed. 10 more repos sit behind the VIDEO comment, DM never arrived.</td></tr>
+<tr><td>Creator Studio</td><td>paid.tenfoldmarketing.com/claude-creator-studio</td><td>Marc's Claude editing system. $67 one payment, not bought. 46 effects, 20 caption styles, 9 editing styles. Edits in your saved style, makes trial reels and carousels, posts them. Setup: say "install this plugin for me" to Claude, answer 2 to 3 questions, paste a creator style link you like.</td></tr>
+<tr><td>Higgsfield</td><td>higgsfield.ai/?fpr=marc66</td><td>AI image and video generation, MCP plugs into Claude. "Unlimited" treated as false per a commenter warning. Its 24 hour free window is closed.</td></tr>
+</table>
+
+<h2>2. The system: how Claude edits a video</h2>
+<p>Storyboard first, render second. Agree on the look before the machine touches anything. Then: references in, short prompt, human approval gate, trial reels to test hooks, carousel from the same video. The intelligence sits in the references, the style examples, and the connector, not in prompt engineering. Long prompt with vague inputs is the opposite of the method.</p>
+<p>Style transfer split: two references with two jobs, one for captions, one for colour grade and effects. Never say "copy this style" as one vague instruction. Example: take a caption font and colour from a reference you like, take a music video for grade and effects, send both links to Claude with the plugin and say "edit it".</p>
+<p>One body plus many hooks: human records multiple hooks, AI cuts three variations with different hooks, trial reels find the winner. Same method for organic trial reels and paid ads. Trial reels go to non-followers first, a low risk test bed.</p>
+
+<h2>3. Exact prompts worth stealing</h2>
+<div class="prompt">"/video-studio Use my saved style to edit this video. Then make 5 trial reels, one a day next week at 9am. Then a carousel from that video. Send me the copy first so that I can approve it."</div>
+<p class="small">One edited video, 5 trial reels scheduled Mon to Fri 9am, 1 carousel, copy sent for human approval first. The approval clause is typed in the prompt, spoken, and blown up in huge text. Three exposures. The human gate is the trust device.</p>
+<div class="prompt">"/video-studio recreate the text effect from this reel on my raw clip instagram.com/reel/DesNsBahAyn"</div>
+<p class="small">Claude's checklist: found the effect, cut you out of the background, sandwiched the text (fill behind you, outline in front), graded D-Log footage.</p>
+<div class="prompt">"video-studio edit my podcast clips like @steven's Diary of a CEO reel: dark cinematic grade, same captions, fire b-roll"</div>
+<p class="small">Four parts: command, reference handle, grade, captions and B-roll. Record podcast clips, drop them in the Downloads folder so Claude can access them, prompt, done.</p>
+<div class="prompt">"Use the Arcads connector to make paper cut-out b-rolls, overlays and sound effects for these clips, in this style."</div>
+<div class="prompt">"Shrink my shot into the centre tile of a 3x3 grid, then pop 8 of these reels in around it, one per frame."</div>
+<div class="prompt">"Make 3 trial reels. Use a different part of the video as the hook for each."</div>
+<div class="prompt">"make a dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a resume. go all out."</div>
+<p class="small">Held on screen 4 seconds, copyable. A prompt hidden in speech only cannot be used, and the video will not be saved.</p>
+<div class="prompt">"A fast airy whoosh that lands on a soft thud" and "an acoustic jazz kit, 140 BPM, full energy"</div>
+<p class="small">Sound effect and music prompts for ElevenLabs Creative. Name the sound in plain words.</p>
+<div class="prompt">"edit it in that style"</div>
+<p class="small">The whole prompt, after two reference inputs. Short prompt, specific inputs. That is the method.</p>
+
+<h2>4. Slash commands</h2>
+<table>
+<tr><th>Command</th><th>What it does</th></tr>
+<tr><td><code>/video-studio</code></td><td>The Creator Studio command. Edit a video in a style, recreate an effect, make trial reels and carousels.</td></tr>
+<tr><td><code>/carousel-studio</code></td><td>Makes a carousel from a video.</td></tr>
+<tr><td><code>/shorts-studio</code></td><td>Makes the 20 styles, shown in the Claude box.</td></tr>
+<tr><td><code>/tier-list</code>, <code>/glass-graph</code>, <code>/freeze-frame</code>, <code>/over-the-shoulder</code>, <code>/text-behind</code></td><td>Five commands, five effects, one command per effect, each performed live as named. Bonus: <code>/captions</code> and <code>/grade-wipe</code>.</td></tr>
+<tr><td><code>/goal</code></td><td>The verification loop command. Write grading criteria into the same skill file that does the work, so Claude grades and improves its own output until it passes. Chandler's most important AI skill in 2026, from Boris Cherny.</td></tr>
+<tr><td><code>/voice</code></td><td>Claude Code built-in voice mode. Speaking is 150 words per minute versus 50 typing, and speaking lets ideas free flow while typing makes you write perfect sentences.</td></tr>
+<tr><td><code>/remote-control</code></td><td>Claude Code remote control from your phone. Leave the MacBook on the desk, continue on the phone, keep it awake with macOS <code>caffeinate -s</code>.</td></tr>
+<tr><td><code>/video-edit</code></td><td>Free Video Editing Skill for Claude, the Arcads workflow.</td></tr>
+</table>
+
+<h2>5. The catalogues: effects, styles, films, books</h2>
+<h3>About 47 distinct effects, from five lists</h3>
+<p><b>17 effects (pinned reel):</b> orbit, couch wall, UI world, frame break, digital zoom, phone mockup, checklist, headline wall, zoom through cut, chart grow, pull back reveal, green screen, paper cut, doodle boil, vertigo, cover story, glass type.</p>
+<p><b>16 effects (112K views, the most watched in the batch):</b> headline wall, zoom through cut, vertigo, green screen, phone mockup, digital zoom, paper cut, UI world, orbit, frame break, doodle boil, sticky text, before and after, pull back reveal, depth scatter, comment bubble.</p>
+<p><b>10 new effects:</b> air marker, screen dive, finger tags, face lock, swipe, hand frame, pocket proof, clap wave, ball toss, rewind. These are physical effects, not software effects: hands and props, edit adds a graphic on top. Cheap to copy, no plugin needed.</p>
+<p><b>16 new effects:</b> type wall, tile stack, depth scatter, rack focus, spatial glass, scene text, freeze sticker, sticky text, clone, black out, freeze plus label, shatter 3D, chip roll, serif flow, spotlight, prompt box.</p>
+<p><b>19 effects:</b> frame break, air marker, screen dive, headline wall, couch wall, orbit, zoom through cut, vertigo, green screen, pull-back reveal, timeline burn, word pile, blackout, cover story, sticky text, paper cut, scene text, before and after, shatter 3D.</p>
+<p class="small">Caveats: depth scatter repeats across lists. Freeze sticker and freeze plus label may be one effect named twice. Chip roll is a Whisper hearing, exact name unclear. Five of the 19 are not clearly visible in the sampled frames. And the library size clashes: 26 effects in some videos, 46 in others. Both are Marc's claims in different videos.</p>
+<h3>20 styles in Claude</h3>
+<p>Anime Morph, Retro Game, Hand-Drawn Doodle, 3D Kinetic Type, Countdown Teaser, Fisheye Vlog, Scrapbook Collage, Swiss Poster, B and W Punch-In, Neon UI, Monochrome Luxe, Green Screen, Tier List, Floating Cards, Editorial Type, Podcast Split, Text Behind Subject, Handwritten List, Dark Confessional, Flat-Lay Cutaways. Shown 20 in 21 seconds, one per second. The pace is the point.</p>
+<h3>20 films as colour shorthand</h3>
+<p>Blade Runner 2049, La La Land, The Godfather, The Revenant, The Matrix, Dune, Traffic, Joker, Mad Max Fury Road, Amelie, Her, Moonlight, Barbie, The Grand Budapest Hotel, The Wizard of Oz, Saving Private Ryan, Drive, The Lighthouse, Sin City, Chungking Express. Naming a film carries a whole palette in one phrase. The whole frame changes colour with each grade, not just a small screen.</p>
+<h3>11 effects, dmat.yt Rose Petal breakdown</h3>
+<p>Cut out subject, guidelines and crosshairs, macro push in, pixel block dissolve, hard smash, detailed crops in a row, curved path, letters popping, black to white, glyph mosaic, image in a box. One subject, eleven effects, numbered list as a progress bar. The how-to sits behind the "effects" comment, DM never arrived.</p>
+<h3>Books into tools</h3>
+<p><b>Felix, 7 books as Claude skills:</b> Obviously Awesome, Building a StoryBrand, Contagious, Made to Stick, Scorecard Marketing, Predictable Revenue, $100M Offers. Organised by four founder problems, not by the books. One line and one job per book.</p>
+<p><b>Marc, 3 books as a skill:</b> Great Leads, The 16-Word Sales Letter, Breakthrough Advertising. Frameworks inside: Schwartz levels of awareness (Unaware to Most aware), 16-word structure (Lead, One Belief, Proof, Offer), Ogilvy headline rule (5x more people read the headline than the body). "Only get one" ranking turns a list into advice.</p>
+
+<h2>6. The Jarvis stack: Chandler's full agent build</h2>
+<p>Claude Code as the brain. Voice mode for input, remote control from the phone. Connectors: Gmail, RevenueCat (app revenue tracking), Buffer (publish to all platforms in one command), Meta Ads (official), Playwright (background browser jobs). AgentMail gives the agent its own email address. Claude in Chrome drives the browser directly.</p>
+<p>Two-option stack with a decision rule, at every job: quick versus stunning, fastest versus cheapest, cloud versus machine. Cheap path in every stack: Fish Audio (claimed 10 times cheaper than ElevenLabs), Codex or Kimi for cheaper coding handoffs, Metricool free plan for publishing, FluidVoice free for talk. A stack with no cheap path is a stack most viewers cannot build.</p>
+<p>Levels: LVL 1 trusts by feeling, LVL 10 babysits agents, LVL 100 gives goals, constraints, and success criteria. One rule late: "Verify the system, not every output". The dashboard on screen reports 2,459 downloads and $4,289 revenue. Names beat descriptions: the subagents are called Tom and Scout, the target is "Uncle Kumar's reel".</p>
+<p>Other builds in the batch: Creao, four step setup to build your own AI agents. Grok Bot at x.ai/bot, named bots (Ross, Joey) that talk to each other and to you, free to try, direct link, no comment lock. Typeless, voice dictation from Stanford alumni, braindump context by voice, custom dictionary, structured output. One-shot website test: hand the agent a video of the target, no brief, no spec, then loop, examine previous results, update the prompt, repeat, four loops in the video.</p>
+
+<h2>7. Frameworks that matter most</h2>
+<ul>
+<li><b>Self-demonstration as proof.</b> The video is its own demo reel. The reel about editing is itself edited by the system it sells. The sound video uses the tool's audio for everything you hear. If a video teaches a style, it must use that style itself, and the style must persist to the end.</li>
+<li><b>Proof before claim.</b> The demo runs before any stat card appears. The result number is on screen before the method is taught. Proof first, specs second, always.</li>
+<li><b>Show the bad input first.</b> Rough raw footage before the result. Without the bad input, the good output proves nothing. Contrast is the proof.</li>
+<li><b>One idea per beat, one caption per beat.</b> No paragraph captions. Each caption is a single short sentence, timed to the cut.</li>
+<li><b>Persistent checklist as a progress bar.</b> Full list stays on screen, current item highlighted. A list without a tracker feels endless and the viewer leaves at item 6. One second per item, name plus demo only.</li>
+<li><b>Phone inset as a demo stage.</b> Main frame stays on the speaker, inset shows the work. Two layers at all times during a demo. Phone in hand proves the effect works on a real phone sized video.</li>
+<li><b>Hard layout break at the offer.</b> Inset and checklist vanish, full frame talking head, big captions. The layout change tells the viewer the demo is over and the ask has started.</li>
+<li><b>Show the comments, do not just ask for them.</b> Fake comment thread graphic: keyword typed, reply "Sent you the link". The viewer sees exactly what happens next, which removes friction.</li>
+<li><b>Viewer as judge.</b> Two models, same input, named tests, persistent labels, no host verdict. A declared verdict ends the conversation, a crowdsourced verdict starts it.</li>
+<li><b>Storyboard before render.</b> Sketch on the left, render on the right, for the whole video. The idea came first, the machine rendered it second.</li>
+<li><b>Colour, one meaning.</b> Green for free, yellow only for numbers and what is new, red only for the accusation and the claim. One slip breaks the system.</li>
+<li><b>Silence is a tool.</b> Four seconds of no speech while the product is shown. A half second pause before a key word. Silence during generation is a confident demo.</li>
+<li><b>The video is the post.</b> Every strong video in the batch has one line that works as a LinkedIn or X post on its own, with the video as the proof. The thesis line, the list, the prompt, the stack, the rule, the contrast frame.</li>
+<li><b>One body plus many hooks.</b> Human records multiple hooks, AI cuts three variations, trial reels find the winner. Launch plan card with an approve button. Dog cutaway as automation proof.</li>
+</ul>
+
+<h2>8. Taste rules, the 10</h2>
+<ol>
+<li>The video is its own proof. If a video teaches a style, it uses that style itself, to the end.</li>
+<li>Proof before claim. No stat card before the demo.</li>
+<li>Show the bad input first. Without it, the good output proves nothing.</li>
+<li>One object, one colour, one meaning. A second colour needs a second meaning.</li>
+<li>The viewer judges, the host does not declare. A crowdsourced verdict starts a conversation.</li>
+<li>Silence is a tool, not dead air. Four seconds of silence while the product is shown.</li>
+<li>The last frame is the frame the viewer remembers. End on the strongest line. A CTA after it shrinks it.</li>
+<li>Numbers on screen, not just spoken. A number with no source, no date, and no label is a prop, not proof.</li>
+<li>The prompt is shown, readable, and pausable. A prompt hidden in speech only cannot be used, and the video will not be saved.</li>
+<li>The human gate stays visible. A demo that shows autonomous posting teaches the wrong workflow.</li>
+</ol>
+
+<h2>9. What is still missing</h2>
+<div class="warn">
+<ul>
+<li><b>No Instagram caption was checked in any of the 71 analyses.</b> Biggest gap. A caption keyword, link, or different offer could exist for any video.</li>
+<li><b>3 DMs never arrived:</b> Ishaan VIDEO (GitHub repos, 10 more), Chandler HIGGS (full guide), dmat "effects" guide. Waiting, do not chase. The Requests and Hidden Requests check is running now, in parallel.</li>
+<li><b>Fable is unverified in every form.</b> Called a Claude model, a website builder, an agent, and a banned model across videos. GPT 5.6 Sol and two news items in one Chandler video do not match known releases. That video reads as satire. Do not teach as real.</li>
+<li><b>Numbers clash inside the videos:</b> 26 vs 46 effects, trial reels 3 vs 5 vs 10, $68,766 used both as a prop and as a result.</li>
+<li><b>Tenfold reels 41 to 430 not covered.</b> Resume point is reel 40.</li>
+<li><b>Nothing was installed or tested.</b> No price was checked against a live source. Creator Studio $67, Arcads credits, ElevenLabs credits, Higgsfield terms are all as stated in the videos, not checked live.</li>
+</ul>
+</div>
+
+<p class="small">Files: workspace/video-editing-learn/SYNTHESIS.md (502 lines), TASTE-SYSTEM.md (50 lines), LEARN-LOG.md (221 lines). Skills 89 to 149 in workspace/custom-skills/video-editing-agent/skills/. Resources in workspace/video-editing-learn/resources/README.md. Videos in workspace/video-editing-learn/tenfoldmarc (40), chandlerintelligence (22), dm-videos (10), singles (2).</p>
+</body>
+</html>

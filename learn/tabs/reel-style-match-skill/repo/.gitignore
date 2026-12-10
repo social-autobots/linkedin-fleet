@@ -1,0 +1,28 @@
+# personal settings and secrets: made on your computer, never committed
+config.json
+.env
+
+# the skill's own Python environment (scripts/setup_skill.py makes it from requirements.txt)
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+
+# tools and system files
+node_modules/
+*.log
+.DS_Store
+
+# everything the demo project generates (placeholder footage, builds, snapshots, renders)
+examples/demo-project/assets/
+examples/demo-project/index.html
+examples/demo-project/styles/
+examples/demo-project/renders/
+examples/demo-project/snapshots/
+examples/demo-project/.transcode-cache/
+examples/demo-project/work/*.json
+examples/demo-project/work/*.html
+
+# studies or outputs saved inside the skill folder by mistake
+studies/
+outputs/

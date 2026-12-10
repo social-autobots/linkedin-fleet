@@ -1,0 +1,92 @@
+﻿The AI Motion, 3D & Design GitHub Vault
+Curated by @ai.with.ishaan | Open-Source Tools & Agent Skills for Video, 3D, and Anti-Slop UI
+
+
+Welcome to the vault. Every repository in this guide powers a new wave of creative engineering-from AI coding agents that direct commercial launch films and compose custom soundtracks in code, to open-source desktop compositors, 3D MCP servers, and design skills that eliminate generic AI layouts. Bookmark this doc and share it with builders and creators who want to ship studio-grade visuals.
+
+
+________________
+
+
+Section 1: AI Launch Films & Agentic Video Pipelines
+1. huashu-motion
+* Repository: https://github.com/alchaincyf/huashu-motion
+* What it is: An agent skill that turns Claude Code or Codex into a commercial film director-planning storyboards, writing motion graphics in code, composing original instrumentals, and letting you click any frame to edit it.
+* Quick Install: npx skills add alchaincyf/huashu-motion
+2. HyperFrames (by HeyGen)
+* Repository: https://github.com/heygen-com/hyperframes
+* What it is: Open-source HTML-to-MP4 video engine and desktop studio app. Write HTML, CSS, GSAP, or Three.js animations with seekable timelines and render deterministic videos via coding agents or the Studio UI.
+* Quick Install: npx hyperframes skills update
+3. OneTake
+* Repository: https://github.com/feitangyuan/onetake
+* What it is: Continuous-camera product launch film engine for coding agents. Rebuilds real UI in HTML and uses measured spring physics, 180-degree shutter motion blur, and reactive foley sound with zero hard cuts.
+4. Anything2Explainer
+* Repository: https://github.com/Vincentwei1021/anything2explainer
+* What it is: A Claude Code / Codex skill that turns any topic, article, or document into a narrated, black-canvas motion-graphics explainer video (built on Remotion) with TTS voiceover, synced subtitles, and chapter progress bars.
+5. Lemo Opuscar
+* Repository: https://github.com/lemomo-ai/lemo-opuscar
+* What it is: A programmable filmmaking style toolbox featuring 99 ready-made cinematic styles built purely in code without relying on generative video models.
+
+
+________________
+
+
+Section 2: Open-Source Video, Screen Recording & Motion Engines
+6. Remotion
+* Repository: https://github.com/remotion-dev/remotion
+* What it is: The foundational React framework for creating programmatic videos, data-driven animations, and automated media pipelines using standard web technologies.
+7. EffectCraft
+* Repository: https://github.com/effectcraft-app/effectcraft
+* What it is: A free, open-source After Effects alternative written from scratch in pure Rust-complete with 306 effects, keyframes, 3D cameras/lights, Puppet tools, Lottie export, and an MCP server for AI agents.
+8. OpenScreen
+* Repository: https://github.com/getopenscreen/openscreen
+* What it is: Free, GPU-accelerated open-source screen recorder and product demo studio (an open-source alternative to Screen Studio) with motion blur, timeline speed ramping, annotations, and zero watermarks.
+9. GSAP (GreenSock Animation Platform)
+* Repository: https://github.com/greensock/GSAP
+* What it is: The industry-standard JavaScript animation library for high-performance timelines, scroll choreography, SVG morphing, and silky-smooth UI motion.
+
+
+________________
+
+
+Section 3: 3D Worlds, Shaders & Generative Pipelines
+10. MCP for Blender
+* Repository: https://github.com/ahujasid/mcp-for-blender
+* What it is: Model Context Protocol (MCP) bridge that lets Claude, Cursor, or Codex directly control Blender 3D-writing Python scripts, inspecting multi-angle renders, and pulling 3D assets to build scenes autonomously.
+* Quick Install: uvx mcp-for-blender install-addon
+11. Three.js
+* Repository: https://github.com/mrdoob/three.js
+* What it is: The core WebGL/WebGPU 3D graphics library for rendering interactive 3D scenes, custom shaders, and spatial product showcases directly in the browser.
+12. ComfyUI
+* Repository: https://github.com/Comfy-Org/ComfyUI
+* What it is: The most powerful open-source node-based GUI and backend for modular AI image, video, and audio generation workflows.
+
+
+________________
+
+
+Section 4: Agentic Design Systems & "Anti-AI-Slop" UI Skills
+13. OpenDesign
+* Repository: https://github.com/nexu-io/open-design
+* What it is: A local-first collaborative AI design workspace where humans and coding agents build prototypes, websites, slides, and motion backed by 151 modular DESIGN.md brand systems.
+14. Impeccable
+* Repository: https://github.com/pbakaus/impeccable
+* What it is: A comprehensive design vocabulary and deterministic 62-rule "AI slop" detector for coding agents-giving you commands like /impeccable critique, audit, polish, and bolder to refine interfaces.
+* Quick Install: npx impeccable install
+15. Taste Skill
+* Repository: https://github.com/Leonxlnx/taste-skill
+* What it is: Art direction and design-taste rules for coding agents that enforce editorial typography, balanced layouts, vetted imagery, and live browser checks instead of generic AI templates.
+* Quick Install: npx skills add https://github.com/Leonxlnx/taste-skill --skill "design-taste-frontend"
+16. Hallmark
+* Repository: https://github.com/Nutlope/hallmark
+* What it is: An anti-AI-slop landing page skill for Claude Code featuring 50 curated design themes, subject-matched photography, and multi-viewport visual linting.
+* Quick Install: npx skills add nutlope/hallmark -g
+
+
+________________
+
+
+
+
+Want more AI tools, open-source vaults, and founder playbooks?
+	Follow on Instagram: @ai.with.ishaan Free Founder Playbook: ai.ishaangodha.com (Built from insights across SF, NYC & India)Projects & Writing: ishaangodha.com
